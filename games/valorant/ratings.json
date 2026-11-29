@@ -1,11 +1,11 @@
 {
  "game": "valorant",
- "updated": "2026-11-28",
- "last_match_date": "2026-11-28",
- "source_matches": 10921,
+ "updated": "2026-11-29",
+ "last_match_date": "2026-11-29",
+ "source_matches": 11003,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 240,
+ "n_teams": 244,
  "teams": {
   " Arranca Dreams": {
    "rating": 1463.7,
@@ -104,10 +104,10 @@
    "last_date": "2026-11-21"
   },
   "Any Questions Gaming": {
-   "rating": 1645.5,
-   "w": 49,
-   "l": 33,
-   "last_date": "2026-11-27"
+   "rating": 1663.2,
+   "w": 52,
+   "l": 34,
+   "last_date": "2026-11-28"
   },
   "Aurora Gaming": {
    "rating": 1530.3,
@@ -146,16 +146,16 @@
    "last_date": "2026-11-22"
   },
   "BRASIL2002": {
-   "rating": 1553.3,
+   "rating": 1523.0,
    "w": 6,
-   "l": 5,
-   "last_date": "2026-11-27"
+   "l": 7,
+   "last_date": "2026-11-28"
   },
   "Barça eSports": {
-   "rating": 1641.2,
-   "w": 51,
+   "rating": 1670.4,
+   "w": 53,
    "l": 42,
-   "last_date": "2026-11-27"
+   "last_date": "2026-11-28"
   },
   "Barça eSports GC": {
    "rating": 1430.3,
@@ -176,16 +176,16 @@
    "last_date": "2026-09-09"
   },
   "Bonkers": {
-   "rating": 1636.3,
-   "w": 9,
-   "l": 1,
-   "last_date": "2026-11-27"
+   "rating": 1594.2,
+   "w": 11,
+   "l": 4,
+   "last_date": "2026-11-29"
   },
   "CGN Esports": {
-   "rating": 1800.5,
-   "w": 115,
+   "rating": 1809.7,
+   "w": 117,
    "l": 53,
-   "last_date": "2026-11-27"
+   "last_date": "2026-11-28"
   },
   "Catboys": {
    "rating": 1476.5,
@@ -194,10 +194,10 @@
    "last_date": "2026-09-07"
   },
   "Chivas Esports": {
-   "rating": 1533.6,
+   "rating": 1511.5,
    "w": 32,
-   "l": 35,
-   "last_date": "2026-11-24"
+   "l": 37,
+   "last_date": "2026-11-29"
   },
   "Cloud9": {
    "rating": 1544.9,
@@ -212,10 +212,10 @@
    "last_date": "2026-09-03"
   },
   "Contra": {
-   "rating": 1549.6,
-   "w": 54,
-   "l": 55,
-   "last_date": "2026-11-24"
+   "rating": 1544.5,
+   "w": 55,
+   "l": 57,
+   "last_date": "2026-11-28"
   },
   "Crest Gaming Zst": {
    "rating": 1611.1,
@@ -272,10 +272,10 @@
    "last_date": "2026-11-26"
   },
   "Enterprise Esports": {
-   "rating": 1742.4,
-   "w": 123,
-   "l": 47,
-   "last_date": "2026-11-27"
+   "rating": 1727.5,
+   "w": 125,
+   "l": 48,
+   "last_date": "2026-11-28"
   },
   "Eternal Fire": {
    "rating": 1644.9,
@@ -308,10 +308,10 @@
    "last_date": "2026-09-11"
   },
   "F9 EICAR": {
-   "rating": 1521.6,
+   "rating": 1512.4,
    "w": 22,
-   "l": 41,
-   "last_date": "2026-11-27"
+   "l": 43,
+   "last_date": "2026-11-28"
   },
   "FA CLUB": {
    "rating": 1519.0,
@@ -380,10 +380,10 @@
    "last_date": "2026-10-24"
   },
   "Fancy United": {
-   "rating": 1634.1,
-   "w": 43,
-   "l": 31,
-   "last_date": "2026-11-15"
+   "rating": 1670.0,
+   "w": 49,
+   "l": 32,
+   "last_date": "2026-11-29"
   },
   "Fennel": {
    "rating": 1559.4,
@@ -398,10 +398,10 @@
    "last_date": "2026-11-24"
   },
   "Fluxo W7M": {
-   "rating": 1485.7,
-   "w": 5,
-   "l": 7,
-   "last_date": "2026-11-26"
+   "rating": 1508.3,
+   "w": 7,
+   "l": 8,
+   "last_date": "2026-11-28"
   },
   "FlyQuest": {
    "rating": 1455.6,
@@ -428,16 +428,16 @@
    "last_date": "2026-07-08"
   },
   "Fourdaboy": {
-   "rating": 1521.0,
+   "rating": 1493.0,
    "w": 5,
-   "l": 5,
-   "last_date": "2026-11-13"
+   "l": 7,
+   "last_date": "2026-11-29"
   },
   "Fuego": {
-   "rating": 1597.1,
-   "w": 39,
+   "rating": 1619.1,
+   "w": 41,
    "l": 32,
-   "last_date": "2026-11-22"
+   "last_date": "2026-11-29"
   },
   "FunPlus Phoenix": {
    "rating": 1492.3,
@@ -458,16 +458,22 @@
    "last_date": "2026-10-26"
   },
   "GIANTX": {
-   "rating": 1458.6,
-   "w": 57,
-   "l": 66,
-   "last_date": "2026-11-27"
+   "rating": 1473.5,
+   "w": 58,
+   "l": 68,
+   "last_date": "2026-11-28"
   },
   "GIANTX GC": {
    "rating": 1506.6,
    "w": 65,
    "l": 76,
    "last_date": "2026-08-17"
+  },
+  "GODX": {
+   "rating": 1460.9,
+   "w": 3,
+   "l": 6,
+   "last_date": "2026-11-29"
   },
   "Galatasaray Esports": {
    "rating": 1468.2,
@@ -541,6 +547,12 @@
    "l": 61,
    "last_date": "2026-10-04"
   },
+  "GodLike Esports": {
+   "rating": 1514.1,
+   "w": 5,
+   "l": 6,
+   "last_date": "2026-11-28"
+  },
   "HIMMERS": {
    "rating": 1585.1,
    "w": 13,
@@ -583,6 +595,12 @@
    "l": 12,
    "last_date": "2026-11-21"
   },
+  "Học Viện 96": {
+   "rating": 1520.7,
+   "w": 5,
+   "l": 5,
+   "last_date": "2026-11-28"
+  },
   "IGZIST": {
    "rating": 1460.4,
    "w": 10,
@@ -596,16 +614,16 @@
    "last_date": "2026-10-02"
   },
   "Jade Lions": {
-   "rating": 1520.2,
-   "w": 7,
+   "rating": 1569.1,
+   "w": 11,
    "l": 8,
-   "last_date": "2026-07-04"
+   "last_date": "2026-11-29"
   },
   "Joblife": {
-   "rating": 1671.3,
+   "rating": 1642.1,
    "w": 96,
-   "l": 66,
-   "last_date": "2026-11-27"
+   "l": 68,
+   "last_date": "2026-11-28"
   },
   "Joblife Nanas": {
    "rating": 1324.1,
@@ -655,17 +673,11 @@
    "l": 72,
    "last_date": "2026-08-28"
   },
-  "Kiwoom DRX Academy": {
-   "rating": 1552.6,
-   "w": 32,
-   "l": 34,
-   "last_date": "2026-07-01"
-  },
   "Kryon Esports": {
-   "rating": 1566.4,
-   "w": 6,
-   "l": 3,
-   "last_date": "2026-11-27"
+   "rating": 1589.8,
+   "w": 9,
+   "l": 4,
+   "last_date": "2026-11-28"
   },
   "LGD Gaming": {
    "rating": 1294.1,
@@ -740,10 +752,10 @@
    "last_date": "2026-07-10"
   },
   "MIR": {
-   "rating": 1555.6,
-   "w": 57,
-   "l": 58,
-   "last_date": "2026-11-27"
+   "rating": 1558.7,
+   "w": 59,
+   "l": 59,
+   "last_date": "2026-11-28"
   },
   "MVSK Secret": {
    "rating": 1487.3,
@@ -758,16 +770,16 @@
    "last_date": "2026-08-13"
   },
   "Mafiosos": {
-   "rating": 1509.4,
-   "w": 4,
+   "rating": 1539.7,
+   "w": 6,
    "l": 4,
-   "last_date": "2026-11-27"
+   "last_date": "2026-11-28"
   },
   "Mandatory": {
-   "rating": 1572.1,
-   "w": 85,
+   "rating": 1601.5,
+   "w": 87,
    "l": 70,
-   "last_date": "2026-11-27"
+   "last_date": "2026-11-28"
   },
   "Manticore": {
    "rating": 1486.6,
@@ -787,11 +799,17 @@
    "l": 8,
    "last_date": "2026-11-27"
   },
+  "Maxxing": {
+   "rating": 1450.6,
+   "w": 4,
+   "l": 7,
+   "last_date": "2026-11-29"
+  },
   "MeatZn": {
-   "rating": 1485.7,
-   "w": 5,
-   "l": 6,
-   "last_date": "2026-11-28"
+   "rating": 1527.8,
+   "w": 8,
+   "l": 8,
+   "last_date": "2026-11-29"
   },
   "Misa Esports": {
    "rating": 1555.2,
@@ -896,10 +914,10 @@
    "last_date": "2026-08-12"
   },
   "Oasis Gaming": {
-   "rating": 1545.8,
-   "w": 26,
-   "l": 24,
-   "last_date": "2026-11-22"
+   "rating": 1593.1,
+   "w": 32,
+   "l": 25,
+   "last_date": "2026-11-29"
   },
   "Octagonal Disposition Gaming": {
    "rating": 1399.2,
@@ -914,10 +932,10 @@
    "last_date": "2026-08-10"
   },
   "Original Gaming": {
-   "rating": 1536.9,
-   "w": 5,
-   "l": 4,
-   "last_date": "2026-11-15"
+   "rating": 1542.7,
+   "w": 8,
+   "l": 6,
+   "last_date": "2026-11-28"
   },
   "Paper Rex": {
    "rating": 1629.5,
@@ -932,10 +950,10 @@
    "last_date": "2026-11-26"
   },
   "Pixel Lumina": {
-   "rating": 1485.2,
-   "w": 42,
-   "l": 48,
-   "last_date": "2026-11-27"
+   "rating": 1482.0,
+   "w": 43,
+   "l": 50,
+   "last_date": "2026-11-28"
   },
   "QT DIG∞": {
    "rating": 1563.0,
@@ -1069,6 +1087,12 @@
    "l": 15,
    "last_date": "2026-08-12"
   },
+  "Saigon Phantom": {
+   "rating": 1505.9,
+   "w": 4,
+   "l": 4,
+   "last_date": "2026-11-28"
+  },
   "Salamander": {
    "rating": 1479.9,
    "w": 4,
@@ -1141,17 +1165,17 @@
    "l": 10,
    "last_date": "2026-09-03"
   },
+  "SÓ TEM VELHO": {
+   "rating": 1534.7,
+   "w": 6,
+   "l": 4,
+   "last_date": "2026-11-28"
+  },
   "T1": {
    "rating": 1628.0,
    "w": 79,
    "l": 59,
    "last_date": "2026-10-11"
-  },
-  "T1 Academy": {
-   "rating": 1586.9,
-   "w": 47,
-   "l": 27,
-   "last_date": "2026-07-01"
   },
   "TEC Esports": {
    "rating": 1469.9,
@@ -1286,10 +1310,10 @@
    "last_date": "2026-11-24"
   },
   "UCAM Esports Club": {
-   "rating": 1648.1,
-   "w": 65,
-   "l": 53,
-   "last_date": "2026-11-27"
+   "rating": 1651.1,
+   "w": 67,
+   "l": 54,
+   "last_date": "2026-11-28"
   },
   "University War": {
    "rating": 1614.0,
@@ -1298,10 +1322,10 @@
    "last_date": "2026-11-23"
   },
   "Unsettled Resentment": {
-   "rating": 1573.4,
-   "w": 28,
-   "l": 25,
-   "last_date": "2026-11-26"
+   "rating": 1555.7,
+   "w": 29,
+   "l": 28,
+   "last_date": "2026-11-28"
   },
   "Ushiras": {
    "rating": 1496.1,
@@ -1328,10 +1352,10 @@
    "last_date": "2026-11-07"
   },
   "WIP Esports": {
-   "rating": 1575.9,
-   "w": 46,
-   "l": 39,
-   "last_date": "2026-11-27"
+   "rating": 1572.9,
+   "w": 47,
+   "l": 41,
+   "last_date": "2026-11-28"
   },
   "Wildcard": {
    "rating": 1556.3,
@@ -1376,10 +1400,10 @@
    "last_date": "2026-10-01"
   },
   "Xipto Esports": {
-   "rating": 1540.4,
-   "w": 25,
+   "rating": 1563.3,
+   "w": 27,
    "l": 26,
-   "last_date": "2026-11-18"
+   "last_date": "2026-11-29"
   },
   "YFP Gaming": {
    "rating": 1571.6,
@@ -1424,10 +1448,10 @@
    "last_date": "2026-09-03"
   },
   "la Masia": {
-   "rating": 1604.0,
+   "rating": 1574.6,
    "w": 27,
-   "l": 20,
-   "last_date": "2026-11-27"
+   "l": 22,
+   "last_date": "2026-11-28"
   },
   "regnum4games": {
    "rating": 1515.2,

@@ -1,12 +1,18 @@
 {
  "game": "kog",
- "updated": "2026-11-28",
- "last_match_date": "2026-11-28",
- "source_matches": 9027,
+ "updated": "2026-11-29",
+ "last_match_date": "2026-11-29",
+ "source_matches": 9041,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 77,
+ "n_teams": 79,
  "teams": {
+  " King Pro League": {
+   "rating": 1660.9,
+   "w": 12,
+   "l": 1,
+   "last_date": "2026-11-29"
+  },
   " LIT Team": {
    "rating": 1219.5,
    "w": 17,
@@ -170,10 +176,10 @@
    "last_date": "2026-10-10"
   },
   "ID Kings Laga": {
-   "rating": 1447.7,
-   "w": 4,
-   "l": 7,
-   "last_date": "2026-11-28"
+   "rating": 1411.8,
+   "w": 5,
+   "l": 11,
+   "last_date": "2026-11-29"
   },
   "Influence Rage": {
    "rating": 1535.4,
@@ -240,6 +246,12 @@
    "w": 228,
    "l": 202,
    "last_date": "2026-09-08"
+  },
+  "MY HOK League": {
+   "rating": 1505.4,
+   "w": 9,
+   "l": 10,
+   "last_date": "2026-11-29"
   },
   "Malaysia": {
    "rating": 1586.5,

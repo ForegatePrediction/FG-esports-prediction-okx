@@ -1,11 +1,11 @@
 {
  "game": "dota2",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "last_match_date": "2026-11-28",
- "source_matches": 17369,
+ "source_matches": 17381,
  "scale": 400,
  "shrink": 0.7,
- "n_teams": 167,
+ "n_teams": 168,
  "teams": {
   " Pipsqueak+4": {
    "rating": 1661.4,
@@ -26,10 +26,10 @@
    "last_date": "2026-11-14"
   },
   "1w Team": {
-   "rating": 1703.8,
-   "w": 9,
+   "rating": 1750.6,
+   "w": 11,
    "l": 9,
-   "last_date": "2026-11-27"
+   "last_date": "2026-11-28"
   },
   "1win": {
    "rating": 1724.2,
@@ -314,10 +314,10 @@
    "last_date": "2026-07-09"
   },
   "Hokori": {
-   "rating": 1389.8,
+   "rating": 1371.3,
    "w": 37,
-   "l": 57,
-   "last_date": "2026-11-09"
+   "l": 59,
+   "last_date": "2026-11-28"
   },
   "Hungary": {
    "rating": 1555.4,
@@ -332,10 +332,10 @@
    "last_date": "2026-08-10"
   },
   "Inner Circle x Insanity": {
-   "rating": 1732.8,
+   "rating": 1688.4,
    "w": 185,
-   "l": 187,
-   "last_date": "2026-11-26"
+   "l": 190,
+   "last_date": "2026-11-28"
   },
   "InterActive Philippines": {
    "rating": 1435.1,
@@ -518,10 +518,10 @@
    "last_date": "2026-11-24"
   },
   "PARIVISION": {
-   "rating": 2012.1,
+   "rating": 1965.2,
    "w": 345,
-   "l": 168,
-   "last_date": "2026-11-27"
+   "l": 170,
+   "last_date": "2026-11-28"
   },
   "Pibbles Corp": {
    "rating": 1380.2,
@@ -542,10 +542,10 @@
    "last_date": "2026-07-11"
   },
   "Power Rangers": {
-   "rating": 1681.0,
-   "w": 168,
+   "rating": 1725.4,
+   "w": 171,
    "l": 131,
-   "last_date": "2026-11-27"
+   "last_date": "2026-11-28"
   },
   "PuckChamp": {
    "rating": 1541.5,
@@ -752,10 +752,10 @@
    "last_date": "2026-11-02"
   },
   "Team Liquid": {
-   "rating": 1899.2,
-   "w": 329,
+   "rating": 1936.3,
+   "w": 331,
    "l": 247,
-   "last_date": "2026-11-27"
+   "last_date": "2026-11-28"
   },
   "Team Lynx": {
    "rating": 1600.7,
@@ -806,10 +806,10 @@
    "last_date": "2026-10-17"
   },
   "Team Yandex": {
-   "rating": 2036.7,
+   "rating": 1999.6,
    "w": 236,
-   "l": 136,
-   "last_date": "2026-11-26"
+   "l": 138,
+   "last_date": "2026-11-28"
   },
   "Thailand": {
    "rating": 1553.6,
@@ -858,6 +858,12 @@
    "w": 9,
    "l": 3,
    "last_date": "2026-07-01"
+  },
+  "V": {
+   "rating": 1533.9,
+   "w": 5,
+   "l": 5,
+   "last_date": "2026-11-28"
   },
   "Vici Gaming": {
    "rating": 1692.3,
@@ -932,10 +938,10 @@
    "last_date": "2026-11-10"
   },
   "Zero Tenacity": {
-   "rating": 1583.4,
-   "w": 459,
-   "l": 410,
-   "last_date": "2026-11-27"
+   "rating": 1593.7,
+   "w": 461,
+   "l": 411,
+   "last_date": "2026-11-28"
   },
   "angry birds": {
    "rating": 1688.5,
