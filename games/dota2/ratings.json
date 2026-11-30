@@ -1,11 +1,11 @@
 {
  "game": "dota2",
- "updated": "2026-11-29",
- "last_match_date": "2026-11-28",
- "source_matches": 17381,
+ "updated": "2026-11-30",
+ "last_match_date": "2026-11-30",
+ "source_matches": 17396,
  "scale": 400,
  "shrink": 0.7,
- "n_teams": 168,
+ "n_teams": 152,
  "teams": {
   " Pipsqueak+4": {
    "rating": 1661.4,
@@ -26,10 +26,10 @@
    "last_date": "2026-11-14"
   },
   "1w Team": {
-   "rating": 1750.6,
-   "w": 11,
-   "l": 9,
-   "last_date": "2026-11-28"
+   "rating": 1763.2,
+   "w": 12,
+   "l": 11,
+   "last_date": "2026-11-29"
   },
   "1win": {
    "rating": 1724.2,
@@ -79,12 +79,6 @@
    "l": 45,
    "last_date": "2026-09-20"
   },
-  "Belgium": {
-   "rating": 1512.4,
-   "w": 6,
-   "l": 6,
-   "last_date": "2026-07-01"
-  },
   "BetBoom Team": {
    "rating": 1751.1,
    "w": 305,
@@ -96,12 +90,6 @@
    "w": 10,
    "l": 7,
    "last_date": "2026-10-08"
-  },
-  "Bolivia": {
-   "rating": 1530.4,
-   "w": 5,
-   "l": 4,
-   "last_date": "2026-07-01"
   },
   "BoomBoys": {
    "rating": 1665.9,
@@ -169,18 +157,6 @@
    "l": 18,
    "last_date": "2026-11-11"
   },
-  "Costa Rica": {
-   "rating": 1525.7,
-   "w": 5,
-   "l": 4,
-   "last_date": "2026-07-01"
-  },
-  "Cuba": {
-   "rating": 1589.1,
-   "w": 10,
-   "l": 4,
-   "last_date": "2026-07-01"
-  },
   "CyberHero": {
    "rating": 1782.5,
    "w": 72,
@@ -235,12 +211,6 @@
    "l": 52,
    "last_date": "2026-11-28"
   },
-  "Ecuador": {
-   "rating": 1595.8,
-   "w": 8,
-   "l": 3,
-   "last_date": "2026-07-01"
-  },
   "Enjoy": {
    "rating": 1480.1,
    "w": 6,
@@ -258,12 +228,6 @@
    "w": 5,
    "l": 12,
    "last_date": "2026-08-28"
-  },
-  "France": {
-   "rating": 1551.0,
-   "w": 7,
-   "l": 6,
-   "last_date": "2026-07-01"
   },
   "Froglings": {
    "rating": 1690.0,
@@ -289,12 +253,6 @@
    "l": 6,
    "last_date": "2026-10-18"
   },
-  "Greece": {
-   "rating": 1609.8,
-   "w": 8,
-   "l": 3,
-   "last_date": "2026-07-01"
-  },
   "HULIGANI": {
    "rating": 1653.8,
    "w": 54,
@@ -314,16 +272,10 @@
    "last_date": "2026-07-09"
   },
   "Hokori": {
-   "rating": 1371.3,
-   "w": 37,
+   "rating": 1407.4,
+   "w": 39,
    "l": 59,
-   "last_date": "2026-11-28"
-  },
-  "Hungary": {
-   "rating": 1555.4,
-   "w": 6,
-   "l": 4,
-   "last_date": "2026-07-01"
+   "last_date": "2026-11-29"
   },
   "Ilbirs eSports": {
    "rating": 1525.5,
@@ -415,12 +367,6 @@
    "l": 66,
    "last_date": "2026-11-23"
   },
-  "Latvia": {
-   "rating": 1520.4,
-   "w": 6,
-   "l": 5,
-   "last_date": "2026-07-01"
-  },
   "LenS Team": {
    "rating": 1518.6,
    "w": 14,
@@ -450,18 +396,6 @@
    "w": 11,
    "l": 18,
    "last_date": "2026-11-10"
-  },
-  "Mexico": {
-   "rating": 1480.4,
-   "w": 4,
-   "l": 6,
-   "last_date": "2026-07-01"
-  },
-  "Myanmar": {
-   "rating": 1550.6,
-   "w": 6,
-   "l": 4,
-   "last_date": "2026-07-01"
   },
   "NS Club": {
    "rating": 1353.1,
@@ -572,22 +506,16 @@
    "last_date": "2026-09-15"
   },
   "Red John": {
-   "rating": 1442.8,
-   "w": 3,
-   "l": 8,
-   "last_date": "2026-11-21"
+   "rating": 1437.8,
+   "w": 5,
+   "l": 11,
+   "last_date": "2026-11-30"
   },
   "Resp Gaming": {
    "rating": 1342.6,
    "w": 10,
    "l": 28,
    "last_date": "2026-11-27"
-  },
-  "Romania": {
-   "rating": 1516.4,
-   "w": 4,
-   "l": 4,
-   "last_date": "2026-07-01"
   },
   "Roshan Hunters": {
    "rating": 1435.8,
@@ -649,12 +577,6 @@
    "l": 27,
    "last_date": "2026-08-29"
   },
-  "Serbia": {
-   "rating": 1563.5,
-   "w": 6,
-   "l": 4,
-   "last_date": "2026-07-01"
-  },
   "Shadow Dance": {
    "rating": 1505.4,
    "w": 4,
@@ -703,12 +625,6 @@
    "l": 61,
    "last_date": "2026-11-06"
   },
-  "Switzerland": {
-   "rating": 1491.6,
-   "w": 4,
-   "l": 5,
-   "last_date": "2026-07-01"
-  },
   "TEAM VISION": {
    "rating": 1824.3,
    "w": 22,
@@ -752,10 +668,10 @@
    "last_date": "2026-11-02"
   },
   "Team Liquid": {
-   "rating": 1936.3,
-   "w": 331,
-   "l": 247,
-   "last_date": "2026-11-28"
+   "rating": 1950.9,
+   "w": 334,
+   "l": 249,
+   "last_date": "2026-11-29"
   },
   "Team Lynx": {
    "rating": 1600.7,
@@ -806,16 +722,10 @@
    "last_date": "2026-10-17"
   },
   "Team Yandex": {
-   "rating": 1999.6,
-   "w": 236,
-   "l": 138,
-   "last_date": "2026-11-28"
-  },
-  "Thailand": {
-   "rating": 1553.6,
-   "w": 5,
-   "l": 3,
-   "last_date": "2026-07-01"
+   "rating": 1972.5,
+   "w": 240,
+   "l": 142,
+   "last_date": "2026-11-29"
   },
   "The Warriors": {
    "rating": 1545.8,
@@ -852,12 +762,6 @@
    "w": 27,
    "l": 13,
    "last_date": "2026-09-24"
-  },
-  "United Kingdom": {
-   "rating": 1606.8,
-   "w": 9,
-   "l": 3,
-   "last_date": "2026-07-01"
   },
   "V": {
    "rating": 1533.9,
@@ -968,10 +872,10 @@
    "last_date": "2026-09-25"
   },
   "old blood": {
-   "rating": 1461.2,
-   "w": 7,
-   "l": 11,
-   "last_date": "2026-11-13"
+   "rating": 1446.2,
+   "w": 8,
+   "l": 13,
+   "last_date": "2026-11-30"
   },
   "potn9ki": {
    "rating": 1384.7,
