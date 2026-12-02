@@ -1,11 +1,11 @@
 {
  "game": "dota2",
- "updated": "2026-11-30",
- "last_match_date": "2026-11-30",
- "source_matches": 17396,
+ "updated": "2026-12-01",
+ "last_match_date": "2026-12-01",
+ "source_matches": 17409,
  "scale": 400,
  "shrink": 0.7,
- "n_teams": 152,
+ "n_teams": 153,
  "teams": {
   " Pipsqueak+4": {
    "rating": 1661.4,
@@ -38,10 +38,10 @@
    "last_date": "2026-10-24"
   },
   "4ikibamboni": {
-   "rating": 1453.2,
+   "rating": 1427.6,
    "w": 28,
-   "l": 36,
-   "last_date": "2026-11-27"
+   "l": 38,
+   "last_date": "2026-11-30"
   },
   "ALOHADANCE Team": {
    "rating": 1497.1,
@@ -50,10 +50,10 @@
    "last_date": "2026-10-18"
   },
   "Amaru Gaming": {
-   "rating": 1468.7,
-   "w": 60,
-   "l": 76,
-   "last_date": "2026-11-26"
+   "rating": 1494.2,
+   "w": 63,
+   "l": 78,
+   "last_date": "2026-11-30"
   },
   "Argentina": {
    "rating": 1453.8,
@@ -506,10 +506,10 @@
    "last_date": "2026-09-15"
   },
   "Red John": {
-   "rating": 1437.8,
-   "w": 5,
-   "l": 11,
-   "last_date": "2026-11-30"
+   "rating": 1444.4,
+   "w": 7,
+   "l": 12,
+   "last_date": "2026-12-01"
   },
   "Resp Gaming": {
    "rating": 1342.6,
@@ -757,6 +757,12 @@
    "l": 41,
    "last_date": "2026-09-25"
   },
+  "Troll Division": {
+   "rating": 1424.3,
+   "w": 3,
+   "l": 7,
+   "last_date": "2026-12-01"
+  },
   "Two Move": {
    "rating": 1663.3,
    "w": 27,
@@ -842,10 +848,10 @@
    "last_date": "2026-11-10"
   },
   "Zero Tenacity": {
-   "rating": 1593.7,
-   "w": 461,
-   "l": 411,
-   "last_date": "2026-11-28"
+   "rating": 1593.8,
+   "w": 463,
+   "l": 412,
+   "last_date": "2026-11-30"
   },
   "angry birds": {
    "rating": 1688.5,
@@ -872,10 +878,10 @@
    "last_date": "2026-09-25"
   },
   "old blood": {
-   "rating": 1446.2,
-   "w": 8,
-   "l": 13,
-   "last_date": "2026-11-30"
+   "rating": 1431.0,
+   "w": 9,
+   "l": 15,
+   "last_date": "2026-12-01"
   },
   "potn9ki": {
    "rating": 1384.7,
