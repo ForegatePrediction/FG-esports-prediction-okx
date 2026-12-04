@@ -1,11 +1,11 @@
 {
  "game": "ow",
- "updated": "2026-12-03",
- "last_match_date": "2026-11-21",
- "source_matches": 4686,
+ "updated": "2026-12-04",
+ "last_match_date": "2026-12-03",
+ "source_matches": 4701,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 69,
+ "n_teams": 62,
  "teams": {
   "1234": {
    "rating": 1635.3,
@@ -18,12 +18,6 @@
    "w": 98,
    "l": 50,
    "last_date": "2026-10-14"
-  },
-  "Al Qadsiah": {
-   "rating": 1667.9,
-   "w": 114,
-   "l": 68,
-   "last_date": "2026-07-04"
   },
   "All Gamers": {
    "rating": 1753.3,
@@ -74,16 +68,16 @@
    "last_date": "2026-08-23"
   },
   "Crazy Raccoon": {
-   "rating": 1994.7,
-   "w": 239,
-   "l": 93,
-   "last_date": "2026-11-21"
+   "rating": 1978.4,
+   "w": 242,
+   "l": 95,
+   "last_date": "2026-12-03"
   },
   "Dallas Fuel": {
-   "rating": 1784.5,
-   "w": 60,
-   "l": 25,
-   "last_date": "2026-10-31"
+   "rating": 1800.8,
+   "w": 62,
+   "l": 28,
+   "last_date": "2026-12-03"
   },
   "Denmark": {
    "rating": 1442.3,
@@ -97,12 +91,6 @@
    "l": 40,
    "last_date": "2026-10-25"
   },
-  "ELMT": {
-   "rating": 1418.8,
-   "w": 5,
-   "l": 12,
-   "last_date": "2026-07-02"
-  },
   "ENTER FORCE.36": {
    "rating": 1667.8,
    "w": 50,
@@ -114,12 +102,6 @@
    "w": 201,
    "l": 114,
    "last_date": "2026-11-21"
-  },
-  "Four Angry Men": {
-   "rating": 1411.2,
-   "w": 11,
-   "l": 23,
-   "last_date": "2026-06-27"
   },
   "France": {
    "rating": 1628.9,
@@ -162,18 +144,6 @@
    "w": 70,
    "l": 77,
    "last_date": "2026-10-14"
-  },
-  "LuneX Gaming": {
-   "rating": 1481.9,
-   "w": 17,
-   "l": 31,
-   "last_date": "2026-07-04"
-  },
-  "MENG GONG 3": {
-   "rating": 1331.3,
-   "w": 1,
-   "l": 15,
-   "last_date": "2026-07-02"
   },
   "MURASH GAMING": {
    "rating": 1575.4,
@@ -283,12 +253,6 @@
    "l": 32,
    "last_date": "2026-11-09"
   },
-  "SuperBad": {
-   "rating": 1312.0,
-   "w": 4,
-   "l": 26,
-   "last_date": "2026-07-04"
-  },
   "Sweden": {
    "rating": 1554.9,
    "w": 12,
@@ -296,10 +260,10 @@
    "last_date": "2026-09-13"
   },
   "T1": {
-   "rating": 1952.6,
-   "w": 185,
+   "rating": 1968.0,
+   "w": 188,
    "l": 99,
-   "last_date": "2026-11-21"
+   "last_date": "2026-12-03"
   },
   "Team Benxxn": {
    "rating": 1526.8,
@@ -308,16 +272,16 @@
    "last_date": "2026-11-09"
   },
   "Team Liquid": {
-   "rating": 1704.2,
+   "rating": 1688.7,
    "w": 125,
-   "l": 85,
-   "last_date": "2026-11-01"
+   "l": 88,
+   "last_date": "2026-12-03"
   },
   "Team Peps": {
-   "rating": 1707.6,
+   "rating": 1678.5,
    "w": 79,
-   "l": 97,
-   "last_date": "2026-10-31"
+   "l": 100,
+   "last_date": "2026-12-03"
   },
   "Team Risk": {
    "rating": 1533.5,
@@ -330,12 +294,6 @@
    "w": 29,
    "l": 10,
    "last_date": "2026-07-09"
-  },
-  "Telacy": {
-   "rating": 1476.7,
-   "w": 3,
-   "l": 15,
-   "last_date": "2026-06-28"
   },
   "Thailand": {
    "rating": 1389.9,
@@ -362,10 +320,10 @@
    "last_date": "2026-07-09"
   },
   "Twisted Minds": {
-   "rating": 1776.4,
-   "w": 178,
-   "l": 86,
-   "last_date": "2026-11-01"
+   "rating": 1778.8,
+   "w": 179,
+   "l": 89,
+   "last_date": "2026-12-03"
   },
   "United Kingdom": {
    "rating": 1470.8,
@@ -398,10 +356,10 @@
    "last_date": "2026-10-24"
   },
   "Weibo Gaming": {
-   "rating": 1797.2,
-   "w": 99,
+   "rating": 1826.3,
+   "w": 102,
    "l": 43,
-   "last_date": "2026-11-07"
+   "last_date": "2026-12-03"
   },
   "ZANSIDE GAMING": {
    "rating": 1482.1,
@@ -410,10 +368,10 @@
    "last_date": "2026-11-01"
   },
   "ZETA DIVISION": {
-   "rating": 2011.1,
-   "w": 210,
-   "l": 102,
-   "last_date": "2026-11-21"
+   "rating": 2008.7,
+   "w": 213,
+   "l": 103,
+   "last_date": "2026-12-03"
   },
   "junjilopzfx0764": {
    "rating": 1459.2,

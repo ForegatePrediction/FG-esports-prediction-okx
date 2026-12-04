@@ -1,8 +1,8 @@
 {
  "game": "kog",
- "updated": "2026-12-03",
- "last_match_date": "2026-11-29",
- "source_matches": 9041,
+ "updated": "2026-12-04",
+ "last_match_date": "2026-12-03",
+ "source_matches": 9050,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 79,
@@ -32,10 +32,10 @@
    "last_date": "2026-08-08"
   },
   "ANK Gaming": {
-   "rating": 1636.9,
-   "w": 102,
+   "rating": 1651.8,
+   "w": 104,
    "l": 93,
-   "last_date": "2026-10-31"
+   "last_date": "2026-12-03"
   },
   "Aurora Gaming": {
    "rating": 1613.5,
@@ -50,10 +50,10 @@
    "last_date": "2026-11-22"
   },
   "BOOM Esports VN": {
-   "rating": 1530.9,
-   "w": 34,
-   "l": 24,
-   "last_date": "2026-10-17"
+   "rating": 1532.2,
+   "w": 36,
+   "l": 25,
+   "last_date": "2026-12-03"
   },
   "BOX Gaming": {
    "rating": 1502.5,
@@ -68,10 +68,10 @@
    "last_date": "2026-10-11"
   },
   "BanMei Gaming": {
-   "rating": 1442.1,
-   "w": 90,
-   "l": 99,
-   "last_date": "2026-10-11"
+   "rating": 1440.9,
+   "w": 91,
+   "l": 101,
+   "last_date": "2026-12-03"
   },
   "Blacklist International": {
    "rating": 1560.6,
@@ -80,10 +80,10 @@
    "last_date": "2026-08-04"
   },
   "Buriram United Esports": {
-   "rating": 1637.3,
-   "w": 165,
+   "rating": 1659.8,
+   "w": 167,
    "l": 109,
-   "last_date": "2026-10-25"
+   "last_date": "2026-12-03"
   },
   "China": {
    "rating": 1694.7,
@@ -98,10 +98,10 @@
    "last_date": "2026-11-22"
   },
   "Deep Cross Gaming": {
-   "rating": 1603.4,
+   "rating": 1567.2,
    "w": 121,
-   "l": 105,
-   "last_date": "2026-10-31"
+   "l": 107,
+   "last_date": "2026-12-03"
   },
   "Douyu Gaming": {
    "rating": 1429.4,
@@ -278,10 +278,10 @@
    "last_date": "2026-07-31"
   },
   "ONE Team": {
-   "rating": 1480.8,
-   "w": 97,
+   "rating": 1516.9,
+   "w": 99,
    "l": 96,
-   "last_date": "2026-10-10"
+   "last_date": "2026-12-03"
   },
   "One Star Esports": {
    "rating": 1442.3,
@@ -332,10 +332,10 @@
    "last_date": "2026-07-27"
   },
   "SOLYX ESPORTS": {
-   "rating": 1468.1,
+   "rating": 1453.3,
    "w": 63,
-   "l": 75,
-   "last_date": "2026-10-11"
+   "l": 77,
+   "last_date": "2026-12-03"
   },
   "SYGaming": {
    "rating": 1538.2,
@@ -344,10 +344,10 @@
    "last_date": "2026-09-19"
   },
   "Saigon Phantom": {
-   "rating": 1579.8,
+   "rating": 1557.3,
    "w": 175,
-   "l": 123,
-   "last_date": "2026-11-07"
+   "l": 125,
+   "last_date": "2026-12-03"
   },
   "Super Club": {
    "rating": 1429.5,
