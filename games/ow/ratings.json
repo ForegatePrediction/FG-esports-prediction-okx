@@ -1,8 +1,8 @@
 {
  "game": "ow",
- "updated": "2026-12-04",
- "last_match_date": "2026-12-03",
- "source_matches": 4701,
+ "updated": "2026-12-05",
+ "last_match_date": "2026-12-05",
+ "source_matches": 4727,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 62,
@@ -68,16 +68,16 @@
    "last_date": "2026-08-23"
   },
   "Crazy Raccoon": {
-   "rating": 1978.4,
-   "w": 242,
+   "rating": 2020.5,
+   "w": 245,
    "l": 95,
-   "last_date": "2026-12-03"
+   "last_date": "2026-12-05"
   },
   "Dallas Fuel": {
-   "rating": 1800.8,
-   "w": 62,
-   "l": 28,
-   "last_date": "2026-12-03"
+   "rating": 1800.4,
+   "w": 68,
+   "l": 33,
+   "last_date": "2026-12-05"
   },
   "Denmark": {
    "rating": 1442.3,
@@ -236,10 +236,10 @@
    "last_date": "2026-09-13"
   },
   "Spacestation Gaming": {
-   "rating": 1603.8,
-   "w": 137,
-   "l": 84,
-   "last_date": "2026-11-01"
+   "rating": 1606.8,
+   "w": 138,
+   "l": 87,
+   "last_date": "2026-12-04"
   },
   "Spain": {
    "rating": 1557.0,
@@ -260,10 +260,10 @@
    "last_date": "2026-09-13"
   },
   "T1": {
-   "rating": 1968.0,
-   "w": 188,
-   "l": 99,
-   "last_date": "2026-12-03"
+   "rating": 1971.1,
+   "w": 191,
+   "l": 100,
+   "last_date": "2026-12-05"
   },
   "Team Benxxn": {
    "rating": 1526.8,
@@ -272,16 +272,16 @@
    "last_date": "2026-11-09"
   },
   "Team Liquid": {
-   "rating": 1688.7,
-   "w": 125,
-   "l": 88,
-   "last_date": "2026-12-03"
+   "rating": 1690.3,
+   "w": 128,
+   "l": 93,
+   "last_date": "2026-12-05"
   },
   "Team Peps": {
-   "rating": 1678.5,
-   "w": 79,
-   "l": 100,
-   "last_date": "2026-12-03"
+   "rating": 1662.4,
+   "w": 81,
+   "l": 103,
+   "last_date": "2026-12-04"
   },
   "Team Risk": {
    "rating": 1533.5,
@@ -356,10 +356,10 @@
    "last_date": "2026-10-24"
   },
   "Weibo Gaming": {
-   "rating": 1826.3,
-   "w": 102,
-   "l": 43,
-   "last_date": "2026-12-03"
+   "rating": 1798.0,
+   "w": 104,
+   "l": 49,
+   "last_date": "2026-12-05"
   },
   "ZANSIDE GAMING": {
    "rating": 1482.1,
@@ -368,10 +368,10 @@
    "last_date": "2026-11-01"
   },
   "ZETA DIVISION": {
-   "rating": 2008.7,
-   "w": 213,
-   "l": 103,
-   "last_date": "2026-12-03"
+   "rating": 2003.8,
+   "w": 219,
+   "l": 106,
+   "last_date": "2026-12-05"
   },
   "junjilopzfx0764": {
    "rating": 1459.2,

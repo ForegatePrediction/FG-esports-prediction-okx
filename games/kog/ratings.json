@@ -1,8 +1,8 @@
 {
  "game": "kog",
- "updated": "2026-12-04",
- "last_match_date": "2026-12-03",
- "source_matches": 9050,
+ "updated": "2026-12-05",
+ "last_match_date": "2026-12-05",
+ "source_matches": 9066,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 79,
@@ -32,10 +32,10 @@
    "last_date": "2026-08-08"
   },
   "ANK Gaming": {
-   "rating": 1651.8,
-   "w": 104,
+   "rating": 1668.8,
+   "w": 106,
    "l": 93,
-   "last_date": "2026-12-03"
+   "last_date": "2026-12-05"
   },
   "Aurora Gaming": {
    "rating": 1613.5,
@@ -50,16 +50,16 @@
    "last_date": "2026-11-22"
   },
   "BOOM Esports VN": {
-   "rating": 1532.2,
+   "rating": 1507.2,
    "w": 36,
-   "l": 25,
-   "last_date": "2026-12-03"
+   "l": 27,
+   "last_date": "2026-12-05"
   },
   "BOX Gaming": {
-   "rating": 1502.5,
+   "rating": 1477.9,
    "w": 117,
-   "l": 127,
-   "last_date": "2026-10-25"
+   "l": 129,
+   "last_date": "2026-12-04"
   },
   "Bacon Time": {
    "rating": 1483.5,
@@ -122,16 +122,16 @@
    "last_date": "2026-11-05"
   },
   "FPT Polytechnic": {
-   "rating": 1704.6,
-   "w": 131,
-   "l": 124,
-   "last_date": "2026-11-07"
+   "rating": 1695.2,
+   "w": 133,
+   "l": 125,
+   "last_date": "2026-12-04"
   },
   "FULL SENSE": {
-   "rating": 1614.1,
+   "rating": 1580.7,
    "w": 172,
-   "l": 92,
-   "last_date": "2026-10-25"
+   "l": 94,
+   "last_date": "2026-12-04"
   },
   "GAM Esports": {
    "rating": 1461.3,
@@ -164,10 +164,10 @@
    "last_date": "2026-09-28"
   },
   "Hong Kong Attitude": {
-   "rating": 1528.0,
-   "w": 82,
-   "l": 96,
-   "last_date": "2026-10-17"
+   "rating": 1553.0,
+   "w": 85,
+   "l": 98,
+   "last_date": "2026-12-05"
   },
   "Hydra Esports": {
    "rating": 1272.5,
@@ -218,10 +218,10 @@
    "last_date": "2026-11-22"
   },
   "King of Gamers Club": {
-   "rating": 1517.1,
+   "rating": 1496.5,
    "w": 93,
-   "l": 109,
-   "last_date": "2026-10-10"
+   "l": 111,
+   "last_date": "2026-12-04"
   },
   "Koala Game": {
    "rating": 1436.4,
@@ -278,10 +278,10 @@
    "last_date": "2026-07-31"
   },
   "ONE Team": {
-   "rating": 1516.9,
+   "rating": 1499.8,
    "w": 99,
-   "l": 96,
-   "last_date": "2026-12-03"
+   "l": 98,
+   "last_date": "2026-12-05"
   },
   "One Star Esports": {
    "rating": 1442.3,
@@ -398,10 +398,10 @@
    "last_date": "2026-07-26"
   },
   "Tenacity": {
-   "rating": 1498.2,
-   "w": 67,
-   "l": 61,
-   "last_date": "2026-10-24"
+   "rating": 1507.7,
+   "w": 68,
+   "l": 63,
+   "last_date": "2026-12-04"
   },
   "Titan King's Legion": {
    "rating": 1477.8,
@@ -428,10 +428,10 @@
    "last_date": "2026-08-06"
   },
   "WANIN Flash Wolves": {
-   "rating": 1532.3,
-   "w": 147,
+   "rating": 1581.9,
+   "w": 151,
    "l": 97,
-   "last_date": "2026-10-18"
+   "last_date": "2026-12-05"
   },
   "WLT Esports Club": {
    "rating": 1541.7,
@@ -470,10 +470,10 @@
    "last_date": "2026-09-07"
   },
   "eArena": {
-   "rating": 1599.9,
-   "w": 122,
-   "l": 110,
-   "last_date": "2026-10-24"
+   "rating": 1629.1,
+   "w": 126,
+   "l": 111,
+   "last_date": "2026-12-05"
   },
   "eStar Pro": {
    "rating": 1410.1,
