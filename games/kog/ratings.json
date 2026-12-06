@@ -1,8 +1,8 @@
 {
  "game": "kog",
- "updated": "2026-12-05",
- "last_match_date": "2026-12-05",
- "source_matches": 9066,
+ "updated": "2026-12-06",
+ "last_match_date": "2026-12-06",
+ "source_matches": 9074,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 79,
@@ -56,10 +56,10 @@
    "last_date": "2026-12-05"
   },
   "BOX Gaming": {
-   "rating": 1477.9,
-   "w": 117,
+   "rating": 1511.6,
+   "w": 119,
    "l": 129,
-   "last_date": "2026-12-04"
+   "last_date": "2026-12-06"
   },
   "Bacon Time": {
    "rating": 1483.5,
@@ -80,10 +80,10 @@
    "last_date": "2026-08-04"
   },
   "Buriram United Esports": {
-   "rating": 1659.8,
+   "rating": 1635.6,
    "w": 167,
-   "l": 109,
-   "last_date": "2026-12-03"
+   "l": 111,
+   "last_date": "2026-12-05"
   },
   "China": {
    "rating": 1694.7,
@@ -98,10 +98,10 @@
    "last_date": "2026-11-22"
   },
   "Deep Cross Gaming": {
-   "rating": 1567.2,
+   "rating": 1533.6,
    "w": 121,
-   "l": 107,
-   "last_date": "2026-12-03"
+   "l": 109,
+   "last_date": "2026-12-06"
   },
   "Douyu Gaming": {
    "rating": 1429.4,
@@ -122,16 +122,16 @@
    "last_date": "2026-11-05"
   },
   "FPT Polytechnic": {
-   "rating": 1695.2,
-   "w": 133,
+   "rating": 1719.3,
+   "w": 135,
    "l": 125,
-   "last_date": "2026-12-04"
+   "last_date": "2026-12-05"
   },
   "FULL SENSE": {
-   "rating": 1580.7,
-   "w": 172,
+   "rating": 1602.0,
+   "w": 174,
    "l": 94,
-   "last_date": "2026-12-04"
+   "last_date": "2026-12-06"
   },
   "GAM Esports": {
    "rating": 1461.3,
@@ -218,10 +218,10 @@
    "last_date": "2026-11-22"
   },
   "King of Gamers Club": {
-   "rating": 1496.5,
-   "w": 93,
+   "rating": 1528.0,
+   "w": 95,
    "l": 111,
-   "last_date": "2026-12-04"
+   "last_date": "2026-12-06"
   },
   "Koala Game": {
    "rating": 1436.4,
@@ -344,10 +344,10 @@
    "last_date": "2026-09-19"
   },
   "Saigon Phantom": {
-   "rating": 1557.3,
+   "rating": 1525.8,
    "w": 175,
-   "l": 125,
-   "last_date": "2026-12-03"
+   "l": 127,
+   "last_date": "2026-12-06"
   },
   "Super Club": {
    "rating": 1429.5,
@@ -398,10 +398,10 @@
    "last_date": "2026-07-26"
   },
   "Tenacity": {
-   "rating": 1507.7,
+   "rating": 1486.3,
    "w": 68,
-   "l": 63,
-   "last_date": "2026-12-04"
+   "l": 65,
+   "last_date": "2026-12-06"
   },
   "Titan King's Legion": {
    "rating": 1477.8,
