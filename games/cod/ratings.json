@@ -1,8 +1,8 @@
 {
  "game": "cod",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "last_match_date": "2026-12-06",
- "source_matches": 2943,
+ "source_matches": 2959,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 32,
@@ -32,10 +32,10 @@
    "last_date": "2026-08-07"
   },
   "Cloud9 New York": {
-   "rating": 1547.2,
-   "w": 115,
-   "l": 198,
-   "last_date": "2026-12-05"
+   "rating": 1511.8,
+   "w": 117,
+   "l": 201,
+   "last_date": "2026-12-06"
   },
   "FaZe Clan": {
    "rating": 1482.8,
@@ -62,9 +62,9 @@
    "last_date": "2026-11-07"
   },
   "Gentle Green": {
-   "rating": 1488.2,
+   "rating": 1461.1,
    "w": 4,
-   "l": 5,
+   "l": 8,
    "last_date": "2026-12-06"
   },
   "Gentle Mates": {
@@ -80,22 +80,22 @@
    "last_date": "2026-12-05"
   },
   "Huntsmen": {
-   "rating": 1520.2,
+   "rating": 1490.4,
    "w": 19,
-   "l": 26,
-   "last_date": "2026-12-05"
+   "l": 29,
+   "last_date": "2026-12-06"
   },
   "Los Angeles Thieves": {
-   "rating": 1598.1,
-   "w": 303,
+   "rating": 1625.2,
+   "w": 306,
    "l": 176,
-   "last_date": "2026-12-05"
+   "last_date": "2026-12-06"
   },
   "M80 Boston": {
-   "rating": 1440.7,
-   "w": 4,
-   "l": 9,
-   "last_date": "2026-12-05"
+   "rating": 1476.1,
+   "w": 7,
+   "l": 11,
+   "last_date": "2026-12-06"
   },
   "Miami Heretics": {
    "rating": 1477.3,
@@ -134,10 +134,10 @@
    "last_date": "2026-12-05"
   },
   "Paris Gentle Mates": {
-   "rating": 1603.9,
-   "w": 139,
+   "rating": 1633.6,
+   "w": 142,
    "l": 122,
-   "last_date": "2026-12-05"
+   "last_date": "2026-12-06"
   },
   "Project Notorious": {
    "rating": 1502.3,
@@ -146,10 +146,10 @@
    "last_date": "2026-08-07"
   },
   "Riyadh Falcons": {
-   "rating": 1523.7,
-   "w": 110,
-   "l": 105,
-   "last_date": "2026-12-05"
+   "rating": 1486.1,
+   "w": 112,
+   "l": 108,
+   "last_date": "2026-12-06"
   },
   "Stallions": {
    "rating": 1406.5,
@@ -194,10 +194,10 @@
    "last_date": "2026-12-05"
   },
   "Vancouver Surge": {
-   "rating": 1403.1,
-   "w": 173,
-   "l": 213,
-   "last_date": "2026-12-05"
+   "rating": 1440.7,
+   "w": 176,
+   "l": 215,
+   "last_date": "2026-12-06"
   }
  }
 }

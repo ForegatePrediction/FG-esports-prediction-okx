@@ -1,8 +1,8 @@
 {
  "game": "kog",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "last_match_date": "2026-12-06",
- "source_matches": 9074,
+ "source_matches": 9076,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 79,
@@ -68,10 +68,10 @@
    "last_date": "2026-10-11"
   },
   "BanMei Gaming": {
-   "rating": 1440.9,
-   "w": 91,
+   "rating": 1468.7,
+   "w": 93,
    "l": 101,
-   "last_date": "2026-12-03"
+   "last_date": "2026-12-06"
   },
   "Blacklist International": {
    "rating": 1560.6,
@@ -332,10 +332,10 @@
    "last_date": "2026-07-27"
   },
   "SOLYX ESPORTS": {
-   "rating": 1453.3,
+   "rating": 1425.4,
    "w": 63,
-   "l": 77,
-   "last_date": "2026-12-03"
+   "l": 79,
+   "last_date": "2026-12-06"
   },
   "SYGaming": {
    "rating": 1538.2,
