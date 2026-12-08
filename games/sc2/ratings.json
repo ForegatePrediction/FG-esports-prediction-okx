@@ -1,24 +1,12 @@
 {
  "game": "sc2",
- "updated": "2026-12-07",
- "last_match_date": "2026-11-29",
- "source_matches": 5480,
+ "updated": "2026-12-08",
+ "last_match_date": "2026-12-08",
+ "source_matches": 5491,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 51,
+ "n_teams": 37,
  "teams": {
-  "Arrogfire": {
-   "rating": 1455.6,
-   "w": 8,
-   "l": 15,
-   "last_date": "2026-07-03"
-  },
-  "BabyMarine": {
-   "rating": 1410.3,
-   "w": 22,
-   "l": 27,
-   "last_date": "2026-07-04"
-  },
   "Bunny": {
    "rating": 1512.4,
    "w": 89,
@@ -26,22 +14,16 @@
    "last_date": "2026-10-27"
   },
   "ByuN": {
-   "rating": 1637.7,
-   "w": 227,
-   "l": 278,
-   "last_date": "2026-11-27"
-  },
-  "Cellsidus": {
-   "rating": 1354.9,
-   "w": 2,
-   "l": 9,
-   "last_date": "2026-07-04"
+   "rating": 1666.3,
+   "w": 231,
+   "l": 280,
+   "last_date": "2026-12-08"
   },
   "Classic": {
-   "rating": 1660.4,
-   "w": 305,
-   "l": 241,
-   "last_date": "2026-11-28"
+   "rating": 1708.3,
+   "w": 309,
+   "l": 242,
+   "last_date": "2026-12-08"
   },
   "Clem": {
    "rating": 1699.3,
@@ -55,29 +37,11 @@
    "l": 243,
    "last_date": "2026-09-25"
   },
-  "Elazer": {
-   "rating": 1530.3,
-   "w": 35,
-   "l": 42,
-   "last_date": "2026-07-05"
-  },
-  "Fjant": {
-   "rating": 1404.5,
-   "w": 18,
-   "l": 27,
-   "last_date": "2026-07-04"
-  },
   "GamerRichy": {
    "rating": 1484.9,
    "w": 3,
    "l": 5,
    "last_date": "2026-11-21"
-  },
-  "Gerald": {
-   "rating": 1441.8,
-   "w": 70,
-   "l": 120,
-   "last_date": "2026-07-04"
   },
   "GgMaChine": {
    "rating": 1464.5,
@@ -92,34 +56,16 @@
    "last_date": "2026-07-24"
   },
   "GuMiHo": {
-   "rating": 1470.2,
+   "rating": 1446.5,
    "w": 72,
-   "l": 97,
-   "last_date": "2026-10-29"
-  },
-  "Harstem": {
-   "rating": 1386.4,
-   "w": 29,
-   "l": 51,
-   "last_date": "2026-07-05"
+   "l": 101,
+   "last_date": "2026-12-08"
   },
   "HeRoMaRinE": {
    "rating": 1573.1,
    "w": 66,
    "l": 64,
    "last_date": "2026-09-26"
-  },
-  "HolyHit": {
-   "rating": 1278.7,
-   "w": 2,
-   "l": 19,
-   "last_date": "2026-07-03"
-  },
-  "Jumy": {
-   "rating": 1341.5,
-   "w": 18,
-   "l": 42,
-   "last_date": "2026-07-03"
   },
   "Krystianer": {
    "rating": 1522.7,
@@ -138,12 +84,6 @@
    "w": 2,
    "l": 26,
    "last_date": "2026-07-21"
-  },
-  "Lorimbo": {
-   "rating": 1437.9,
-   "w": 4,
-   "l": 9,
-   "last_date": "2026-07-03"
   },
   "MaNa": {
    "rating": 1383.7,
@@ -211,12 +151,6 @@
    "l": 277,
    "last_date": "2026-11-26"
   },
-  "SKillous": {
-   "rating": 1571.0,
-   "w": 93,
-   "l": 99,
-   "last_date": "2026-07-05"
-  },
   "Scarlett": {
    "rating": 1564.0,
    "w": 30,
@@ -241,17 +175,11 @@
    "l": 21,
    "last_date": "2026-11-21"
   },
-  "ShoWTimE": {
-   "rating": 1570.4,
-   "w": 147,
-   "l": 126,
-   "last_date": "2026-07-03"
-  },
   "Solar": {
-   "rating": 1788.0,
-   "w": 258,
-   "l": 234,
-   "last_date": "2026-11-29"
+   "rating": 1735.2,
+   "w": 261,
+   "l": 238,
+   "last_date": "2026-12-08"
   },
   "Spirit": {
    "rating": 1517.8,
@@ -264,12 +192,6 @@
    "w": 4,
    "l": 8,
    "last_date": "2026-07-19"
-  },
-  "Vaeda": {
-   "rating": 1306.2,
-   "w": 5,
-   "l": 21,
-   "last_date": "2026-07-04"
   },
   "Zoun": {
    "rating": 1521.0,
@@ -288,12 +210,6 @@
    "w": 41,
    "l": 58,
    "last_date": "2026-07-31"
-  },
-  "sebesdes": {
-   "rating": 1422.3,
-   "w": 12,
-   "l": 18,
-   "last_date": "2026-07-03"
   },
   "trigger": {
    "rating": 1524.6,
