@@ -1,17 +1,17 @@
 {
  "game": "sc2",
- "updated": "2026-12-08",
- "last_match_date": "2026-12-08",
- "source_matches": 5491,
+ "updated": "2026-12-09",
+ "last_match_date": "2026-12-09",
+ "source_matches": 5503,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 37,
+ "n_teams": 38,
  "teams": {
   "Bunny": {
-   "rating": 1512.4,
-   "w": 89,
-   "l": 112,
-   "last_date": "2026-10-27"
+   "rating": 1491.9,
+   "w": 90,
+   "l": 116,
+   "last_date": "2026-12-09"
   },
   "ByuN": {
    "rating": 1666.3,
@@ -36,6 +36,12 @@
    "w": 267,
    "l": 243,
    "last_date": "2026-09-25"
+  },
+  "Dark": {
+   "rating": 1576.1,
+   "w": 40,
+   "l": 54,
+   "last_date": "2026-12-09"
   },
   "GamerRichy": {
    "rating": 1484.9,
@@ -92,10 +98,10 @@
    "last_date": "2026-07-24"
   },
   "Maru": {
-   "rating": 1701.4,
-   "w": 138,
-   "l": 105,
-   "last_date": "2026-11-18"
+   "rating": 1734.5,
+   "w": 142,
+   "l": 106,
+   "last_date": "2026-12-09"
   },
   "MaxPax": {
    "rating": 1698.8,
@@ -200,10 +206,10 @@
    "last_date": "2026-10-22"
   },
   "herO": {
-   "rating": 1833.6,
-   "w": 422,
-   "l": 262,
-   "last_date": "2026-11-29"
+   "rating": 1792.7,
+   "w": 426,
+   "l": 265,
+   "last_date": "2026-12-09"
   },
   "sOs": {
    "rating": 1437.4,

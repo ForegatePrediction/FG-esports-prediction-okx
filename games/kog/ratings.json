@@ -1,8 +1,8 @@
 {
  "game": "kog",
- "updated": "2026-12-08",
- "last_match_date": "2026-12-06",
- "source_matches": 9076,
+ "updated": "2026-12-09",
+ "last_match_date": "2026-12-09",
+ "source_matches": 9088,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 79,
@@ -32,10 +32,10 @@
    "last_date": "2026-08-08"
   },
   "ANK Gaming": {
-   "rating": 1668.8,
-   "w": 106,
+   "rating": 1703.2,
+   "w": 109,
    "l": 93,
-   "last_date": "2026-12-05"
+   "last_date": "2026-12-09"
   },
   "Aurora Gaming": {
    "rating": 1613.5,
@@ -68,10 +68,10 @@
    "last_date": "2026-10-11"
   },
   "BanMei Gaming": {
-   "rating": 1468.7,
-   "w": 93,
-   "l": 101,
-   "last_date": "2026-12-06"
+   "rating": 1463.0,
+   "w": 94,
+   "l": 103,
+   "last_date": "2026-12-09"
   },
   "Blacklist International": {
    "rating": 1560.6,
@@ -80,10 +80,10 @@
    "last_date": "2026-08-04"
   },
   "Buriram United Esports": {
-   "rating": 1635.6,
-   "w": 167,
+   "rating": 1659.9,
+   "w": 169,
    "l": 111,
-   "last_date": "2026-12-05"
+   "last_date": "2026-12-09"
   },
   "China": {
    "rating": 1694.7,
@@ -122,16 +122,16 @@
    "last_date": "2026-11-05"
   },
   "FPT Polytechnic": {
-   "rating": 1719.3,
-   "w": 135,
-   "l": 125,
-   "last_date": "2026-12-05"
+   "rating": 1728.3,
+   "w": 138,
+   "l": 126,
+   "last_date": "2026-12-09"
   },
   "FULL SENSE": {
-   "rating": 1602.0,
+   "rating": 1577.7,
    "w": 174,
-   "l": 94,
-   "last_date": "2026-12-06"
+   "l": 96,
+   "last_date": "2026-12-09"
   },
   "GAM Esports": {
    "rating": 1461.3,
@@ -164,10 +164,10 @@
    "last_date": "2026-09-28"
   },
   "Hong Kong Attitude": {
-   "rating": 1553.0,
-   "w": 85,
-   "l": 98,
-   "last_date": "2026-12-05"
+   "rating": 1558.7,
+   "w": 87,
+   "l": 99,
+   "last_date": "2026-12-09"
   },
   "Hydra Esports": {
    "rating": 1272.5,
@@ -428,10 +428,10 @@
    "last_date": "2026-08-06"
   },
   "WANIN Flash Wolves": {
-   "rating": 1581.9,
-   "w": 151,
-   "l": 97,
-   "last_date": "2026-12-05"
+   "rating": 1573.0,
+   "w": 152,
+   "l": 100,
+   "last_date": "2026-12-09"
   },
   "WLT Esports Club": {
    "rating": 1541.7,
@@ -470,10 +470,10 @@
    "last_date": "2026-09-07"
   },
   "eArena": {
-   "rating": 1629.1,
+   "rating": 1594.7,
    "w": 126,
-   "l": 111,
-   "last_date": "2026-12-05"
+   "l": 114,
+   "last_date": "2026-12-09"
   },
   "eStar Pro": {
    "rating": 1410.1,
