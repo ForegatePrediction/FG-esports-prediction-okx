@@ -1,8 +1,8 @@
 {
  "game": "sc2",
- "updated": "2026-12-09",
- "last_match_date": "2026-12-09",
- "source_matches": 5503,
+ "updated": "2026-12-10",
+ "last_match_date": "2026-12-10",
+ "source_matches": 5522,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 38,
@@ -38,10 +38,10 @@
    "last_date": "2026-09-25"
   },
   "Dark": {
-   "rating": 1576.1,
-   "w": 40,
-   "l": 54,
-   "last_date": "2026-12-09"
+   "rating": 1617.5,
+   "w": 43,
+   "l": 55,
+   "last_date": "2026-12-10"
   },
   "GamerRichy": {
    "rating": 1484.9,
@@ -134,10 +134,10 @@
    "last_date": "2026-08-04"
   },
   "Percival": {
-   "rating": 1596.0,
-   "w": 81,
-   "l": 117,
-   "last_date": "2026-11-26"
+   "rating": 1611.8,
+   "w": 85,
+   "l": 120,
+   "last_date": "2026-12-10"
   },
   "Reynor": {
    "rating": 1732.3,
@@ -146,16 +146,16 @@
    "last_date": "2026-11-07"
   },
   "Rogue": {
-   "rating": 1633.1,
-   "w": 238,
-   "l": 251,
-   "last_date": "2026-11-29"
+   "rating": 1579.3,
+   "w": 242,
+   "l": 259,
+   "last_date": "2026-12-10"
   },
   "SHIN": {
-   "rating": 1692.9,
-   "w": 289,
-   "l": 277,
-   "last_date": "2026-11-26"
+   "rating": 1714.6,
+   "w": 293,
+   "l": 278,
+   "last_date": "2026-12-10"
   },
   "Scarlett": {
    "rating": 1564.0,
@@ -182,10 +182,10 @@
    "last_date": "2026-11-21"
   },
   "Solar": {
-   "rating": 1735.2,
-   "w": 261,
-   "l": 238,
-   "last_date": "2026-12-08"
+   "rating": 1713.9,
+   "w": 263,
+   "l": 240,
+   "last_date": "2026-12-10"
   },
   "Spirit": {
    "rating": 1517.8,
@@ -200,10 +200,10 @@
    "last_date": "2026-07-19"
   },
   "Zoun": {
-   "rating": 1521.0,
-   "w": 255,
-   "l": 261,
-   "last_date": "2026-10-22"
+   "rating": 1517.3,
+   "w": 257,
+   "l": 265,
+   "last_date": "2026-12-10"
   },
   "herO": {
    "rating": 1792.7,

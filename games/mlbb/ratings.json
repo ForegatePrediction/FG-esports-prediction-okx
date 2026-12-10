@@ -1,8 +1,8 @@
 {
  "game": "mlbb",
- "updated": "2026-12-09",
- "last_match_date": "2026-12-09",
- "source_matches": 5557,
+ "updated": "2026-12-10",
+ "last_match_date": "2026-12-10",
+ "source_matches": 5567,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 92,
@@ -68,10 +68,10 @@
    "last_date": "2026-10-25"
   },
   "Bacon Time": {
-   "rating": 1612.0,
+   "rating": 1572.9,
    "w": 39,
-   "l": 22,
-   "last_date": "2026-12-09"
+   "l": 24,
+   "last_date": "2026-12-10"
   },
   "Bigetron MY by VIT": {
    "rating": 1473.4,
