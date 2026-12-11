@@ -1,8 +1,8 @@
 {
  "game": "valorant",
- "updated": "2026-12-10",
- "last_match_date": "2026-12-10",
- "source_matches": 11365,
+ "updated": "2026-12-11",
+ "last_match_date": "2026-12-11",
+ "source_matches": 11405,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 237,
@@ -26,10 +26,10 @@
    "last_date": "2026-12-05"
   },
   "100 Thieves": {
-   "rating": 1733.8,
-   "w": 80,
-   "l": 57,
-   "last_date": "2026-10-17"
+   "rating": 1717.8,
+   "w": 82,
+   "l": 60,
+   "last_date": "2026-12-11"
   },
   "2GAME Esports": {
    "rating": 1669.0,
@@ -92,10 +92,10 @@
    "last_date": "2026-10-14"
   },
   "All Gamers": {
-   "rating": 1474.7,
-   "w": 70,
-   "l": 57,
-   "last_date": "2026-09-06"
+   "rating": 1520.7,
+   "w": 73,
+   "l": 59,
+   "last_date": "2026-12-11"
   },
   "Alter Ego x Kertanegara": {
    "rating": 1500.8,
@@ -374,10 +374,10 @@
    "last_date": "2026-10-24"
   },
   "Fancy United": {
-   "rating": 1687.6,
+   "rating": 1654.4,
    "w": 55,
-   "l": 34,
-   "last_date": "2026-12-09"
+   "l": 36,
+   "last_date": "2026-12-11"
   },
   "Fennel": {
    "rating": 1526.1,
@@ -410,10 +410,10 @@
    "last_date": "2026-10-15"
   },
   "Fnatic": {
-   "rating": 1571.8,
-   "w": 81,
-   "l": 64,
-   "last_date": "2026-12-06"
+   "rating": 1614.6,
+   "w": 86,
+   "l": 67,
+   "last_date": "2026-12-11"
   },
   "Fourdaboy": {
    "rating": 1454.7,
@@ -440,10 +440,10 @@
    "last_date": "2026-11-25"
   },
   "G2 Esports": {
-   "rating": 1684.3,
-   "w": 107,
-   "l": 64,
-   "last_date": "2026-10-16"
+   "rating": 1674.6,
+   "w": 111,
+   "l": 67,
+   "last_date": "2026-12-11"
   },
   "G2 Gozen": {
    "rating": 1643.9,
@@ -464,10 +464,10 @@
    "last_date": "2026-08-17"
   },
   "GODX": {
-   "rating": 1611.5,
-   "w": 20,
-   "l": 12,
-   "last_date": "2026-12-10"
+   "rating": 1597.8,
+   "w": 21,
+   "l": 14,
+   "last_date": "2026-12-11"
   },
   "Galatasaray Esports": {
    "rating": 1591.4,
@@ -668,10 +668,10 @@
    "last_date": "2026-11-22"
   },
   "LOUD": {
-   "rating": 1749.0,
-   "w": 46,
-   "l": 49,
-   "last_date": "2026-10-18"
+   "rating": 1735.6,
+   "w": 48,
+   "l": 51,
+   "last_date": "2026-12-11"
   },
   "Leones": {
    "rating": 1675.4,
@@ -800,10 +800,10 @@
    "last_date": "2026-12-06"
   },
   "Murash": {
-   "rating": 1511.5,
-   "w": 9,
-   "l": 10,
-   "last_date": "2026-12-05"
+   "rating": 1523.6,
+   "w": 11,
+   "l": 12,
+   "last_date": "2026-12-11"
   },
   "NAVI Junior": {
    "rating": 1672.0,
@@ -938,10 +938,10 @@
    "last_date": "2026-11-28"
   },
   "QT DIG∞": {
-   "rating": 1572.7,
-   "w": 39,
+   "rating": 1594.9,
+   "w": 41,
    "l": 33,
-   "last_date": "2026-12-05"
+   "last_date": "2026-12-11"
   },
   "Qian Xing Gaming": {
    "rating": 1276.0,
@@ -1010,10 +1010,10 @@
    "last_date": "2026-09-16"
   },
   "SCARZ": {
-   "rating": 1588.1,
+   "rating": 1553.7,
    "w": 7,
-   "l": 4,
-   "last_date": "2026-12-06"
+   "l": 6,
+   "last_date": "2026-12-11"
   },
   "SEC": {
    "rating": 1501.5,
@@ -1088,10 +1088,10 @@
    "last_date": "2026-09-16"
   },
   "Sentinels": {
-   "rating": 1507.7,
-   "w": 64,
-   "l": 53,
-   "last_date": "2026-08-22"
+   "rating": 1513.0,
+   "w": 66,
+   "l": 55,
+   "last_date": "2026-12-10"
   },
   "Seventh Letter Gaming": {
    "rating": 1552.2,
@@ -1100,16 +1100,16 @@
    "last_date": "2026-11-21"
   },
   "Sharper Esport": {
-   "rating": 1623.7,
-   "w": 57,
-   "l": 41,
-   "last_date": "2026-12-10"
+   "rating": 1637.4,
+   "w": 59,
+   "l": 42,
+   "last_date": "2026-12-11"
   },
   "Shopify Rebellion Black": {
-   "rating": 1725.8,
-   "w": 85,
-   "l": 54,
-   "last_date": "2026-12-06"
+   "rating": 1720.9,
+   "w": 88,
+   "l": 56,
+   "last_date": "2026-12-11"
   },
   "Shopify Rebellion Gold": {
    "rating": 1671.0,
@@ -1142,10 +1142,10 @@
    "last_date": "2026-11-28"
   },
   "T1": {
-   "rating": 1628.0,
-   "w": 79,
-   "l": 59,
-   "last_date": "2026-10-11"
+   "rating": 1591.2,
+   "w": 80,
+   "l": 63,
+   "last_date": "2026-12-11"
   },
   "TEC Esports": {
    "rating": 1469.9,
@@ -1160,10 +1160,10 @@
    "last_date": "2026-10-01"
   },
   "Team Envy": {
-   "rating": 1594.6,
-   "w": 70,
-   "l": 62,
-   "last_date": "2026-12-05"
+   "rating": 1607.4,
+   "w": 73,
+   "l": 64,
+   "last_date": "2026-12-11"
   },
   "Team Falcons VEGA": {
    "rating": 1601.1,
@@ -1232,10 +1232,10 @@
    "last_date": "2026-12-05"
   },
   "Team Vitality": {
-   "rating": 1722.8,
-   "w": 79,
-   "l": 56,
-   "last_date": "2026-10-18"
+   "rating": 1676.9,
+   "w": 81,
+   "l": 59,
+   "last_date": "2026-12-11"
   },
   "Team Z": {
    "rating": 1685.3,
@@ -1370,16 +1370,16 @@
    "last_date": "2026-10-01"
   },
   "Xipto Esports": {
-   "rating": 1605.4,
-   "w": 33,
+   "rating": 1638.6,
+   "w": 35,
    "l": 28,
-   "last_date": "2026-12-08"
+   "last_date": "2026-12-11"
   },
   "YFP Gaming": {
-   "rating": 1600.8,
-   "w": 42,
-   "l": 36,
-   "last_date": "2026-12-06"
+   "rating": 1592.0,
+   "w": 44,
+   "l": 39,
+   "last_date": "2026-12-11"
   },
   "Yew Reign Gaming": {
    "rating": 1465.6,
@@ -1394,10 +1394,10 @@
    "last_date": "2026-11-27"
   },
   "ZETA DIVISION": {
-   "rating": 1397.1,
-   "w": 22,
-   "l": 47,
-   "last_date": "2026-08-22"
+   "rating": 1426.1,
+   "w": 24,
+   "l": 49,
+   "last_date": "2026-12-11"
   },
   "counterfeit": {
    "rating": 1550.1,

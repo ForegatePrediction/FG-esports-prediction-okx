@@ -1,8 +1,8 @@
 {
  "game": "sc2",
- "updated": "2026-12-10",
- "last_match_date": "2026-12-10",
- "source_matches": 5522,
+ "updated": "2026-12-11",
+ "last_match_date": "2026-12-11",
+ "source_matches": 5532,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 38,
@@ -20,10 +20,10 @@
    "last_date": "2026-12-08"
   },
   "Classic": {
-   "rating": 1708.3,
-   "w": 309,
-   "l": 242,
-   "last_date": "2026-12-08"
+   "rating": 1724.6,
+   "w": 313,
+   "l": 244,
+   "last_date": "2026-12-11"
   },
   "Clem": {
    "rating": 1699.3,
@@ -152,10 +152,10 @@
    "last_date": "2026-12-10"
   },
   "SHIN": {
-   "rating": 1714.6,
+   "rating": 1675.6,
    "w": 293,
-   "l": 278,
-   "last_date": "2026-12-10"
+   "l": 282,
+   "last_date": "2026-12-11"
   },
   "Scarlett": {
    "rating": 1564.0,
@@ -182,10 +182,10 @@
    "last_date": "2026-11-21"
   },
   "Solar": {
-   "rating": 1713.9,
-   "w": 263,
-   "l": 240,
-   "last_date": "2026-12-10"
+   "rating": 1697.6,
+   "w": 265,
+   "l": 244,
+   "last_date": "2026-12-11"
   },
   "Spirit": {
    "rating": 1517.8,
@@ -206,10 +206,10 @@
    "last_date": "2026-12-10"
   },
   "herO": {
-   "rating": 1792.7,
-   "w": 426,
+   "rating": 1831.8,
+   "w": 430,
    "l": 265,
-   "last_date": "2026-12-09"
+   "last_date": "2026-12-11"
   },
   "sOs": {
    "rating": 1437.4,

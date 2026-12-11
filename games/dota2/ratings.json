@@ -1,8 +1,8 @@
 {
  "game": "dota2",
- "updated": "2026-12-10",
- "last_match_date": "2026-12-10",
- "source_matches": 17665,
+ "updated": "2026-12-11",
+ "last_match_date": "2026-12-11",
+ "source_matches": 17683,
  "scale": 400,
  "shrink": 0.7,
  "n_teams": 152,
@@ -50,9 +50,9 @@
    "last_date": "2026-10-18"
   },
   "Amaru Gaming": {
-   "rating": 1502.5,
+   "rating": 1467.7,
    "w": 69,
-   "l": 82,
+   "l": 84,
    "last_date": "2026-12-10"
   },
   "Argentina": {
@@ -170,10 +170,10 @@
    "last_date": "2026-09-12"
   },
   "DO KONCA": {
-   "rating": 1679.8,
-   "w": 14,
+   "rating": 1716.7,
+   "w": 16,
    "l": 18,
-   "last_date": "2026-12-09"
+   "last_date": "2026-12-11"
   },
   "DYNASTY": {
    "rating": 1525.0,
@@ -272,10 +272,10 @@
    "last_date": "2026-08-10"
   },
   "Inner Circle x Insanity": {
-   "rating": 1604.4,
-   "w": 187,
-   "l": 201,
-   "last_date": "2026-12-07"
+   "rating": 1591.3,
+   "w": 188,
+   "l": 203,
+   "last_date": "2026-12-11"
   },
   "InterActive Philippines": {
    "rating": 1421.8,
@@ -308,10 +308,10 @@
    "last_date": "2026-11-09"
   },
   "Kalmychata": {
-   "rating": 1607.1,
-   "w": 195,
-   "l": 170,
-   "last_date": "2026-12-09"
+   "rating": 1635.0,
+   "w": 199,
+   "l": 171,
+   "last_date": "2026-12-11"
   },
   "Klim Sani4": {
    "rating": 1709.7,
@@ -344,10 +344,10 @@
    "last_date": "2026-10-17"
   },
   "LGD Gaming": {
-   "rating": 1785.6,
-   "w": 87,
-   "l": 75,
-   "last_date": "2026-12-10"
+   "rating": 1786.3,
+   "w": 88,
+   "l": 77,
+   "last_date": "2026-12-11"
   },
   "Legends Gaming": {
    "rating": 1548.8,
@@ -374,10 +374,10 @@
    "last_date": "2026-11-10"
   },
   "MODUS": {
-   "rating": 1543.9,
-   "w": 43,
-   "l": 49,
-   "last_date": "2026-12-10"
+   "rating": 1564.5,
+   "w": 45,
+   "l": 50,
+   "last_date": "2026-12-11"
   },
   "MOUZ": {
    "rating": 1521.0,
@@ -404,10 +404,10 @@
    "last_date": "2026-09-24"
   },
   "Natus Vincere": {
-   "rating": 1923.6,
-   "w": 258,
-   "l": 182,
-   "last_date": "2026-12-09"
+   "rating": 1915.0,
+   "w": 259,
+   "l": 184,
+   "last_date": "2026-12-10"
   },
   "Nemiga Gaming": {
    "rating": 1607.8,
@@ -500,10 +500,10 @@
    "last_date": "2026-09-15"
   },
   "Red John": {
-   "rating": 1437.8,
+   "rating": 1422.9,
    "w": 9,
-   "l": 15,
-   "last_date": "2026-12-08"
+   "l": 17,
+   "last_date": "2026-12-10"
   },
   "Resp Gaming": {
    "rating": 1342.6,
@@ -662,16 +662,16 @@
    "last_date": "2026-11-02"
   },
   "Team Liquid": {
-   "rating": 1981.3,
-   "w": 346,
-   "l": 253,
+   "rating": 1989.9,
+   "w": 348,
+   "l": 254,
    "last_date": "2026-12-10"
   },
   "Team Lynx": {
-   "rating": 1594.3,
-   "w": 262,
-   "l": 262,
-   "last_date": "2026-12-10"
+   "rating": 1573.7,
+   "w": 263,
+   "l": 264,
+   "last_date": "2026-12-11"
   },
   "Team Nemesis": {
    "rating": 1726.5,
@@ -692,10 +692,10 @@
    "last_date": "2026-12-07"
   },
   "Team Spirit": {
-   "rating": 1893.8,
-   "w": 339,
-   "l": 196,
-   "last_date": "2026-12-09"
+   "rating": 1893.1,
+   "w": 341,
+   "l": 197,
+   "last_date": "2026-12-11"
   },
   "Team Synapse": {
    "rating": 1606.1,
@@ -800,10 +800,10 @@
    "last_date": "2026-11-18"
   },
   "Xtreme Gaming": {
-   "rating": 1814.5,
+   "rating": 1777.5,
    "w": 270,
-   "l": 221,
-   "last_date": "2026-12-09"
+   "l": 223,
+   "last_date": "2026-12-11"
   },
   "YBN Club": {
    "rating": 1407.3,
@@ -872,8 +872,8 @@
    "last_date": "2026-09-25"
   },
   "old blood": {
-   "rating": 1397.8,
-   "w": 15,
+   "rating": 1432.6,
+   "w": 17,
    "l": 25,
    "last_date": "2026-12-10"
   },

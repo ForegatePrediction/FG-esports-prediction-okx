@@ -1,8 +1,8 @@
 {
  "game": "cod",
- "updated": "2026-12-10",
- "last_match_date": "2026-12-06",
- "source_matches": 2959,
+ "updated": "2026-12-11",
+ "last_match_date": "2026-12-11",
+ "source_matches": 2962,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 32,
@@ -134,10 +134,10 @@
    "last_date": "2026-12-05"
   },
   "Paris Gentle Mates": {
-   "rating": 1633.6,
+   "rating": 1605.1,
    "w": 142,
-   "l": 122,
-   "last_date": "2026-12-06"
+   "l": 125,
+   "last_date": "2026-12-11"
   },
   "Project Notorious": {
    "rating": 1502.3,
@@ -188,10 +188,10 @@
    "last_date": "2026-08-07"
   },
   "Toronto KOI": {
-   "rating": 1729.7,
-   "w": 125,
+   "rating": 1758.2,
+   "w": 128,
    "l": 95,
-   "last_date": "2026-12-05"
+   "last_date": "2026-12-11"
   },
   "Vancouver Surge": {
    "rating": 1440.7,

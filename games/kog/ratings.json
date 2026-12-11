@@ -1,8 +1,8 @@
 {
  "game": "kog",
- "updated": "2026-12-10",
- "last_match_date": "2026-12-10",
- "source_matches": 9102,
+ "updated": "2026-12-11",
+ "last_match_date": "2026-12-11",
+ "source_matches": 9114,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 79,
@@ -50,10 +50,10 @@
    "last_date": "2026-11-22"
   },
   "BOOM Esports VN": {
-   "rating": 1534.4,
-   "w": 38,
+   "rating": 1577.4,
+   "w": 41,
    "l": 27,
-   "last_date": "2026-12-10"
+   "last_date": "2026-12-11"
   },
   "BOX Gaming": {
    "rating": 1484.4,
@@ -80,10 +80,10 @@
    "last_date": "2026-08-04"
   },
   "Buriram United Esports": {
-   "rating": 1659.9,
-   "w": 169,
-   "l": 111,
-   "last_date": "2026-12-09"
+   "rating": 1672.6,
+   "w": 172,
+   "l": 112,
+   "last_date": "2026-12-11"
   },
   "China": {
    "rating": 1694.7,
@@ -164,10 +164,10 @@
    "last_date": "2026-09-28"
   },
   "Hong Kong Attitude": {
-   "rating": 1558.7,
-   "w": 87,
-   "l": 99,
-   "last_date": "2026-12-09"
+   "rating": 1557.9,
+   "w": 90,
+   "l": 101,
+   "last_date": "2026-12-11"
   },
   "Hydra Esports": {
    "rating": 1272.5,
@@ -278,10 +278,10 @@
    "last_date": "2026-07-31"
   },
   "ONE Team": {
-   "rating": 1518.0,
-   "w": 101,
-   "l": 99,
-   "last_date": "2026-12-10"
+   "rating": 1518.9,
+   "w": 103,
+   "l": 102,
+   "last_date": "2026-12-11"
   },
   "One Star Esports": {
    "rating": 1442.3,
@@ -428,10 +428,10 @@
    "last_date": "2026-08-06"
   },
   "WANIN Flash Wolves": {
-   "rating": 1573.0,
+   "rating": 1530.0,
    "w": 152,
-   "l": 100,
-   "last_date": "2026-12-09"
+   "l": 103,
+   "last_date": "2026-12-11"
   },
   "WLT Esports Club": {
    "rating": 1541.7,
@@ -470,10 +470,10 @@
    "last_date": "2026-09-07"
   },
   "eArena": {
-   "rating": 1594.7,
-   "w": 126,
-   "l": 114,
-   "last_date": "2026-12-09"
+   "rating": 1582.0,
+   "w": 127,
+   "l": 117,
+   "last_date": "2026-12-11"
   },
   "eStar Pro": {
    "rating": 1410.1,

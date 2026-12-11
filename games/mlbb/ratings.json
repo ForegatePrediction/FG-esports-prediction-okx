@@ -1,11 +1,11 @@
 {
  "game": "mlbb",
- "updated": "2026-12-10",
- "last_match_date": "2026-12-10",
- "source_matches": 5567,
+ "updated": "2026-12-11",
+ "last_match_date": "2026-12-11",
+ "source_matches": 5577,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 92,
+ "n_teams": 93,
  "teams": {
   " Evil Eye Esports": {
    "rating": 1426.6,
@@ -14,10 +14,10 @@
    "last_date": "2026-11-01"
   },
   " Vigor Apex": {
-   "rating": 1680.6,
-   "w": 29,
-   "l": 7,
-   "last_date": "2026-12-09"
+   "rating": 1675.4,
+   "w": 31,
+   "l": 8,
+   "last_date": "2026-12-11"
   },
   "AC Esports": {
    "rating": 1436.8,
@@ -146,10 +146,10 @@
    "last_date": "2026-08-05"
   },
   "Evil": {
-   "rating": 1485.8,
-   "w": 11,
-   "l": 13,
-   "last_date": "2026-12-09"
+   "rating": 1491.0,
+   "w": 12,
+   "l": 15,
+   "last_date": "2026-12-11"
   },
   "FUT Esports": {
    "rating": 1725.1,
@@ -158,10 +158,10 @@
    "last_date": "2026-11-15"
   },
   "Falcon Esports": {
-   "rating": 1607.5,
-   "w": 35,
+   "rating": 1630.9,
+   "w": 37,
    "l": 23,
-   "last_date": "2026-12-09"
+   "last_date": "2026-12-11"
   },
   "Falcons Vega": {
    "rating": 1536.5,
@@ -409,6 +409,12 @@
    "l": 35,
    "last_date": "2026-07-26"
   },
+  "Team Falcons Academy": {
+   "rating": 1562.2,
+   "w": 6,
+   "l": 2,
+   "last_date": "2026-12-11"
+  },
   "Team Falcons PH": {
    "rating": 1696.9,
    "w": 146,
@@ -506,10 +512,10 @@
    "last_date": "2026-11-15"
   },
   "Tenacity": {
-   "rating": 1562.7,
+   "rating": 1539.3,
    "w": 34,
-   "l": 21,
-   "last_date": "2026-12-09"
+   "l": 23,
+   "last_date": "2026-12-11"
   },
   "The MongolZ": {
    "rating": 1449.1,
