@@ -1,8 +1,8 @@
 {
  "game": "valorant",
- "updated": "2026-12-11",
- "last_match_date": "2026-12-11",
- "source_matches": 11405,
+ "updated": "2026-12-12",
+ "last_match_date": "2026-12-12",
+ "source_matches": 11438,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 237,
@@ -26,10 +26,10 @@
    "last_date": "2026-12-05"
   },
   "100 Thieves": {
-   "rating": 1717.8,
-   "w": 82,
-   "l": 60,
-   "last_date": "2026-12-11"
+   "rating": 1639.5,
+   "w": 83,
+   "l": 64,
+   "last_date": "2026-12-12"
   },
   "2GAME Esports": {
    "rating": 1669.0,
@@ -92,10 +92,10 @@
    "last_date": "2026-10-14"
   },
   "All Gamers": {
-   "rating": 1520.7,
-   "w": 73,
-   "l": 59,
-   "last_date": "2026-12-11"
+   "rating": 1543.9,
+   "w": 75,
+   "l": 62,
+   "last_date": "2026-12-12"
   },
   "Alter Ego x Kertanegara": {
    "rating": 1500.8,
@@ -374,10 +374,10 @@
    "last_date": "2026-10-24"
   },
   "Fancy United": {
-   "rating": 1654.4,
+   "rating": 1613.8,
    "w": 55,
-   "l": 36,
-   "last_date": "2026-12-11"
+   "l": 39,
+   "last_date": "2026-12-12"
   },
   "Fennel": {
    "rating": 1526.1,
@@ -410,8 +410,8 @@
    "last_date": "2026-10-15"
   },
   "Fnatic": {
-   "rating": 1614.6,
-   "w": 86,
+   "rating": 1639.6,
+   "w": 88,
    "l": 67,
    "last_date": "2026-12-11"
   },
@@ -440,8 +440,8 @@
    "last_date": "2026-11-25"
   },
   "G2 Esports": {
-   "rating": 1674.6,
-   "w": 111,
+   "rating": 1697.0,
+   "w": 113,
    "l": 67,
    "last_date": "2026-12-11"
   },
@@ -668,9 +668,9 @@
    "last_date": "2026-11-22"
   },
   "LOUD": {
-   "rating": 1735.6,
-   "w": 48,
-   "l": 51,
+   "rating": 1756.4,
+   "w": 52,
+   "l": 52,
    "last_date": "2026-12-11"
   },
   "Leones": {
@@ -680,10 +680,10 @@
    "last_date": "2026-12-06"
   },
   "Leviatán Esports": {
-   "rating": 1711.3,
-   "w": 75,
-   "l": 53,
-   "last_date": "2026-12-10"
+   "rating": 1688.2,
+   "w": 78,
+   "l": 55,
+   "last_date": "2026-12-12"
   },
   "Looking For Laburo": {
    "rating": 1492.6,
@@ -800,10 +800,10 @@
    "last_date": "2026-12-06"
   },
   "Murash": {
-   "rating": 1523.6,
+   "rating": 1492.6,
    "w": 11,
-   "l": 12,
-   "last_date": "2026-12-11"
+   "l": 15,
+   "last_date": "2026-12-12"
   },
   "NAVI Junior": {
    "rating": 1672.0,
@@ -938,10 +938,10 @@
    "last_date": "2026-11-28"
   },
   "QT DIG∞": {
-   "rating": 1594.9,
-   "w": 41,
+   "rating": 1625.9,
+   "w": 44,
    "l": 33,
-   "last_date": "2026-12-11"
+   "last_date": "2026-12-12"
   },
   "Qian Xing Gaming": {
    "rating": 1276.0,
@@ -1088,10 +1088,10 @@
    "last_date": "2026-09-16"
   },
   "Sentinels": {
-   "rating": 1513.0,
-   "w": 66,
+   "rating": 1592.7,
+   "w": 70,
    "l": 55,
-   "last_date": "2026-12-10"
+   "last_date": "2026-12-11"
   },
   "Seventh Letter Gaming": {
    "rating": 1552.2,
@@ -1100,15 +1100,15 @@
    "last_date": "2026-11-21"
   },
   "Sharper Esport": {
-   "rating": 1637.4,
-   "w": 59,
+   "rating": 1678.0,
+   "w": 62,
    "l": 42,
-   "last_date": "2026-12-11"
+   "last_date": "2026-12-12"
   },
   "Shopify Rebellion Black": {
-   "rating": 1720.9,
-   "w": 88,
-   "l": 56,
+   "rating": 1669.3,
+   "w": 89,
+   "l": 60,
    "last_date": "2026-12-11"
   },
   "Shopify Rebellion Gold": {
@@ -1142,10 +1142,10 @@
    "last_date": "2026-11-28"
   },
   "T1": {
-   "rating": 1591.2,
-   "w": 80,
-   "l": 63,
-   "last_date": "2026-12-11"
+   "rating": 1578.7,
+   "w": 82,
+   "l": 66,
+   "last_date": "2026-12-12"
   },
   "TEC Esports": {
    "rating": 1469.9,
@@ -1160,9 +1160,9 @@
    "last_date": "2026-10-01"
   },
   "Team Envy": {
-   "rating": 1607.4,
-   "w": 73,
-   "l": 64,
+   "rating": 1594.0,
+   "w": 75,
+   "l": 67,
    "last_date": "2026-12-11"
   },
   "Team Falcons VEGA": {
@@ -1376,10 +1376,10 @@
    "last_date": "2026-12-11"
   },
   "YFP Gaming": {
-   "rating": 1592.0,
-   "w": 44,
-   "l": 39,
-   "last_date": "2026-12-11"
+   "rating": 1570.4,
+   "w": 46,
+   "l": 43,
+   "last_date": "2026-12-12"
   },
   "Yew Reign Gaming": {
    "rating": 1465.6,
@@ -1394,10 +1394,10 @@
    "last_date": "2026-11-27"
   },
   "ZETA DIVISION": {
-   "rating": 1426.1,
-   "w": 24,
-   "l": 49,
-   "last_date": "2026-12-11"
+   "rating": 1455.5,
+   "w": 26,
+   "l": 52,
+   "last_date": "2026-12-12"
   },
   "counterfeit": {
    "rating": 1550.1,

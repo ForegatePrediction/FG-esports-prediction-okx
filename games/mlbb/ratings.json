@@ -1,11 +1,11 @@
 {
  "game": "mlbb",
- "updated": "2026-12-11",
- "last_match_date": "2026-12-11",
- "source_matches": 5577,
+ "updated": "2026-12-12",
+ "last_match_date": "2026-12-12",
+ "source_matches": 5586,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 93,
+ "n_teams": 94,
  "teams": {
   " Evil Eye Esports": {
    "rating": 1426.6,
@@ -14,10 +14,10 @@
    "last_date": "2026-11-01"
   },
   " Vigor Apex": {
-   "rating": 1675.4,
-   "w": 31,
-   "l": 8,
-   "last_date": "2026-12-11"
+   "rating": 1673.4,
+   "w": 34,
+   "l": 10,
+   "last_date": "2026-12-12"
   },
   "AC Esports": {
    "rating": 1436.8,
@@ -158,10 +158,10 @@
    "last_date": "2026-11-15"
   },
   "Falcon Esports": {
-   "rating": 1630.9,
-   "w": 37,
-   "l": 23,
-   "last_date": "2026-12-11"
+   "rating": 1673.2,
+   "w": 41,
+   "l": 24,
+   "last_date": "2026-12-12"
   },
   "Falcons Vega": {
    "rating": 1536.5,
@@ -373,6 +373,12 @@
    "l": 24,
    "last_date": "2026-10-11"
   },
+  "Saigon Phantom": {
+   "rating": 1507.2,
+   "w": 4,
+   "l": 4,
+   "last_date": "2026-12-12"
+  },
   "See You Soon": {
    "rating": 1357.2,
    "w": 23,
@@ -410,10 +416,10 @@
    "last_date": "2026-07-26"
   },
   "Team Falcons Academy": {
-   "rating": 1562.2,
-   "w": 6,
-   "l": 2,
-   "last_date": "2026-12-11"
+   "rating": 1568.3,
+   "w": 8,
+   "l": 4,
+   "last_date": "2026-12-12"
   },
   "Team Falcons PH": {
    "rating": 1696.9,

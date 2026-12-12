@@ -1,8 +1,8 @@
 {
  "game": "sc2",
- "updated": "2026-12-11",
- "last_match_date": "2026-12-11",
- "source_matches": 5532,
+ "updated": "2026-12-12",
+ "last_match_date": "2026-12-12",
+ "source_matches": 5545,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 38,
@@ -14,10 +14,10 @@
    "last_date": "2026-12-09"
   },
   "ByuN": {
-   "rating": 1666.3,
-   "w": 231,
-   "l": 280,
-   "last_date": "2026-12-08"
+   "rating": 1685.9,
+   "w": 235,
+   "l": 282,
+   "last_date": "2026-12-12"
   },
   "Classic": {
    "rating": 1724.6,
@@ -38,10 +38,10 @@
    "last_date": "2026-09-25"
   },
   "Dark": {
-   "rating": 1617.5,
-   "w": 43,
-   "l": 55,
-   "last_date": "2026-12-10"
+   "rating": 1641.8,
+   "w": 46,
+   "l": 59,
+   "last_date": "2026-12-12"
   },
   "GamerRichy": {
    "rating": 1484.9,
@@ -98,10 +98,10 @@
    "last_date": "2026-07-24"
   },
   "Maru": {
-   "rating": 1734.5,
-   "w": 142,
-   "l": 106,
-   "last_date": "2026-12-09"
+   "rating": 1710.2,
+   "w": 146,
+   "l": 109,
+   "last_date": "2026-12-12"
   },
   "MaxPax": {
    "rating": 1698.8,
@@ -134,10 +134,10 @@
    "last_date": "2026-08-04"
   },
   "Percival": {
-   "rating": 1611.8,
-   "w": 85,
-   "l": 120,
-   "last_date": "2026-12-10"
+   "rating": 1592.2,
+   "w": 87,
+   "l": 124,
+   "last_date": "2026-12-12"
   },
   "Reynor": {
    "rating": 1732.3,

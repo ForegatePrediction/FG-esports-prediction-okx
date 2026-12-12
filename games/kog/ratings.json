@@ -1,8 +1,8 @@
 {
  "game": "kog",
- "updated": "2026-12-11",
- "last_match_date": "2026-12-11",
- "source_matches": 9114,
+ "updated": "2026-12-12",
+ "last_match_date": "2026-12-12",
+ "source_matches": 9124,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 79,
@@ -56,10 +56,10 @@
    "last_date": "2026-12-11"
   },
   "BOX Gaming": {
-   "rating": 1484.4,
-   "w": 119,
-   "l": 131,
-   "last_date": "2026-12-10"
+   "rating": 1515.8,
+   "w": 122,
+   "l": 132,
+   "last_date": "2026-12-12"
   },
   "Bacon Time": {
    "rating": 1483.5,
@@ -68,10 +68,10 @@
    "last_date": "2026-10-11"
   },
   "BanMei Gaming": {
-   "rating": 1463.0,
+   "rating": 1436.3,
    "w": 94,
-   "l": 103,
-   "last_date": "2026-12-09"
+   "l": 106,
+   "last_date": "2026-12-12"
   },
   "Blacklist International": {
    "rating": 1560.6,
@@ -98,10 +98,10 @@
    "last_date": "2026-11-22"
   },
   "Deep Cross Gaming": {
-   "rating": 1546.3,
+   "rating": 1502.4,
    "w": 124,
-   "l": 110,
-   "last_date": "2026-12-10"
+   "l": 113,
+   "last_date": "2026-12-12"
   },
   "Douyu Gaming": {
    "rating": 1429.4,
@@ -128,10 +128,10 @@
    "last_date": "2026-12-09"
   },
   "FULL SENSE": {
-   "rating": 1577.7,
-   "w": 174,
+   "rating": 1604.4,
+   "w": 177,
    "l": 96,
-   "last_date": "2026-12-09"
+   "last_date": "2026-12-12"
   },
   "GAM Esports": {
    "rating": 1461.3,
@@ -218,10 +218,10 @@
    "last_date": "2026-11-22"
   },
   "King of Gamers Club": {
-   "rating": 1509.9,
-   "w": 96,
-   "l": 113,
-   "last_date": "2026-12-10"
+   "rating": 1478.4,
+   "w": 97,
+   "l": 116,
+   "last_date": "2026-12-12"
   },
   "Koala Game": {
    "rating": 1436.4,
@@ -398,10 +398,10 @@
    "last_date": "2026-07-26"
   },
   "Tenacity": {
-   "rating": 1498.9,
-   "w": 71,
+   "rating": 1542.9,
+   "w": 74,
    "l": 67,
-   "last_date": "2026-12-10"
+   "last_date": "2026-12-12"
   },
   "Titan King's Legion": {
    "rating": 1477.8,
