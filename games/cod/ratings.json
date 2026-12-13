@@ -1,8 +1,8 @@
 {
  "game": "cod",
- "updated": "2026-12-12",
- "last_match_date": "2026-12-11",
- "source_matches": 2976,
+ "updated": "2026-12-13",
+ "last_match_date": "2026-12-12",
+ "source_matches": 2995,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 32,
@@ -44,10 +44,10 @@
    "last_date": "2026-08-08"
   },
   "FaZe Vegas": {
-   "rating": 1649.3,
-   "w": 157,
+   "rating": 1675.3,
+   "w": 160,
    "l": 112,
-   "last_date": "2026-12-11"
+   "last_date": "2026-12-12"
   },
   "G2 Esports": {
    "rating": 1471.7,
@@ -74,10 +74,10 @@
    "last_date": "2026-08-08"
   },
   "Houston Empire": {
-   "rating": 1552.0,
-   "w": 9,
-   "l": 7,
-   "last_date": "2026-12-11"
+   "rating": 1547.1,
+   "w": 10,
+   "l": 10,
+   "last_date": "2026-12-12"
   },
   "Huntsmen": {
    "rating": 1490.4,
@@ -86,16 +86,16 @@
    "last_date": "2026-12-06"
   },
   "Los Angeles Thieves": {
-   "rating": 1607.4,
-   "w": 307,
-   "l": 179,
-   "last_date": "2026-12-11"
+   "rating": 1585.4,
+   "w": 308,
+   "l": 182,
+   "last_date": "2026-12-12"
   },
   "M80 Boston": {
-   "rating": 1528.3,
+   "rating": 1476.5,
    "w": 10,
-   "l": 11,
-   "last_date": "2026-12-11"
+   "l": 17,
+   "last_date": "2026-12-12"
   },
   "Miami Heretics": {
    "rating": 1477.3,
@@ -128,16 +128,16 @@
    "last_date": "2026-08-09"
   },
   "OpTic Texas": {
-   "rating": 1670.6,
-   "w": 294,
-   "l": 197,
-   "last_date": "2026-12-11"
+   "rating": 1683.9,
+   "w": 299,
+   "l": 201,
+   "last_date": "2026-12-12"
   },
   "Paris Gentle Mates": {
-   "rating": 1605.1,
-   "w": 142,
-   "l": 125,
-   "last_date": "2026-12-11"
+   "rating": 1652.8,
+   "w": 148,
+   "l": 126,
+   "last_date": "2026-12-12"
   },
   "Project Notorious": {
    "rating": 1502.3,
@@ -188,10 +188,10 @@
    "last_date": "2026-08-07"
   },
   "Toronto KOI": {
-   "rating": 1758.2,
-   "w": 128,
-   "l": 95,
-   "last_date": "2026-12-11"
+   "rating": 1749.8,
+   "w": 131,
+   "l": 97,
+   "last_date": "2026-12-12"
   },
   "Vancouver Surge": {
    "rating": 1415.8,

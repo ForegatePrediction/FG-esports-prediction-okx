@@ -1,11 +1,11 @@
 {
  "game": "cs2",
- "updated": "2026-12-12",
- "last_match_date": "2026-12-12",
- "source_matches": 61461,
+ "updated": "2026-12-13",
+ "last_match_date": "2026-12-13",
+ "source_matches": 61483,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 574,
+ "n_teams": 575,
  "teams": {
   " Gatorian": {
    "rating": 1517.5,
@@ -398,10 +398,10 @@
    "last_date": "2026-12-05"
   },
   "BIG Academy": {
-   "rating": 1599.7,
-   "w": 255,
+   "rating": 1626.7,
+   "w": 257,
    "l": 176,
-   "last_date": "2026-12-11"
+   "last_date": "2026-12-12"
   },
   "BLUEJAYS.de": {
    "rating": 1434.1,
@@ -860,16 +860,16 @@
    "last_date": "2026-08-29"
   },
   "Entropy": {
-   "rating": 1611.6,
+   "rating": 1587.7,
    "w": 104,
-   "l": 96,
+   "l": 98,
    "last_date": "2026-12-12"
   },
   "Envy": {
-   "rating": 1741.1,
-   "w": 24,
-   "l": 23,
-   "last_date": "2026-12-12"
+   "rating": 1744.5,
+   "w": 26,
+   "l": 24,
+   "last_date": "2026-12-13"
   },
   "Esport Academy Copenhagen": {
    "rating": 1556.6,
@@ -938,10 +938,10 @@
    "last_date": "2026-09-24"
   },
   "FURIA": {
-   "rating": 2113.7,
-   "w": 272,
-   "l": 186,
-   "last_date": "2026-12-12"
+   "rating": 2133.7,
+   "w": 275,
+   "l": 187,
+   "last_date": "2026-12-13"
   },
   "FURY": {
    "rating": 1424.7,
@@ -1070,10 +1070,10 @@
    "last_date": "2026-11-26"
   },
   "G2": {
-   "rating": 1932.9,
-   "w": 214,
-   "l": 184,
-   "last_date": "2026-12-12"
+   "rating": 1932.0,
+   "w": 216,
+   "l": 185,
+   "last_date": "2026-12-13"
   },
   "G2 Ares": {
    "rating": 1564.2,
@@ -1352,10 +1352,10 @@
    "last_date": "2026-09-05"
   },
   "Infinite": {
-   "rating": 1641.6,
-   "w": 124,
-   "l": 144,
-   "last_date": "2026-12-11"
+   "rating": 1669.8,
+   "w": 127,
+   "l": 146,
+   "last_date": "2026-12-13"
   },
   "Inner Circle Academy": {
    "rating": 1658.4,
@@ -1760,10 +1760,10 @@
    "last_date": "2026-10-22"
   },
   "Metizport": {
-   "rating": 1703.2,
+   "rating": 1671.6,
    "w": 218,
-   "l": 209,
-   "last_date": "2026-12-11"
+   "l": 211,
+   "last_date": "2026-12-12"
   },
   "Milk": {
    "rating": 1517.0,
@@ -1880,10 +1880,10 @@
    "last_date": "2026-11-23"
   },
   "Natus Vincere": {
-   "rating": 2058.4,
-   "w": 209,
-   "l": 155,
-   "last_date": "2026-12-12"
+   "rating": 2038.4,
+   "w": 210,
+   "l": 158,
+   "last_date": "2026-12-13"
   },
   "Nemiga": {
    "rating": 1889.0,
@@ -1970,10 +1970,10 @@
    "last_date": "2026-12-05"
   },
   "Nuclear TigeRES": {
-   "rating": 1782.1,
-   "w": 378,
-   "l": 251,
-   "last_date": "2026-12-12"
+   "rating": 1786.3,
+   "w": 380,
+   "l": 252,
+   "last_date": "2026-12-13"
   },
   "ODDIK": {
    "rating": 1680.6,
@@ -2162,7 +2162,7 @@
    "last_date": "2026-12-11"
   },
   "Playing Ducks": {
-   "rating": 1553.8,
+   "rating": 1550.8,
    "w": 30,
    "l": 22,
    "last_date": "2026-12-12"
@@ -2570,10 +2570,10 @@
    "last_date": "2026-07-28"
   },
   "THE ONE": {
-   "rating": 1823.1,
-   "w": 12,
-   "l": 8,
-   "last_date": "2026-12-12"
+   "rating": 1823.9,
+   "w": 13,
+   "l": 10,
+   "last_date": "2026-12-13"
   },
   "THE UNIT": {
    "rating": 1511.8,
@@ -2917,6 +2917,12 @@
    "l": 30,
    "last_date": "2026-12-09"
   },
+  "WIMOK": {
+   "rating": 1443.4,
+   "w": 2,
+   "l": 6,
+   "last_date": "2026-12-13"
+  },
   "WRAITH PCIFIC": {
    "rating": 1745.4,
    "w": 134,
@@ -3206,10 +3212,10 @@
    "last_date": "2026-09-26"
   },
   "ex-RUSTEC": {
-   "rating": 1721.1,
-   "w": 134,
-   "l": 105,
-   "last_date": "2026-12-12"
+   "rating": 1717.0,
+   "w": 135,
+   "l": 107,
+   "last_date": "2026-12-13"
   },
   "ex-Sangal ALTERS": {
    "rating": 1406.7,

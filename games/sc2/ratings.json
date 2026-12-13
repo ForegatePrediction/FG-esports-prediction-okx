@@ -1,8 +1,8 @@
 {
  "game": "sc2",
- "updated": "2026-12-12",
- "last_match_date": "2026-12-12",
- "source_matches": 5545,
+ "updated": "2026-12-13",
+ "last_match_date": "2026-12-13",
+ "source_matches": 5562,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 38,
@@ -14,16 +14,16 @@
    "last_date": "2026-12-09"
   },
   "ByuN": {
-   "rating": 1685.9,
-   "w": 235,
-   "l": 282,
-   "last_date": "2026-12-12"
+   "rating": 1685.2,
+   "w": 238,
+   "l": 285,
+   "last_date": "2026-12-13"
   },
   "Classic": {
-   "rating": 1724.6,
-   "w": 313,
-   "l": 244,
-   "last_date": "2026-12-11"
+   "rating": 1703.9,
+   "w": 314,
+   "l": 248,
+   "last_date": "2026-12-13"
   },
   "Clem": {
    "rating": 1699.3,
@@ -98,10 +98,10 @@
    "last_date": "2026-07-24"
   },
   "Maru": {
-   "rating": 1710.2,
-   "w": 146,
-   "l": 109,
-   "last_date": "2026-12-12"
+   "rating": 1747.3,
+   "w": 152,
+   "l": 115,
+   "last_date": "2026-12-13"
   },
   "MaxPax": {
    "rating": 1698.8,
@@ -206,10 +206,10 @@
    "last_date": "2026-12-10"
   },
   "herO": {
-   "rating": 1831.8,
-   "w": 430,
-   "l": 265,
-   "last_date": "2026-12-11"
+   "rating": 1816.1,
+   "w": 437,
+   "l": 269,
+   "last_date": "2026-12-13"
   },
   "sOs": {
    "rating": 1437.4,

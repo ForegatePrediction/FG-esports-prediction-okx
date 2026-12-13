@@ -1,8 +1,8 @@
 {
  "game": "dota2",
- "updated": "2026-12-12",
- "last_match_date": "2026-12-12",
- "source_matches": 17703,
+ "updated": "2026-12-13",
+ "last_match_date": "2026-12-13",
+ "source_matches": 17718,
  "scale": 400,
  "shrink": 0.7,
  "n_teams": 151,
@@ -26,10 +26,10 @@
    "last_date": "2026-11-14"
   },
   "1w Team": {
-   "rating": 1859.5,
-   "w": 25,
-   "l": 21,
-   "last_date": "2026-12-12"
+   "rating": 1877.8,
+   "w": 28,
+   "l": 23,
+   "last_date": "2026-12-13"
   },
   "1win": {
    "rating": 1724.2,
@@ -170,10 +170,10 @@
    "last_date": "2026-09-12"
   },
   "DO KONCA": {
-   "rating": 1757.8,
+   "rating": 1738.5,
    "w": 18,
-   "l": 18,
-   "last_date": "2026-12-11"
+   "l": 20,
+   "last_date": "2026-12-12"
   },
   "DYNASTY": {
    "rating": 1525.0,
@@ -272,16 +272,16 @@
    "last_date": "2026-08-10"
   },
   "Inner Circle x Insanity": {
-   "rating": 1568.7,
-   "w": 191,
-   "l": 206,
-   "last_date": "2026-12-12"
+   "rating": 1568.0,
+   "w": 193,
+   "l": 207,
+   "last_date": "2026-12-13"
   },
   "InterActive Philippines": {
-   "rating": 1421.8,
-   "w": 216,
-   "l": 268,
-   "last_date": "2026-12-10"
+   "rating": 1422.5,
+   "w": 217,
+   "l": 270,
+   "last_date": "2026-12-13"
   },
   "Iron Wing": {
    "rating": 1676.5,
@@ -350,10 +350,10 @@
    "last_date": "2026-12-11"
   },
   "Legends Gaming": {
-   "rating": 1523.9,
-   "w": 9,
-   "l": 7,
-   "last_date": "2026-12-12"
+   "rating": 1515.1,
+   "w": 10,
+   "l": 9,
+   "last_date": "2026-12-13"
   },
   "LenS Team": {
    "rating": 1518.6,
@@ -374,10 +374,10 @@
    "last_date": "2026-11-10"
   },
   "MODUS": {
-   "rating": 1564.5,
-   "w": 45,
+   "rating": 1585.0,
+   "w": 47,
    "l": 50,
-   "last_date": "2026-12-11"
+   "last_date": "2026-12-13"
   },
   "MOUZ": {
    "rating": 1521.0,
@@ -470,10 +470,10 @@
    "last_date": "2026-11-28"
   },
   "PuckChamp": {
-   "rating": 1497.1,
+   "rating": 1458.9,
    "w": 57,
-   "l": 98,
-   "last_date": "2026-12-09"
+   "l": 102,
+   "last_date": "2026-12-13"
   },
   "RE.Arise": {
    "rating": 1512.0,
@@ -662,10 +662,10 @@
    "last_date": "2026-11-02"
   },
   "Team Liquid": {
-   "rating": 1970.2,
-   "w": 348,
-   "l": 256,
-   "last_date": "2026-12-12"
+   "rating": 1971.1,
+   "w": 350,
+   "l": 257,
+   "last_date": "2026-12-13"
   },
   "Team Lynx": {
    "rating": 1598.7,
@@ -698,10 +698,10 @@
    "last_date": "2026-12-12"
   },
   "Team Synapse": {
-   "rating": 1621.2,
-   "w": 112,
+   "rating": 1639.0,
+   "w": 114,
    "l": 81,
-   "last_date": "2026-12-11"
+   "last_date": "2026-12-12"
   },
   "Team Syntax": {
    "rating": 1423.2,
@@ -764,10 +764,10 @@
    "last_date": "2026-09-24"
   },
   "V": {
-   "rating": 1580.4,
-   "w": 11,
-   "l": 7,
-   "last_date": "2026-12-10"
+   "rating": 1589.2,
+   "w": 13,
+   "l": 8,
+   "last_date": "2026-12-13"
   },
   "Vici Gaming": {
    "rating": 1692.3,

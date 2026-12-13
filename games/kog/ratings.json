@@ -1,8 +1,8 @@
 {
  "game": "kog",
- "updated": "2026-12-12",
- "last_match_date": "2026-12-12",
- "source_matches": 9124,
+ "updated": "2026-12-13",
+ "last_match_date": "2026-12-13",
+ "source_matches": 9137,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 79,
@@ -56,10 +56,10 @@
    "last_date": "2026-12-11"
   },
   "BOX Gaming": {
-   "rating": 1515.8,
-   "w": 122,
-   "l": 132,
-   "last_date": "2026-12-12"
+   "rating": 1500.4,
+   "w": 123,
+   "l": 135,
+   "last_date": "2026-12-13"
   },
   "Bacon Time": {
    "rating": 1483.5,
@@ -128,10 +128,10 @@
    "last_date": "2026-12-09"
   },
   "FULL SENSE": {
-   "rating": 1604.4,
-   "w": 177,
-   "l": 96,
-   "last_date": "2026-12-12"
+   "rating": 1619.8,
+   "w": 180,
+   "l": 97,
+   "last_date": "2026-12-13"
   },
   "GAM Esports": {
    "rating": 1461.3,
@@ -278,10 +278,10 @@
    "last_date": "2026-07-31"
   },
   "ONE Team": {
-   "rating": 1518.9,
-   "w": 103,
-   "l": 102,
-   "last_date": "2026-12-11"
+   "rating": 1538.6,
+   "w": 106,
+   "l": 104,
+   "last_date": "2026-12-13"
   },
   "One Star Esports": {
    "rating": 1442.3,
@@ -398,10 +398,10 @@
    "last_date": "2026-07-26"
   },
   "Tenacity": {
-   "rating": 1542.9,
-   "w": 74,
-   "l": 67,
-   "last_date": "2026-12-12"
+   "rating": 1570.1,
+   "w": 77,
+   "l": 68,
+   "last_date": "2026-12-13"
   },
   "Titan King's Legion": {
    "rating": 1477.8,
@@ -428,10 +428,10 @@
    "last_date": "2026-08-06"
   },
   "WANIN Flash Wolves": {
-   "rating": 1530.0,
-   "w": 152,
-   "l": 103,
-   "last_date": "2026-12-11"
+   "rating": 1510.3,
+   "w": 154,
+   "l": 106,
+   "last_date": "2026-12-13"
   },
   "WLT Esports Club": {
    "rating": 1541.7,
@@ -470,10 +470,10 @@
    "last_date": "2026-09-07"
   },
   "eArena": {
-   "rating": 1582.0,
-   "w": 127,
-   "l": 117,
-   "last_date": "2026-12-11"
+   "rating": 1554.8,
+   "w": 128,
+   "l": 120,
+   "last_date": "2026-12-13"
   },
   "eStar Pro": {
    "rating": 1410.1,

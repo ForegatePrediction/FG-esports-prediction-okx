@@ -1,8 +1,8 @@
 {
  "game": "mlbb",
- "updated": "2026-12-12",
- "last_match_date": "2026-12-12",
- "source_matches": 5586,
+ "updated": "2026-12-13",
+ "last_match_date": "2026-12-13",
+ "source_matches": 5594,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 94,
@@ -14,10 +14,10 @@
    "last_date": "2026-11-01"
   },
   " Vigor Apex": {
-   "rating": 1673.4,
-   "w": 34,
-   "l": 10,
-   "last_date": "2026-12-12"
+   "rating": 1630.2,
+   "w": 37,
+   "l": 15,
+   "last_date": "2026-12-13"
   },
   "AC Esports": {
    "rating": 1436.8,
@@ -158,10 +158,10 @@
    "last_date": "2026-11-15"
   },
   "Falcon Esports": {
-   "rating": 1673.2,
-   "w": 41,
+   "rating": 1723.9,
+   "w": 45,
    "l": 24,
-   "last_date": "2026-12-12"
+   "last_date": "2026-12-13"
   },
   "Falcons Vega": {
    "rating": 1536.5,
@@ -416,10 +416,10 @@
    "last_date": "2026-07-26"
   },
   "Team Falcons Academy": {
-   "rating": 1568.3,
-   "w": 8,
-   "l": 4,
-   "last_date": "2026-12-12"
+   "rating": 1560.7,
+   "w": 9,
+   "l": 7,
+   "last_date": "2026-12-13"
   },
   "Team Falcons PH": {
    "rating": 1696.9,
