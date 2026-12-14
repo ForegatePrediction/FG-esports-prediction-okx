@@ -1,8 +1,8 @@
 {
  "game": "valorant",
- "updated": "2026-12-13",
- "last_match_date": "2026-12-13",
- "source_matches": 11448,
+ "updated": "2026-12-14",
+ "last_match_date": "2026-12-14",
+ "source_matches": 11455,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 236,
@@ -194,10 +194,10 @@
    "last_date": "2026-11-29"
   },
   "CGN Esports": {
-   "rating": 1816.4,
-   "w": 127,
-   "l": 56,
-   "last_date": "2026-12-08"
+   "rating": 1815.5,
+   "w": 130,
+   "l": 57,
+   "last_date": "2026-12-13"
   },
   "Catboys": {
    "rating": 1476.5,
@@ -404,10 +404,10 @@
    "last_date": "2026-10-15"
   },
   "Fnatic": {
-   "rating": 1675.9,
-   "w": 90,
+   "rating": 1717.9,
+   "w": 93,
    "l": 67,
-   "last_date": "2026-12-13"
+   "last_date": "2026-12-14"
   },
   "Fourdaboy": {
    "rating": 1454.7,
@@ -434,10 +434,10 @@
    "last_date": "2026-11-25"
   },
   "G2 Esports": {
-   "rating": 1705.7,
+   "rating": 1663.6,
    "w": 116,
-   "l": 68,
-   "last_date": "2026-12-13"
+   "l": 71,
+   "last_date": "2026-12-14"
   },
   "G2 Gozen": {
    "rating": 1643.9,
@@ -506,10 +506,10 @@
    "last_date": "2026-11-01"
   },
   "Gesichtenhausen": {
-   "rating": 1639.6,
-   "w": 23,
-   "l": 9,
-   "last_date": "2026-12-09"
+   "rating": 1640.5,
+   "w": 24,
+   "l": 12,
+   "last_date": "2026-12-13"
   },
   "Glacial Guardians": {
    "rating": 1495.8,
