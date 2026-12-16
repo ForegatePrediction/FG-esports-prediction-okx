@@ -1,11 +1,11 @@
 {
  "game": "dota2",
  "updated": "2026-12-16",
- "last_match_date": "2026-12-15",
- "source_matches": 17775,
+ "last_match_date": "2026-12-16",
+ "source_matches": 17791,
  "scale": 400,
  "shrink": 0.7,
- "n_teams": 153,
+ "n_teams": 154,
  "teams": {
   " Pipsqueak+4": {
    "rating": 1661.4,
@@ -62,10 +62,10 @@
    "last_date": "2026-12-13"
   },
   "Argentina": {
-   "rating": 1453.8,
+   "rating": 1428.8,
    "w": 4,
-   "l": 7,
-   "last_date": "2026-10-11"
+   "l": 9,
+   "last_date": "2026-12-16"
   },
   "Astra Invicta": {
    "rating": 1603.3,
@@ -265,6 +265,12 @@
    "l": 6,
    "last_date": "2026-10-18"
   },
+  "Greece": {
+   "rating": 1600.0,
+   "w": 9,
+   "l": 4,
+   "last_date": "2026-12-16"
+  },
   "HULIGANI": {
    "rating": 1620.3,
    "w": 58,
@@ -386,10 +392,10 @@
    "last_date": "2026-11-10"
   },
   "MODUS": {
-   "rating": 1674.4,
-   "w": 55,
+   "rating": 1690.1,
+   "w": 57,
    "l": 50,
-   "last_date": "2026-12-15"
+   "last_date": "2026-12-16"
   },
   "MOUZ": {
    "rating": 1521.0,
@@ -602,10 +608,10 @@
    "last_date": "2026-09-25"
   },
   "Spirit Academy": {
-   "rating": 1598.1,
+   "rating": 1564.3,
    "w": 146,
-   "l": 191,
-   "last_date": "2026-12-15"
+   "l": 193,
+   "last_date": "2026-12-16"
   },
   "Stariy Bog Club": {
    "rating": 1499.4,
