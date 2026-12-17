@@ -1,11 +1,11 @@
 {
  "game": "mlbb",
- "updated": "2026-12-16",
- "last_match_date": "2026-12-13",
- "source_matches": 5594,
+ "updated": "2026-12-17",
+ "last_match_date": "2026-12-17",
+ "source_matches": 5599,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 94,
+ "n_teams": 88,
  "teams": {
   " Evil Eye Esports": {
    "rating": 1426.6,
@@ -163,18 +163,6 @@
    "l": 24,
    "last_date": "2026-12-13"
   },
-  "Falcons Vega": {
-   "rating": 1536.5,
-   "w": 5,
-   "l": 4,
-   "last_date": "2026-07-16"
-  },
-  "Falcons Vega MENA": {
-   "rating": 1514.8,
-   "w": 5,
-   "l": 5,
-   "last_date": "2026-07-16"
-  },
   "Full Sense": {
    "rating": 1391.2,
    "w": 13,
@@ -205,17 +193,11 @@
    "l": 11,
    "last_date": "2026-08-06"
   },
-  "Geltek Cyber Team": {
-   "rating": 1593.7,
-   "w": 10,
-   "l": 4,
-   "last_date": "2026-07-18"
-  },
   "Guangzhou Gaming": {
-   "rating": 1564.9,
+   "rating": 1531.4,
    "w": 9,
-   "l": 9,
-   "last_date": "2026-07-26"
+   "l": 11,
+   "last_date": "2026-12-17"
   },
   "HARD GRIND": {
    "rating": 1467.5,
@@ -289,12 +271,6 @@
    "l": 98,
    "last_date": "2026-11-08"
   },
-  "Natus Vincere FE PH": {
-   "rating": 1577.6,
-   "w": 11,
-   "l": 7,
-   "last_date": "2026-07-18"
-  },
   "Never maind": {
    "rating": 1411.4,
    "w": 3,
@@ -361,12 +337,6 @@
    "l": 21,
    "last_date": "2026-10-04"
   },
-  "SAETA": {
-   "rating": 1536.2,
-   "w": 5,
-   "l": 4,
-   "last_date": "2026-07-16"
-  },
   "SOLYX": {
    "rating": 1477.4,
    "w": 20,
@@ -374,10 +344,10 @@
    "last_date": "2026-10-11"
   },
   "Saigon Phantom": {
-   "rating": 1507.2,
-   "w": 4,
-   "l": 4,
-   "last_date": "2026-12-12"
+   "rating": 1516.0,
+   "w": 5,
+   "l": 5,
+   "last_date": "2026-12-17"
   },
   "See You Soon": {
    "rating": 1357.2,
@@ -499,12 +469,6 @@
    "l": 3,
    "last_date": "2026-07-29"
   },
-  "Team Vitality FE": {
-   "rating": 1645.9,
-   "w": 13,
-   "l": 4,
-   "last_date": "2026-07-18"
-  },
   "Team Wizer": {
    "rating": 1591.9,
    "w": 10,
@@ -512,10 +476,10 @@
    "last_date": "2026-09-09"
   },
   "Team Yandex": {
-   "rating": 1790.5,
-   "w": 97,
+   "rating": 1800.4,
+   "w": 99,
    "l": 62,
-   "last_date": "2026-11-15"
+   "last_date": "2026-12-17"
   },
   "Tenacity": {
    "rating": 1539.3,

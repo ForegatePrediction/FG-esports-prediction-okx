@@ -1,11 +1,11 @@
 {
  "game": "dota2",
- "updated": "2026-12-16",
- "last_match_date": "2026-12-16",
- "source_matches": 17791,
+ "updated": "2026-12-17",
+ "last_match_date": "2026-12-17",
+ "source_matches": 17819,
  "scale": 400,
  "shrink": 0.7,
- "n_teams": 154,
+ "n_teams": 156,
  "teams": {
   " Pipsqueak+4": {
    "rating": 1661.4,
@@ -38,16 +38,22 @@
    "last_date": "2026-10-24"
   },
   "4Pirates": {
-   "rating": 1452.6,
-   "w": 188,
+   "rating": 1482.3,
+   "w": 190,
    "l": 193,
-   "last_date": "2026-12-15"
+   "last_date": "2026-12-16"
   },
   "4ikibamboni": {
    "rating": 1516.5,
    "w": 43,
    "l": 45,
    "last_date": "2026-12-14"
+  },
+  "7Hope eSports": {
+   "rating": 1453.7,
+   "w": 3,
+   "l": 6,
+   "last_date": "2026-12-16"
   },
   "ALOHADANCE Team": {
    "rating": 1497.1,
@@ -62,10 +68,10 @@
    "last_date": "2026-12-13"
   },
   "Argentina": {
-   "rating": 1428.8,
-   "w": 4,
-   "l": 9,
-   "last_date": "2026-12-16"
+   "rating": 1434.3,
+   "w": 5,
+   "l": 10,
+   "last_date": "2026-12-17"
   },
   "Astra Invicta": {
    "rating": 1603.3,
@@ -122,10 +128,10 @@
    "last_date": "2026-09-13"
   },
   "CasinOK": {
-   "rating": 1484.6,
-   "w": 3,
-   "l": 5,
-   "last_date": "2026-12-15"
+   "rating": 1521.4,
+   "w": 6,
+   "l": 6,
+   "last_date": "2026-12-16"
   },
   "Chandogs": {
    "rating": 1465.4,
@@ -170,10 +176,10 @@
    "last_date": "2026-11-11"
   },
   "CyberHero": {
-   "rating": 1767.5,
-   "w": 78,
+   "rating": 1783.1,
+   "w": 80,
    "l": 49,
-   "last_date": "2026-12-07"
+   "last_date": "2026-12-16"
   },
   "D family": {
    "rating": 1378.8,
@@ -266,10 +272,10 @@
    "last_date": "2026-10-18"
   },
   "Greece": {
-   "rating": 1600.0,
-   "w": 9,
-   "l": 4,
-   "last_date": "2026-12-16"
+   "rating": 1592.5,
+   "w": 10,
+   "l": 5,
+   "last_date": "2026-12-17"
   },
   "HULIGANI": {
    "rating": 1620.3,
@@ -368,10 +374,10 @@
    "last_date": "2026-12-11"
   },
   "Legends Gaming": {
-   "rating": 1531.8,
-   "w": 16,
+   "rating": 1562.4,
+   "w": 18,
    "l": 14,
-   "last_date": "2026-12-15"
+   "last_date": "2026-12-17"
   },
   "LenS Team": {
    "rating": 1518.6,
@@ -438,6 +444,12 @@
    "w": 17,
    "l": 22,
    "last_date": "2026-10-31"
+  },
+  "New Zealand": {
+   "rating": 1391.4,
+   "w": 1,
+   "l": 7,
+   "last_date": "2026-12-17"
   },
   "Nigma Galaxy": {
    "rating": 1826.1,
@@ -686,10 +698,10 @@
    "last_date": "2026-12-13"
   },
   "Team Lynx": {
-   "rating": 1598.7,
-   "w": 265,
-   "l": 264,
-   "last_date": "2026-12-12"
+   "rating": 1613.2,
+   "w": 267,
+   "l": 265,
+   "last_date": "2026-12-16"
   },
   "Team Nemesis": {
    "rating": 1726.5,
@@ -716,10 +728,10 @@
    "last_date": "2026-12-12"
   },
   "Team Synapse": {
-   "rating": 1625.8,
-   "w": 121,
-   "l": 84,
-   "last_date": "2026-12-15"
+   "rating": 1549.0,
+   "w": 123,
+   "l": 92,
+   "last_date": "2026-12-17"
   },
   "Team Syntax": {
    "rating": 1423.2,
@@ -854,10 +866,10 @@
    "last_date": "2026-11-10"
   },
   "Zero Tenacity": {
-   "rating": 1576.6,
-   "w": 475,
-   "l": 421,
-   "last_date": "2026-12-15"
+   "rating": 1555.9,
+   "w": 478,
+   "l": 425,
+   "last_date": "2026-12-16"
   },
   "angry birds": {
    "rating": 1688.5,

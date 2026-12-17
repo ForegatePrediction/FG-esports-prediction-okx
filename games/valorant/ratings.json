@@ -1,11 +1,11 @@
 {
  "game": "valorant",
- "updated": "2026-12-16",
- "last_match_date": "2026-12-15",
- "source_matches": 11476,
+ "updated": "2026-12-17",
+ "last_match_date": "2026-12-17",
+ "source_matches": 11491,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 236,
+ "n_teams": 237,
  "teams": {
   " Arranca Dreams": {
    "rating": 1463.7,
@@ -38,10 +38,10 @@
    "last_date": "2026-12-06"
   },
   "9z Team": {
-   "rating": 1638.5,
-   "w": 54,
+   "rating": 1681.3,
+   "w": 57,
    "l": 50,
-   "last_date": "2026-12-06"
+   "last_date": "2026-12-16"
   },
   ":3": {
    "rating": 1459.8,
@@ -187,6 +187,12 @@
    "l": 4,
    "last_date": "2026-11-29"
   },
+  "Boston Nine": {
+   "rating": 1518.6,
+   "w": 5,
+   "l": 5,
+   "last_date": "2026-12-16"
+  },
   "Brest Esport": {
    "rating": 1414.4,
    "w": 2,
@@ -284,10 +290,10 @@
    "last_date": "2026-11-29"
   },
   "Eternal Fire": {
-   "rating": 1579.6,
-   "w": 97,
-   "l": 69,
-   "last_date": "2026-12-15"
+   "rating": 1576.2,
+   "w": 100,
+   "l": 71,
+   "last_date": "2026-12-16"
   },
   "Eternal Focus Amethyst": {
    "rating": 1377.0,
@@ -380,10 +386,10 @@
    "last_date": "2026-12-06"
   },
   "Fire Flux Esports": {
-   "rating": 1530.6,
+   "rating": 1486.3,
    "w": 51,
-   "l": 64,
-   "last_date": "2026-12-14"
+   "l": 67,
+   "last_date": "2026-12-16"
   },
   "Fluxo W7M": {
    "rating": 1487.3,
@@ -668,10 +674,10 @@
    "last_date": "2026-12-13"
   },
   "Leones": {
-   "rating": 1675.4,
+   "rating": 1632.5,
    "w": 11,
-   "l": 1,
-   "last_date": "2026-12-06"
+   "l": 4,
+   "last_date": "2026-12-16"
   },
   "Leviatán Esports": {
    "rating": 1688.2,
@@ -782,10 +788,10 @@
    "last_date": "2026-11-29"
   },
   "Misa Esports": {
-   "rating": 1544.6,
-   "w": 62,
+   "rating": 1567.7,
+   "w": 64,
    "l": 52,
-   "last_date": "2026-11-29"
+   "last_date": "2026-12-16"
   },
   "Mix My Miks": {
    "rating": 1503.3,
@@ -920,10 +926,10 @@
    "last_date": "2026-10-09"
   },
   "Pcific Esports": {
-   "rating": 1480.3,
-   "w": 26,
+   "rating": 1524.6,
+   "w": 29,
    "l": 53,
-   "last_date": "2026-12-14"
+   "last_date": "2026-12-16"
   },
   "Pixel Lumina": {
    "rating": 1482.0,
@@ -986,10 +992,10 @@
    "last_date": "2026-10-28"
   },
   "Revenant XSpark": {
-   "rating": 1674.8,
+   "rating": 1644.8,
    "w": 46,
-   "l": 25,
-   "last_date": "2026-11-29"
+   "l": 27,
+   "last_date": "2026-12-17"
   },
   "Rex Regum Qeon": {
    "rating": 1507.7,
@@ -1094,10 +1100,10 @@
    "last_date": "2026-11-21"
   },
   "Sharper Esport": {
-   "rating": 1634.9,
-   "w": 62,
+   "rating": 1664.9,
+   "w": 64,
    "l": 45,
-   "last_date": "2026-12-13"
+   "last_date": "2026-12-17"
   },
   "Shopify Rebellion Black": {
    "rating": 1669.3,

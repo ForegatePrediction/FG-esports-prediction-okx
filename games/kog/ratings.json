@@ -1,8 +1,8 @@
 {
  "game": "kog",
- "updated": "2026-12-16",
- "last_match_date": "2026-12-13",
- "source_matches": 9137,
+ "updated": "2026-12-17",
+ "last_match_date": "2026-12-17",
+ "source_matches": 9142,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 79,
@@ -32,10 +32,10 @@
    "last_date": "2026-08-08"
   },
   "ANK Gaming": {
-   "rating": 1703.2,
-   "w": 109,
-   "l": 93,
-   "last_date": "2026-12-09"
+   "rating": 1688.0,
+   "w": 112,
+   "l": 95,
+   "last_date": "2026-12-17"
   },
   "Aurora Gaming": {
    "rating": 1613.5,
@@ -398,10 +398,10 @@
    "last_date": "2026-07-26"
   },
   "Tenacity": {
-   "rating": 1570.1,
-   "w": 77,
-   "l": 68,
-   "last_date": "2026-12-13"
+   "rating": 1585.4,
+   "w": 79,
+   "l": 71,
+   "last_date": "2026-12-17"
   },
   "Titan King's Legion": {
    "rating": 1477.8,
