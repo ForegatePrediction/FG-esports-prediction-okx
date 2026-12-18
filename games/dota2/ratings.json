@@ -1,8 +1,8 @@
 {
  "game": "dota2",
- "updated": "2026-12-17",
- "last_match_date": "2026-12-17",
- "source_matches": 17819,
+ "updated": "2026-12-18",
+ "last_match_date": "2026-12-18",
+ "source_matches": 17848,
  "scale": 400,
  "shrink": 0.7,
  "n_teams": 156,
@@ -38,10 +38,10 @@
    "last_date": "2026-10-24"
   },
   "4Pirates": {
-   "rating": 1482.3,
+   "rating": 1461.4,
    "w": 190,
-   "l": 193,
-   "last_date": "2026-12-16"
+   "l": 195,
+   "last_date": "2026-12-18"
   },
   "4ikibamboni": {
    "rating": 1516.5,
@@ -50,10 +50,10 @@
    "last_date": "2026-12-14"
   },
   "7Hope eSports": {
-   "rating": 1453.7,
+   "rating": 1435.1,
    "w": 3,
-   "l": 6,
-   "last_date": "2026-12-16"
+   "l": 8,
+   "last_date": "2026-12-17"
   },
   "ALOHADANCE Team": {
    "rating": 1497.1,
@@ -68,10 +68,10 @@
    "last_date": "2026-12-13"
   },
   "Argentina": {
-   "rating": 1434.3,
+   "rating": 1407.4,
    "w": 5,
-   "l": 10,
-   "last_date": "2026-12-17"
+   "l": 13,
+   "last_date": "2026-12-18"
   },
   "Astra Invicta": {
    "rating": 1603.3,
@@ -176,10 +176,10 @@
    "last_date": "2026-11-11"
   },
   "CyberHero": {
-   "rating": 1783.1,
-   "w": 80,
-   "l": 49,
-   "last_date": "2026-12-16"
+   "rating": 1775.1,
+   "w": 82,
+   "l": 50,
+   "last_date": "2026-12-17"
   },
   "D family": {
    "rating": 1378.8,
@@ -272,16 +272,16 @@
    "last_date": "2026-10-18"
   },
   "Greece": {
-   "rating": 1592.5,
-   "w": 10,
+   "rating": 1601.1,
+   "w": 11,
    "l": 5,
-   "last_date": "2026-12-17"
+   "last_date": "2026-12-18"
   },
   "HULIGANI": {
-   "rating": 1620.3,
+   "rating": 1589.1,
    "w": 58,
-   "l": 61,
-   "last_date": "2026-12-07"
+   "l": 63,
+   "last_date": "2026-12-17"
   },
   "Hokori": {
    "rating": 1376.0,
@@ -296,10 +296,10 @@
    "last_date": "2026-08-10"
   },
   "Inner Circle x Insanity": {
-   "rating": 1589.4,
+   "rating": 1569.3,
    "w": 195,
-   "l": 207,
-   "last_date": "2026-12-15"
+   "l": 209,
+   "last_date": "2026-12-17"
   },
   "InterActive Philippines": {
    "rating": 1433.5,
@@ -332,10 +332,10 @@
    "last_date": "2026-11-09"
   },
   "Kalmychata": {
-   "rating": 1679.5,
-   "w": 203,
+   "rating": 1699.6,
+   "w": 205,
    "l": 171,
-   "last_date": "2026-12-13"
+   "last_date": "2026-12-17"
   },
   "Klim Sani4": {
    "rating": 1709.7,
@@ -374,10 +374,10 @@
    "last_date": "2026-12-11"
   },
   "Legends Gaming": {
-   "rating": 1562.4,
-   "w": 18,
+   "rating": 1583.2,
+   "w": 20,
    "l": 14,
-   "last_date": "2026-12-17"
+   "last_date": "2026-12-18"
   },
   "LenS Team": {
    "rating": 1518.6,
@@ -398,10 +398,10 @@
    "last_date": "2026-11-10"
   },
   "MODUS": {
-   "rating": 1690.1,
-   "w": 57,
-   "l": 50,
-   "last_date": "2026-12-16"
+   "rating": 1703.5,
+   "w": 61,
+   "l": 52,
+   "last_date": "2026-12-17"
   },
   "MOUZ": {
    "rating": 1521.0,
@@ -446,10 +446,10 @@
    "last_date": "2026-10-31"
   },
   "New Zealand": {
-   "rating": 1391.4,
+   "rating": 1384.6,
    "w": 1,
-   "l": 7,
-   "last_date": "2026-12-17"
+   "l": 8,
+   "last_date": "2026-12-18"
   },
   "Nigma Galaxy": {
    "rating": 1826.1,
@@ -500,10 +500,10 @@
    "last_date": "2026-11-28"
   },
   "PuckChamp": {
-   "rating": 1449.8,
+   "rating": 1439.6,
    "w": 58,
-   "l": 104,
-   "last_date": "2026-12-14"
+   "l": 106,
+   "last_date": "2026-12-17"
   },
   "RE.Arise": {
    "rating": 1512.0,
@@ -620,10 +620,10 @@
    "last_date": "2026-09-25"
   },
   "Spirit Academy": {
-   "rating": 1564.3,
-   "w": 146,
+   "rating": 1583.0,
+   "w": 148,
    "l": 193,
-   "last_date": "2026-12-16"
+   "last_date": "2026-12-17"
   },
   "Stariy Bog Club": {
    "rating": 1499.4,
@@ -854,10 +854,10 @@
    "last_date": "2026-11-27"
   },
   "Yellow Submarine": {
-   "rating": 1723.1,
-   "w": 307,
-   "l": 249,
-   "last_date": "2026-12-07"
+   "rating": 1714.7,
+   "w": 310,
+   "l": 251,
+   "last_date": "2026-12-17"
   },
   "Zenith": {
    "rating": 1446.8,
@@ -866,10 +866,10 @@
    "last_date": "2026-11-10"
   },
   "Zero Tenacity": {
-   "rating": 1555.9,
-   "w": 478,
-   "l": 425,
-   "last_date": "2026-12-16"
+   "rating": 1595.1,
+   "w": 481,
+   "l": 427,
+   "last_date": "2026-12-17"
   },
   "angry birds": {
    "rating": 1688.5,

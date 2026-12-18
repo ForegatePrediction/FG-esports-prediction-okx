@@ -1,8 +1,8 @@
 {
  "game": "kog",
- "updated": "2026-12-17",
- "last_match_date": "2026-12-17",
- "source_matches": 9142,
+ "updated": "2026-12-18",
+ "last_match_date": "2026-12-18",
+ "source_matches": 9151,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 79,
@@ -50,10 +50,10 @@
    "last_date": "2026-11-22"
   },
   "BOOM Esports VN": {
-   "rating": 1577.4,
-   "w": 41,
+   "rating": 1614.0,
+   "w": 44,
    "l": 27,
-   "last_date": "2026-12-11"
+   "last_date": "2026-12-17"
   },
   "BOX Gaming": {
    "rating": 1500.4,
@@ -122,10 +122,10 @@
    "last_date": "2026-11-05"
   },
   "FPT Polytechnic": {
-   "rating": 1728.3,
-   "w": 138,
+   "rating": 1748.2,
+   "w": 141,
    "l": 126,
-   "last_date": "2026-12-09"
+   "last_date": "2026-12-18"
   },
   "FULL SENSE": {
    "rating": 1619.8,
@@ -164,10 +164,10 @@
    "last_date": "2026-09-28"
   },
   "Hong Kong Attitude": {
-   "rating": 1557.9,
+   "rating": 1489.5,
    "w": 90,
-   "l": 101,
-   "last_date": "2026-12-11"
+   "l": 107,
+   "last_date": "2026-12-17"
   },
   "Hydra Esports": {
    "rating": 1272.5,
@@ -278,10 +278,10 @@
    "last_date": "2026-07-31"
   },
   "ONE Team": {
-   "rating": 1538.6,
+   "rating": 1518.7,
    "w": 106,
-   "l": 104,
-   "last_date": "2026-12-13"
+   "l": 107,
+   "last_date": "2026-12-18"
   },
   "One Star Esports": {
    "rating": 1442.3,
@@ -398,8 +398,8 @@
    "last_date": "2026-07-26"
   },
   "Tenacity": {
-   "rating": 1585.4,
-   "w": 79,
+   "rating": 1617.1,
+   "w": 82,
    "l": 71,
    "last_date": "2026-12-17"
   },

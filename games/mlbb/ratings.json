@@ -1,8 +1,8 @@
 {
  "game": "mlbb",
- "updated": "2026-12-17",
- "last_match_date": "2026-12-17",
- "source_matches": 5599,
+ "updated": "2026-12-18",
+ "last_match_date": "2026-12-18",
+ "source_matches": 5608,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 88,
@@ -50,10 +50,10 @@
    "last_date": "2026-11-13"
   },
   "Aurevia Team": {
-   "rating": 1658.5,
-   "w": 38,
+   "rating": 1666.5,
+   "w": 39,
    "l": 27,
-   "last_date": "2026-11-15"
+   "last_date": "2026-12-18"
   },
   "Aurora Gaming": {
    "rating": 1708.1,
@@ -128,10 +128,10 @@
    "last_date": "2026-10-17"
   },
   "DianFengYaoGuai": {
-   "rating": 1498.7,
-   "w": 13,
+   "rating": 1514.0,
+   "w": 14,
    "l": 22,
-   "last_date": "2026-08-07"
+   "last_date": "2026-12-18"
   },
   "EVOS": {
    "rating": 1551.6,
@@ -152,10 +152,10 @@
    "last_date": "2026-12-11"
   },
   "FUT Esports": {
-   "rating": 1725.1,
-   "w": 28,
+   "rating": 1737.7,
+   "w": 30,
    "l": 11,
-   "last_date": "2026-11-15"
+   "last_date": "2026-12-18"
   },
   "Falcon Esports": {
    "rating": 1723.9,
@@ -194,9 +194,9 @@
    "last_date": "2026-08-06"
   },
   "Guangzhou Gaming": {
-   "rating": 1531.4,
-   "w": 9,
-   "l": 11,
+   "rating": 1539.7,
+   "w": 10,
+   "l": 12,
    "last_date": "2026-12-17"
   },
   "HARD GRIND": {
@@ -344,9 +344,9 @@
    "last_date": "2026-10-11"
   },
   "Saigon Phantom": {
-   "rating": 1516.0,
-   "w": 5,
-   "l": 5,
+   "rating": 1517.3,
+   "w": 6,
+   "l": 6,
    "last_date": "2026-12-17"
   },
   "See You Soon": {
@@ -476,16 +476,16 @@
    "last_date": "2026-09-09"
   },
   "Team Yandex": {
-   "rating": 1800.4,
-   "w": 99,
+   "rating": 1809.8,
+   "w": 101,
    "l": 62,
    "last_date": "2026-12-17"
   },
   "Tenacity": {
-   "rating": 1539.3,
+   "rating": 1516.8,
    "w": 34,
-   "l": 23,
-   "last_date": "2026-12-11"
+   "l": 25,
+   "last_date": "2026-12-18"
   },
   "The MongolZ": {
    "rating": 1449.1,
