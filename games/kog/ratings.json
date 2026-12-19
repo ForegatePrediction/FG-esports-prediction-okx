@@ -1,8 +1,8 @@
 {
  "game": "kog",
- "updated": "2026-12-18",
- "last_match_date": "2026-12-18",
- "source_matches": 9151,
+ "updated": "2026-12-19",
+ "last_match_date": "2026-12-19",
+ "source_matches": 9164,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 79,
@@ -32,10 +32,10 @@
    "last_date": "2026-08-08"
   },
   "ANK Gaming": {
-   "rating": 1688.0,
-   "w": 112,
-   "l": 95,
-   "last_date": "2026-12-17"
+   "rating": 1707.7,
+   "w": 116,
+   "l": 96,
+   "last_date": "2026-12-19"
   },
   "Aurora Gaming": {
    "rating": 1613.5,
@@ -50,10 +50,10 @@
    "last_date": "2026-11-22"
   },
   "BOOM Esports VN": {
-   "rating": 1614.0,
-   "w": 44,
-   "l": 27,
-   "last_date": "2026-12-17"
+   "rating": 1594.2,
+   "w": 45,
+   "l": 31,
+   "last_date": "2026-12-19"
   },
   "BOX Gaming": {
    "rating": 1500.4,
@@ -80,10 +80,10 @@
    "last_date": "2026-08-04"
   },
   "Buriram United Esports": {
-   "rating": 1672.6,
-   "w": 172,
-   "l": 112,
-   "last_date": "2026-12-11"
+   "rating": 1671.4,
+   "w": 177,
+   "l": 115,
+   "last_date": "2026-12-18"
   },
   "China": {
    "rating": 1694.7,
@@ -128,10 +128,10 @@
    "last_date": "2026-12-18"
   },
   "FULL SENSE": {
-   "rating": 1619.8,
-   "w": 180,
-   "l": 97,
-   "last_date": "2026-12-13"
+   "rating": 1646.5,
+   "w": 183,
+   "l": 99,
+   "last_date": "2026-12-18"
   },
   "GAM Esports": {
    "rating": 1461.3,
@@ -278,9 +278,9 @@
    "last_date": "2026-07-31"
   },
   "ONE Team": {
-   "rating": 1518.7,
+   "rating": 1493.2,
    "w": 106,
-   "l": 107,
+   "l": 110,
    "last_date": "2026-12-18"
   },
   "One Star Esports": {

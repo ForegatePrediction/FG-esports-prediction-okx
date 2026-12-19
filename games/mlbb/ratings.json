@@ -1,8 +1,8 @@
 {
  "game": "mlbb",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "last_match_date": "2026-12-18",
- "source_matches": 5608,
+ "source_matches": 5614,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 88,
@@ -50,9 +50,9 @@
    "last_date": "2026-11-13"
   },
   "Aurevia Team": {
-   "rating": 1666.5,
-   "w": 39,
-   "l": 27,
+   "rating": 1672.7,
+   "w": 41,
+   "l": 28,
    "last_date": "2026-12-18"
   },
   "Aurora Gaming": {
@@ -128,9 +128,9 @@
    "last_date": "2026-10-17"
   },
   "DianFengYaoGuai": {
-   "rating": 1514.0,
-   "w": 14,
-   "l": 22,
+   "rating": 1512.2,
+   "w": 15,
+   "l": 24,
    "last_date": "2026-12-18"
   },
   "EVOS": {
@@ -152,9 +152,9 @@
    "last_date": "2026-12-11"
   },
   "FUT Esports": {
-   "rating": 1737.7,
-   "w": 30,
-   "l": 11,
+   "rating": 1726.8,
+   "w": 31,
+   "l": 12,
    "last_date": "2026-12-18"
   },
   "Falcon Esports": {
@@ -482,9 +482,9 @@
    "last_date": "2026-12-17"
   },
   "Tenacity": {
-   "rating": 1516.8,
+   "rating": 1492.7,
    "w": 34,
-   "l": 25,
+   "l": 27,
    "last_date": "2026-12-18"
   },
   "The MongolZ": {
