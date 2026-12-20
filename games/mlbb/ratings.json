@@ -1,11 +1,11 @@
 {
  "game": "mlbb",
- "updated": "2026-12-19",
- "last_match_date": "2026-12-18",
- "source_matches": 5614,
+ "updated": "2026-12-20",
+ "last_match_date": "2026-12-20",
+ "source_matches": 5625,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 88,
+ "n_teams": 89,
  "teams": {
   " Evil Eye Esports": {
    "rating": 1426.6,
@@ -152,10 +152,10 @@
    "last_date": "2026-12-11"
   },
   "FUT Esports": {
-   "rating": 1726.8,
-   "w": 31,
-   "l": 12,
-   "last_date": "2026-12-18"
+   "rating": 1725.0,
+   "w": 37,
+   "l": 14,
+   "last_date": "2026-12-20"
   },
   "Falcon Esports": {
    "rating": 1723.9,
@@ -344,10 +344,10 @@
    "last_date": "2026-10-11"
   },
   "Saigon Phantom": {
-   "rating": 1517.3,
-   "w": 6,
-   "l": 6,
-   "last_date": "2026-12-17"
+   "rating": 1532.5,
+   "w": 9,
+   "l": 9,
+   "last_date": "2026-12-20"
   },
   "See You Soon": {
    "rating": 1357.2,
@@ -504,6 +504,12 @@
    "w": 26,
    "l": 32,
    "last_date": "2026-11-12"
+  },
+  "Titan Esports Club AR": {
+   "rating": 1550.4,
+   "w": 4,
+   "l": 5,
+   "last_date": "2026-12-19"
   },
   "Twisted Minds PH": {
    "rating": 1331.0,

@@ -1,11 +1,11 @@
 {
  "game": "sc2",
- "updated": "2026-12-19",
- "last_match_date": "2026-12-13",
- "source_matches": 5562,
+ "updated": "2026-12-20",
+ "last_match_date": "2026-12-19",
+ "source_matches": 5606,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 38,
+ "n_teams": 35,
  "teams": {
   "Bunny": {
    "rating": 1491.9,
@@ -14,22 +14,22 @@
    "last_date": "2026-12-09"
   },
   "ByuN": {
-   "rating": 1685.2,
-   "w": 238,
-   "l": 285,
-   "last_date": "2026-12-13"
+   "rating": 1652.4,
+   "w": 240,
+   "l": 288,
+   "last_date": "2026-12-19"
   },
   "Classic": {
-   "rating": 1703.9,
-   "w": 314,
-   "l": 248,
-   "last_date": "2026-12-13"
+   "rating": 1735.2,
+   "w": 318,
+   "l": 250,
+   "last_date": "2026-12-19"
   },
   "Clem": {
-   "rating": 1699.3,
-   "w": 465,
-   "l": 236,
-   "last_date": "2026-11-27"
+   "rating": 1817.6,
+   "w": 476,
+   "l": 238,
+   "last_date": "2026-12-19"
   },
   "Cure": {
    "rating": 1625.1,
@@ -80,16 +80,10 @@
    "last_date": "2026-10-20"
   },
   "Lambo": {
-   "rating": 1557.1,
-   "w": 107,
-   "l": 109,
-   "last_date": "2026-11-14"
-  },
-  "LetaleX": {
-   "rating": 1262.6,
-   "w": 2,
-   "l": 26,
-   "last_date": "2026-07-21"
+   "rating": 1584.0,
+   "w": 112,
+   "l": 113,
+   "last_date": "2026-12-19"
   },
   "MaNa": {
    "rating": 1383.7,
@@ -104,10 +98,10 @@
    "last_date": "2026-12-13"
   },
   "MaxPax": {
-   "rating": 1698.8,
-   "w": 254,
-   "l": 168,
-   "last_date": "2026-11-15"
+   "rating": 1723.9,
+   "w": 257,
+   "l": 170,
+   "last_date": "2026-12-19"
   },
   "Mixu": {
    "rating": 1381.0,
@@ -152,22 +146,16 @@
    "last_date": "2026-12-10"
   },
   "SHIN": {
-   "rating": 1675.6,
-   "w": 293,
-   "l": 282,
-   "last_date": "2026-12-11"
-  },
-  "Scarlett": {
-   "rating": 1564.0,
-   "w": 30,
-   "l": 34,
-   "last_date": "2026-07-18"
+   "rating": 1678.8,
+   "w": 298,
+   "l": 289,
+   "last_date": "2026-12-19"
   },
   "Serral": {
-   "rating": 1946.4,
-   "w": 231,
-   "l": 93,
-   "last_date": "2026-11-22"
+   "rating": 1877.0,
+   "w": 234,
+   "l": 97,
+   "last_date": "2026-12-19"
   },
   "Shameless": {
    "rating": 1474.3,
@@ -182,22 +170,16 @@
    "last_date": "2026-11-21"
   },
   "Solar": {
-   "rating": 1697.6,
-   "w": 265,
-   "l": 244,
-   "last_date": "2026-12-11"
+   "rating": 1619.1,
+   "w": 268,
+   "l": 255,
+   "last_date": "2026-12-19"
   },
   "Spirit": {
    "rating": 1517.8,
    "w": 71,
    "l": 82,
    "last_date": "2026-07-31"
-  },
-  "Trap": {
-   "rating": 1433.4,
-   "w": 4,
-   "l": 8,
-   "last_date": "2026-07-19"
   },
   "Zoun": {
    "rating": 1517.3,
@@ -206,10 +188,10 @@
    "last_date": "2026-12-10"
   },
   "herO": {
-   "rating": 1816.1,
-   "w": 437,
-   "l": 269,
-   "last_date": "2026-12-13"
+   "rating": 1780.0,
+   "w": 441,
+   "l": 273,
+   "last_date": "2026-12-19"
   },
   "sOs": {
    "rating": 1437.4,
@@ -218,10 +200,10 @@
    "last_date": "2026-07-31"
   },
   "trigger": {
-   "rating": 1524.6,
-   "w": 87,
-   "l": 111,
-   "last_date": "2026-09-05"
+   "rating": 1536.6,
+   "w": 91,
+   "l": 116,
+   "last_date": "2026-12-19"
   },
   "uThermal": {
    "rating": 1440.8,
