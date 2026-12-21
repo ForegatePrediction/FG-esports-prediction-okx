@@ -1,8 +1,8 @@
 {
  "game": "sc2",
- "updated": "2026-12-20",
- "last_match_date": "2026-12-19",
- "source_matches": 5606,
+ "updated": "2026-12-21",
+ "last_match_date": "2026-12-20",
+ "source_matches": 5640,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 35,
@@ -14,10 +14,10 @@
    "last_date": "2026-12-09"
   },
   "ByuN": {
-   "rating": 1652.4,
-   "w": 240,
+   "rating": 1666.7,
+   "w": 242,
    "l": 288,
-   "last_date": "2026-12-19"
+   "last_date": "2026-12-20"
   },
   "Classic": {
    "rating": 1735.2,
@@ -26,10 +26,10 @@
    "last_date": "2026-12-19"
   },
   "Clem": {
-   "rating": 1817.6,
-   "w": 476,
-   "l": 238,
-   "last_date": "2026-12-19"
+   "rating": 1835.4,
+   "w": 480,
+   "l": 241,
+   "last_date": "2026-12-20"
   },
   "Cure": {
    "rating": 1625.1,
@@ -80,10 +80,10 @@
    "last_date": "2026-10-20"
   },
   "Lambo": {
-   "rating": 1584.0,
-   "w": 112,
-   "l": 113,
-   "last_date": "2026-12-19"
+   "rating": 1558.0,
+   "w": 113,
+   "l": 117,
+   "last_date": "2026-12-20"
   },
   "MaNa": {
    "rating": 1383.7,
@@ -116,10 +116,10 @@
    "last_date": "2026-10-22"
   },
   "Nicoract": {
-   "rating": 1373.8,
-   "w": 24,
-   "l": 59,
-   "last_date": "2026-09-24"
+   "rating": 1395.7,
+   "w": 27,
+   "l": 64,
+   "last_date": "2026-12-20"
   },
   "NightMare": {
    "rating": 1451.1,
@@ -128,10 +128,10 @@
    "last_date": "2026-08-04"
   },
   "Percival": {
-   "rating": 1592.2,
-   "w": 87,
-   "l": 124,
-   "last_date": "2026-12-12"
+   "rating": 1607.0,
+   "w": 92,
+   "l": 126,
+   "last_date": "2026-12-20"
   },
   "Reynor": {
    "rating": 1732.3,
@@ -140,10 +140,10 @@
    "last_date": "2026-11-07"
   },
   "Rogue": {
-   "rating": 1579.3,
-   "w": 242,
-   "l": 259,
-   "last_date": "2026-12-10"
+   "rating": 1568.9,
+   "w": 247,
+   "l": 263,
+   "last_date": "2026-12-20"
   },
   "SHIN": {
    "rating": 1678.8,
@@ -152,16 +152,16 @@
    "last_date": "2026-12-19"
   },
   "Serral": {
-   "rating": 1877.0,
-   "w": 234,
-   "l": 97,
-   "last_date": "2026-12-19"
+   "rating": 1880.8,
+   "w": 241,
+   "l": 101,
+   "last_date": "2026-12-20"
   },
   "Shameless": {
-   "rating": 1474.3,
+   "rating": 1460.0,
    "w": 44,
-   "l": 60,
-   "last_date": "2026-11-12"
+   "l": 62,
+   "last_date": "2026-12-20"
   },
   "Shino": {
    "rating": 1498.9,
@@ -170,10 +170,10 @@
    "last_date": "2026-11-21"
   },
   "Solar": {
-   "rating": 1619.1,
-   "w": 268,
-   "l": 255,
-   "last_date": "2026-12-19"
+   "rating": 1623.5,
+   "w": 272,
+   "l": 260,
+   "last_date": "2026-12-20"
   },
   "Spirit": {
    "rating": 1517.8,
@@ -182,10 +182,10 @@
    "last_date": "2026-07-31"
   },
   "Zoun": {
-   "rating": 1517.3,
-   "w": 257,
-   "l": 265,
-   "last_date": "2026-12-10"
+   "rating": 1490.9,
+   "w": 260,
+   "l": 270,
+   "last_date": "2026-12-20"
   },
   "herO": {
    "rating": 1780.0,

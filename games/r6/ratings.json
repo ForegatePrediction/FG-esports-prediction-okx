@@ -1,11 +1,11 @@
 {
  "game": "r6",
- "updated": "2026-12-20",
- "last_match_date": "2026-11-27",
- "source_matches": 3913,
+ "updated": "2026-12-21",
+ "last_match_date": "2026-12-21",
+ "source_matches": 3915,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 73,
+ "n_teams": 66,
  "teams": {
   " Dolphin Esport": {
    "rating": 1398.1,
@@ -48,12 +48,6 @@
    "w": 38,
    "l": 56,
    "last_date": "2026-10-22"
-  },
-  "CAG Osaka": {
-   "rating": 1639.4,
-   "w": 68,
-   "l": 45,
-   "last_date": "2026-07-01"
   },
   "CAG by VARREL": {
    "rating": 1600.1,
@@ -205,12 +199,6 @@
    "l": 39,
    "last_date": "2026-11-13"
   },
-  "HL tauri Esports": {
-   "rating": 1332.7,
-   "w": 1,
-   "l": 13,
-   "last_date": "2026-06-30"
-  },
   "Heretics": {
    "rating": 1470.5,
    "w": 23,
@@ -278,22 +266,10 @@
    "last_date": "2026-11-13"
   },
   "Man eSports LFO": {
-   "rating": 1504.2,
+   "rating": 1477.4,
    "w": 23,
-   "l": 27,
-   "last_date": "2026-10-11"
-  },
-  "My Queen": {
-   "rating": 1329.3,
-   "w": 8,
-   "l": 27,
-   "last_date": "2026-07-04"
-  },
-  "Ninjas in Pyjamas": {
-   "rating": 1571.3,
-   "w": 57,
-   "l": 56,
-   "last_date": "2026-07-22"
+   "l": 29,
+   "last_date": "2026-12-21"
   },
   "One Coin": {
    "rating": 1394.7,
@@ -331,12 +307,6 @@
    "l": 21,
    "last_date": "2026-09-30"
   },
-  "Rival Esports": {
-   "rating": 1509.7,
-   "w": 6,
-   "l": 8,
-   "last_date": "2026-07-17"
-  },
   "SCARZ": {
    "rating": 1512.3,
    "w": 35,
@@ -367,12 +337,6 @@
    "l": 73,
    "last_date": "2026-10-13"
   },
-  "Soul's Heart Esport": {
-   "rating": 1539.9,
-   "w": 39,
-   "l": 34,
-   "last_date": "2026-07-15"
-  },
   "Spacestation Gaming": {
    "rating": 1617.8,
    "w": 85,
@@ -396,12 +360,6 @@
    "w": 73,
    "l": 68,
    "last_date": "2026-11-13"
-  },
-  "Team Orchid": {
-   "rating": 1542.4,
-   "w": 18,
-   "l": 21,
-   "last_date": "2026-07-18"
   },
   "Team Secret": {
    "rating": 1561.4,

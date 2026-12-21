@@ -1,8 +1,8 @@
 {
  "game": "kog",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "last_match_date": "2026-12-20",
- "source_matches": 9175,
+ "source_matches": 9182,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 79,
@@ -128,10 +128,10 @@
    "last_date": "2026-12-19"
   },
   "FULL SENSE": {
-   "rating": 1650.1,
-   "w": 185,
-   "l": 103,
-   "last_date": "2026-12-19"
+   "rating": 1621.0,
+   "w": 188,
+   "l": 107,
+   "last_date": "2026-12-20"
   },
   "GAM Esports": {
    "rating": 1461.3,
@@ -398,10 +398,10 @@
    "last_date": "2026-07-26"
   },
   "Tenacity": {
-   "rating": 1617.1,
-   "w": 82,
-   "l": 71,
-   "last_date": "2026-12-17"
+   "rating": 1646.2,
+   "w": 86,
+   "l": 74,
+   "last_date": "2026-12-20"
   },
   "Titan King's Legion": {
    "rating": 1477.8,
