@@ -1,8 +1,8 @@
 {
  "game": "valorant",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "last_match_date": "2026-12-21",
- "source_matches": 11579,
+ "source_matches": 11583,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 237,
@@ -122,10 +122,10 @@
    "last_date": "2026-09-03"
   },
   "BBL Esports": {
-   "rating": 1644.0,
+   "rating": 1614.7,
    "w": 78,
-   "l": 59,
-   "last_date": "2026-12-18"
+   "l": 61,
+   "last_date": "2026-12-21"
   },
   "BERG": {
    "rating": 1471.2,
@@ -290,10 +290,10 @@
    "last_date": "2026-11-29"
   },
   "Eternal Fire": {
-   "rating": 1568.7,
-   "w": 101,
+   "rating": 1593.3,
+   "w": 103,
    "l": 73,
-   "last_date": "2026-12-17"
+   "last_date": "2026-12-21"
   },
   "Eternal Focus Amethyst": {
    "rating": 1377.0,
@@ -368,10 +368,10 @@
    "last_date": "2026-08-25"
   },
   "FUT Esports": {
-   "rating": 1612.2,
-   "w": 73,
+   "rating": 1641.6,
+   "w": 75,
    "l": 68,
-   "last_date": "2026-12-19"
+   "last_date": "2026-12-21"
   },
   "Fancy United": {
    "rating": 1613.8,
@@ -926,10 +926,10 @@
    "last_date": "2026-10-09"
   },
   "Pcific Esports": {
-   "rating": 1539.0,
+   "rating": 1514.4,
    "w": 32,
-   "l": 56,
-   "last_date": "2026-12-20"
+   "l": 58,
+   "last_date": "2026-12-21"
   },
   "Pixel Lumina": {
    "rating": 1482.0,

@@ -1,8 +1,8 @@
 {
  "game": "r6",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "last_match_date": "2026-12-21",
- "source_matches": 3915,
+ "source_matches": 3919,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 66,
@@ -110,10 +110,10 @@
    "last_date": "2026-11-09"
   },
   "Elevate": {
-   "rating": 1508.9,
-   "w": 40,
+   "rating": 1534.7,
+   "w": 42,
    "l": 47,
-   "last_date": "2026-10-23"
+   "last_date": "2026-12-21"
   },
   "F5 Esports": {
    "rating": 1414.6,
@@ -146,10 +146,10 @@
    "last_date": "2026-11-05"
   },
   "FearX": {
-   "rating": 1474.0,
-   "w": 45,
+   "rating": 1503.9,
+   "w": 47,
    "l": 47,
-   "last_date": "2026-10-17"
+   "last_date": "2026-12-21"
   },
   "Five Fears": {
    "rating": 1559.5,
@@ -308,10 +308,10 @@
    "last_date": "2026-09-30"
   },
   "SCARZ": {
-   "rating": 1512.3,
+   "rating": 1482.4,
    "w": 35,
-   "l": 50,
-   "last_date": "2026-10-24"
+   "l": 52,
+   "last_date": "2026-12-21"
   },
   "Shaiikademy": {
    "rating": 1467.1,

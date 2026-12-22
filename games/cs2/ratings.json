@@ -1,11 +1,11 @@
 {
  "game": "cs2",
- "updated": "2026-12-21",
- "last_match_date": "2026-12-21",
- "source_matches": 62183,
+ "updated": "2026-12-22",
+ "last_match_date": "2026-12-22",
+ "source_matches": 62206,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 582,
+ "n_teams": 581,
  "teams": {
   " Gatorian": {
    "rating": 1517.5,
@@ -446,10 +446,10 @@
    "last_date": "2026-09-11"
   },
   "Bad Beavers": {
-   "rating": 1460.8,
-   "w": 6,
-   "l": 11,
-   "last_date": "2026-12-16"
+   "rating": 1467.5,
+   "w": 8,
+   "l": 12,
+   "last_date": "2026-12-21"
   },
   "BakS eSports": {
    "rating": 1561.0,
@@ -680,10 +680,10 @@
    "last_date": "2026-12-07"
   },
   "DNK": {
-   "rating": 1453.8,
-   "w": 31,
-   "l": 52,
-   "last_date": "2026-12-20"
+   "rating": 1504.7,
+   "w": 35,
+   "l": 54,
+   "last_date": "2026-12-21"
   },
   "DUSTY": {
    "rating": 1512.5,
@@ -806,10 +806,10 @@
    "last_date": "2026-10-23"
   },
   "ENCELADE": {
-   "rating": 1549.6,
-   "w": 16,
-   "l": 12,
-   "last_date": "2026-12-20"
+   "rating": 1528.3,
+   "w": 17,
+   "l": 14,
+   "last_date": "2026-12-21"
   },
   "ENJOY": {
    "rating": 1590.2,
@@ -1040,10 +1040,10 @@
    "last_date": "2026-09-06"
   },
   "Fortress": {
-   "rating": 1459.7,
+   "rating": 1437.5,
    "w": 59,
-   "l": 114,
-   "last_date": "2026-12-20"
+   "l": 116,
+   "last_date": "2026-12-21"
   },
   "Four Magic": {
    "rating": 1485.4,
@@ -1130,10 +1130,10 @@
    "last_date": "2026-09-18"
   },
   "Glitch Agency": {
-   "rating": 1717.2,
-   "w": 12,
-   "l": 1,
-   "last_date": "2026-12-20"
+   "rating": 1697.9,
+   "w": 13,
+   "l": 3,
+   "last_date": "2026-12-21"
   },
   "Glitchtech Esports": {
    "rating": 1307.4,
@@ -1214,10 +1214,10 @@
    "last_date": "2026-09-24"
   },
   "Haze": {
-   "rating": 1612.8,
-   "w": 13,
-   "l": 5,
-   "last_date": "2026-12-20"
+   "rating": 1583.1,
+   "w": 14,
+   "l": 7,
+   "last_date": "2026-12-21"
   },
   "Hermine Esports Club": {
    "rating": 1469.2,
@@ -1436,10 +1436,10 @@
    "last_date": "2026-11-30"
   },
   "KOMANDA": {
-   "rating": 1521.8,
-   "w": 9,
+   "rating": 1544.0,
+   "w": 11,
    "l": 7,
-   "last_date": "2026-12-20"
+   "last_date": "2026-12-21"
   },
   "KS-": {
    "rating": 1474.3,
@@ -1633,12 +1633,6 @@
    "l": 7,
    "last_date": "2026-09-11"
   },
-  "MAGICOS": {
-   "rating": 1339.8,
-   "w": 27,
-   "l": 80,
-   "last_date": "2026-07-24"
-  },
   "MARKandLARRY": {
    "rating": 1459.9,
    "w": 22,
@@ -1802,10 +1796,10 @@
    "last_date": "2026-12-08"
   },
   "NAVI Junior": {
-   "rating": 1678.3,
-   "w": 244,
-   "l": 189,
-   "last_date": "2026-12-20"
+   "rating": 1697.6,
+   "w": 246,
+   "l": 190,
+   "last_date": "2026-12-21"
   },
   "NEW VISION": {
    "rating": 1591.3,
@@ -2090,10 +2084,10 @@
    "last_date": "2026-08-08"
   },
   "Passion Academy": {
-   "rating": 1397.9,
-   "w": 41,
+   "rating": 1436.0,
+   "w": 43,
    "l": 73,
-   "last_date": "2026-12-19"
+   "last_date": "2026-12-22"
   },
   "Patins da Ferrari": {
    "rating": 1616.7,
@@ -2594,10 +2588,10 @@
    "last_date": "2026-12-01"
   },
   "Team Aunkere": {
-   "rating": 1470.8,
+   "rating": 1437.9,
    "w": 9,
-   "l": 11,
-   "last_date": "2026-12-18"
+   "l": 13,
+   "last_date": "2026-12-21"
   },
   "Team Bratishkin": {
    "rating": 1605.8,
@@ -2660,10 +2654,10 @@
    "last_date": "2026-09-08"
   },
   "Team OverDrive": {
-   "rating": 1386.3,
-   "w": 10,
-   "l": 24,
-   "last_date": "2026-12-20"
+   "rating": 1424.0,
+   "w": 13,
+   "l": 26,
+   "last_date": "2026-12-21"
   },
   "Team PCH3LK1N": {
    "rating": 1472.7,
@@ -2678,10 +2672,10 @@
    "last_date": "2026-11-16"
   },
   "Team Shadowkek": {
-   "rating": 1440.5,
-   "w": 9,
+   "rating": 1473.2,
+   "w": 11,
    "l": 14,
-   "last_date": "2026-12-19"
+   "last_date": "2026-12-21"
   },
   "Team StRoGo": {
    "rating": 1413.0,
@@ -2702,10 +2696,10 @@
    "last_date": "2026-11-18"
   },
   "Team buster": {
-   "rating": 1516.9,
+   "rating": 1484.1,
    "w": 11,
-   "l": 10,
-   "last_date": "2026-12-20"
+   "l": 12,
+   "last_date": "2026-12-21"
   },
   "Team cutierover": {
    "rating": 1473.8,
@@ -2738,10 +2732,10 @@
    "last_date": "2026-12-07"
   },
   "The Chosen Few": {
-   "rating": 1423.6,
-   "w": 16,
-   "l": 25,
-   "last_date": "2026-12-20"
+   "rating": 1416.9,
+   "w": 17,
+   "l": 27,
+   "last_date": "2026-12-21"
   },
   "The Golden Horde": {
    "rating": 1595.7,
