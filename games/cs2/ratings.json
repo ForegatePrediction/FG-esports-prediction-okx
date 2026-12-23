@@ -1,11 +1,11 @@
 {
  "game": "cs2",
- "updated": "2026-12-22",
- "last_match_date": "2026-12-22",
- "source_matches": 62206,
+ "updated": "2026-12-23",
+ "last_match_date": "2026-12-23",
+ "source_matches": 62227,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 581,
+ "n_teams": 582,
  "teams": {
   " Gatorian": {
    "rating": 1517.5,
@@ -602,10 +602,10 @@
    "last_date": "2026-12-15"
   },
   "Chaos Enforcers": {
-   "rating": 1485.8,
+   "rating": 1477.1,
    "w": 7,
-   "l": 7,
-   "last_date": "2026-09-28"
+   "l": 8,
+   "last_date": "2026-12-23"
   },
   "Chicken Coop Esports": {
    "rating": 1528.4,
@@ -662,10 +662,10 @@
    "last_date": "2026-12-18"
   },
   "DEPO": {
-   "rating": 1626.4,
-   "w": 47,
-   "l": 44,
-   "last_date": "2026-09-13"
+   "rating": 1601.0,
+   "w": 48,
+   "l": 46,
+   "last_date": "2026-12-23"
   },
   "DINERO": {
    "rating": 1406.7,
@@ -680,10 +680,10 @@
    "last_date": "2026-12-07"
   },
   "DNK": {
-   "rating": 1504.7,
-   "w": 35,
-   "l": 54,
-   "last_date": "2026-12-21"
+   "rating": 1500.6,
+   "w": 36,
+   "l": 56,
+   "last_date": "2026-12-23"
   },
   "DUSTY": {
    "rating": 1512.5,
@@ -866,10 +866,10 @@
    "last_date": "2026-12-18"
   },
   "Esport Academy Copenhagen": {
-   "rating": 1556.3,
-   "w": 91,
+   "rating": 1576.3,
+   "w": 93,
    "l": 104,
-   "last_date": "2026-12-19"
+   "last_date": "2026-12-22"
   },
   "Esport BERG": {
    "rating": 1432.4,
@@ -1117,12 +1117,6 @@
    "l": 368,
    "last_date": "2026-12-19"
   },
-  "Gentle Mates": {
-   "rating": 1709.3,
-   "w": 112,
-   "l": 95,
-   "last_date": "2026-07-25"
-  },
   "Giant Pandas": {
    "rating": 1406.9,
    "w": 3,
@@ -1130,10 +1124,10 @@
    "last_date": "2026-09-18"
   },
   "Glitch Agency": {
-   "rating": 1697.9,
-   "w": 13,
+   "rating": 1718.6,
+   "w": 15,
    "l": 3,
-   "last_date": "2026-12-21"
+   "last_date": "2026-12-22"
   },
   "Glitchtech Esports": {
    "rating": 1307.4,
@@ -1352,10 +1346,10 @@
    "last_date": "2026-10-19"
   },
   "Invicta": {
-   "rating": 1464.2,
+   "rating": 1444.2,
    "w": 21,
-   "l": 28,
-   "last_date": "2026-12-18"
+   "l": 30,
+   "last_date": "2026-12-22"
   },
   "Iowa Stormboar": {
    "rating": 1591.0,
@@ -1520,10 +1514,10 @@
    "last_date": "2026-11-27"
   },
   "LUNTIKI": {
-   "rating": 1630.7,
-   "w": 13,
+   "rating": 1657.7,
+   "w": 16,
    "l": 9,
-   "last_date": "2026-12-06"
+   "last_date": "2026-12-23"
   },
   "Last Dance": {
    "rating": 1519.5,
@@ -1880,10 +1874,10 @@
    "last_date": "2026-12-04"
   },
   "Nice Try": {
-   "rating": 1615.5,
+   "rating": 1594.8,
    "w": 46,
-   "l": 47,
-   "last_date": "2026-12-21"
+   "l": 49,
+   "last_date": "2026-12-22"
   },
   "NineFly Esports": {
    "rating": 1400.8,
@@ -2588,10 +2582,10 @@
    "last_date": "2026-12-01"
   },
   "Team Aunkere": {
-   "rating": 1437.9,
-   "w": 9,
-   "l": 13,
-   "last_date": "2026-12-21"
+   "rating": 1494.8,
+   "w": 13,
+   "l": 14,
+   "last_date": "2026-12-22"
   },
   "Team Bratishkin": {
    "rating": 1605.8,
@@ -2654,10 +2648,10 @@
    "last_date": "2026-09-08"
   },
   "Team OverDrive": {
-   "rating": 1424.0,
+   "rating": 1400.9,
    "w": 13,
-   "l": 26,
-   "last_date": "2026-12-21"
+   "l": 28,
+   "last_date": "2026-12-22"
   },
   "Team PCH3LK1N": {
    "rating": 1472.7,
@@ -2672,10 +2666,16 @@
    "last_date": "2026-11-16"
   },
   "Team Shadowkek": {
-   "rating": 1473.2,
-   "w": 11,
+   "rating": 1496.4,
+   "w": 13,
    "l": 14,
-   "last_date": "2026-12-21"
+   "last_date": "2026-12-22"
+  },
+  "Team Solo": {
+   "rating": 1556.1,
+   "w": 7,
+   "l": 3,
+   "last_date": "2026-12-22"
   },
   "Team StRoGo": {
    "rating": 1413.0,
@@ -2700,6 +2700,12 @@
    "w": 11,
    "l": 12,
    "last_date": "2026-12-21"
+  },
+  "Team chopper": {
+   "rating": 1439.7,
+   "w": 3,
+   "l": 6,
+   "last_date": "2026-12-22"
   },
   "Team cutierover": {
    "rating": 1473.8,
@@ -2942,10 +2948,10 @@
    "last_date": "2026-12-16"
   },
   "WW Team": {
-   "rating": 1603.5,
+   "rating": 1586.4,
    "w": 170,
-   "l": 150,
-   "last_date": "2026-11-15"
+   "l": 151,
+   "last_date": "2026-12-23"
   },
   "Walczaki": {
    "rating": 1485.0,
@@ -3068,10 +3074,10 @@
    "last_date": "2026-12-15"
   },
   "Young27": {
-   "rating": 1524.4,
-   "w": 15,
+   "rating": 1575.5,
+   "w": 18,
    "l": 15,
-   "last_date": "2026-12-15"
+   "last_date": "2026-12-23"
   },
   "Younglings": {
    "rating": 1454.7,
