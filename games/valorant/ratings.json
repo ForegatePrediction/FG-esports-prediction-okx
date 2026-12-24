@@ -1,11 +1,11 @@
 {
  "game": "valorant",
- "updated": "2026-12-23",
- "last_match_date": "2026-12-22",
- "source_matches": 11588,
+ "updated": "2026-12-24",
+ "last_match_date": "2026-12-23",
+ "source_matches": 11590,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 237,
+ "n_teams": 236,
  "teams": {
   " Arranca Dreams": {
    "rating": 1463.7,
@@ -583,12 +583,6 @@
    "l": 7,
    "last_date": "2026-11-29"
   },
-  "IGZIST": {
-   "rating": 1460.4,
-   "w": 10,
-   "l": 15,
-   "last_date": "2026-07-25"
-  },
   "JD Gaming": {
    "rating": 1483.6,
    "w": 68,
@@ -788,10 +782,10 @@
    "last_date": "2026-12-20"
   },
   "Misa Esports": {
-   "rating": 1589.3,
+   "rating": 1553.1,
    "w": 66,
-   "l": 52,
-   "last_date": "2026-12-20"
+   "l": 54,
+   "last_date": "2026-12-23"
   },
   "Mix My Miks": {
    "rating": 1503.3,
@@ -1262,10 +1256,10 @@
    "last_date": "2026-12-10"
   },
   "Trigon Titans": {
-   "rating": 1465.8,
-   "w": 6,
+   "rating": 1502.0,
+   "w": 8,
    "l": 11,
-   "last_date": "2026-12-20"
+   "last_date": "2026-12-23"
   },
   "Twisted Minds Orchid": {
    "rating": 1590.5,

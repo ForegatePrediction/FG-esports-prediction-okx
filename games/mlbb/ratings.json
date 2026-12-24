@@ -1,11 +1,11 @@
 {
  "game": "mlbb",
- "updated": "2026-12-23",
- "last_match_date": "2026-12-20",
- "source_matches": 5625,
+ "updated": "2026-12-24",
+ "last_match_date": "2026-12-24",
+ "source_matches": 5660,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 89,
+ "n_teams": 92,
  "teams": {
   " Evil Eye Esports": {
    "rating": 1426.6,
@@ -66,6 +66,12 @@
    "w": 153,
    "l": 101,
    "last_date": "2026-10-25"
+  },
+  "Aurora Hunters": {
+   "rating": 1373.4,
+   "w": 1,
+   "l": 8,
+   "last_date": "2026-12-24"
   },
   "Bacon Time": {
    "rating": 1572.9,
@@ -146,10 +152,10 @@
    "last_date": "2026-08-05"
   },
   "Evil": {
-   "rating": 1491.0,
-   "w": 12,
-   "l": 15,
-   "last_date": "2026-12-11"
+   "rating": 1560.9,
+   "w": 21,
+   "l": 18,
+   "last_date": "2026-12-24"
   },
   "FUT Esports": {
    "rating": 1725.0,
@@ -211,12 +217,6 @@
    "l": 34,
    "last_date": "2026-10-11"
   },
-  "IGNITE Gaming": {
-   "rating": 1428.8,
-   "w": 5,
-   "l": 11,
-   "last_date": "2026-07-24"
-  },
   "Indonesia": {
    "rating": 1503.5,
    "w": 10,
@@ -253,6 +253,12 @@
    "l": 3,
    "last_date": "2026-09-30"
   },
+  "Martial Mayhem TM": {
+   "rating": 1354.4,
+   "w": 0,
+   "l": 8,
+   "last_date": "2026-12-23"
+  },
   "Mongolia": {
    "rating": 1499.4,
    "w": 4,
@@ -264,6 +270,18 @@
    "w": 12,
    "l": 3,
    "last_date": "2026-10-01"
+  },
+  "Mythic SEAL": {
+   "rating": 1494.1,
+   "w": 28,
+   "l": 29,
+   "last_date": "2026-12-24"
+  },
+  "NAVI Junior": {
+   "rating": 1561.1,
+   "w": 7,
+   "l": 4,
+   "last_date": "2026-12-24"
   },
   "Natus Vincere": {
    "rating": 1641.5,
@@ -308,10 +326,10 @@
    "last_date": "2026-11-14"
   },
   "PRO Esports": {
-   "rating": 1544.7,
-   "w": 50,
-   "l": 48,
-   "last_date": "2026-11-12"
+   "rating": 1578.6,
+   "w": 54,
+   "l": 49,
+   "last_date": "2026-12-24"
   },
   "RRQ Hoshi": {
    "rating": 1463.5,
@@ -379,12 +397,6 @@
    "l": 8,
    "last_date": "2026-09-09"
   },
-  "Team Falcons": {
-   "rating": 1523.9,
-   "w": 27,
-   "l": 35,
-   "last_date": "2026-07-26"
-  },
   "Team Falcons Academy": {
    "rating": 1560.7,
    "w": 9,
@@ -444,6 +456,12 @@
    "w": 64,
    "l": 68,
    "last_date": "2026-11-01"
+  },
+  "Team Secret": {
+   "rating": 1650.3,
+   "w": 8,
+   "l": 0,
+   "last_date": "2026-12-24"
   },
   "Team Spirit": {
    "rating": 1922.5,
@@ -518,10 +536,10 @@
    "last_date": "2026-10-11"
   },
   "Valee Thai Esports": {
-   "rating": 1456.2,
-   "w": 19,
-   "l": 26,
-   "last_date": "2026-10-16"
+   "rating": 1424.4,
+   "w": 21,
+   "l": 32,
+   "last_date": "2026-12-24"
   },
   "Valhalla": {
    "rating": 1489.3,

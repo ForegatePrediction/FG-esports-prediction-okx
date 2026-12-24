@@ -1,11 +1,11 @@
 {
  "game": "cs2",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "last_match_date": "2026-12-23",
- "source_matches": 62227,
+ "source_matches": 62257,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 582,
+ "n_teams": 585,
  "teams": {
   " Gatorian": {
    "rating": 1517.5,
@@ -602,9 +602,9 @@
    "last_date": "2026-12-15"
   },
   "Chaos Enforcers": {
-   "rating": 1477.1,
-   "w": 7,
-   "l": 8,
+   "rating": 1474.0,
+   "w": 8,
+   "l": 10,
    "last_date": "2026-12-23"
   },
   "Chicken Coop Esports": {
@@ -662,9 +662,9 @@
    "last_date": "2026-12-18"
   },
   "DEPO": {
-   "rating": 1601.0,
+   "rating": 1573.2,
    "w": 48,
-   "l": 46,
+   "l": 48,
    "last_date": "2026-12-23"
   },
   "DINERO": {
@@ -680,9 +680,9 @@
    "last_date": "2026-12-07"
   },
   "DNK": {
-   "rating": 1500.6,
-   "w": 36,
-   "l": 56,
+   "rating": 1488.2,
+   "w": 37,
+   "l": 58,
    "last_date": "2026-12-23"
   },
   "DUSTY": {
@@ -835,6 +835,12 @@
    "l": 232,
    "last_date": "2026-12-19"
   },
+  "Elimai Esports": {
+   "rating": 1525.1,
+   "w": 5,
+   "l": 4,
+   "last_date": "2026-12-23"
+  },
   "Elite Klan": {
    "rating": 1303.0,
    "w": 6,
@@ -866,10 +872,10 @@
    "last_date": "2026-12-18"
   },
   "Esport Academy Copenhagen": {
-   "rating": 1576.3,
-   "w": 93,
+   "rating": 1593.0,
+   "w": 95,
    "l": 104,
-   "last_date": "2026-12-22"
+   "last_date": "2026-12-23"
   },
   "Esport BERG": {
    "rating": 1432.4,
@@ -998,10 +1004,10 @@
    "last_date": "2026-09-10"
   },
   "Fire Flux Esports": {
-   "rating": 1623.0,
-   "w": 376,
+   "rating": 1670.0,
+   "w": 379,
    "l": 298,
-   "last_date": "2026-12-21"
+   "last_date": "2026-12-23"
   },
   "Flame Hard": {
    "rating": 1376.0,
@@ -1040,10 +1046,10 @@
    "last_date": "2026-09-06"
   },
   "Fortress": {
-   "rating": 1437.5,
-   "w": 59,
-   "l": 116,
-   "last_date": "2026-12-21"
+   "rating": 1450.3,
+   "w": 61,
+   "l": 117,
+   "last_date": "2026-12-23"
   },
   "Four Magic": {
    "rating": 1485.4,
@@ -1346,10 +1352,10 @@
    "last_date": "2026-10-19"
   },
   "Invicta": {
-   "rating": 1444.2,
-   "w": 21,
-   "l": 30,
-   "last_date": "2026-12-22"
+   "rating": 1465.2,
+   "w": 23,
+   "l": 31,
+   "last_date": "2026-12-23"
   },
   "Iowa Stormboar": {
    "rating": 1591.0,
@@ -1514,8 +1520,8 @@
    "last_date": "2026-11-27"
   },
   "LUNTIKI": {
-   "rating": 1657.7,
-   "w": 16,
+   "rating": 1681.4,
+   "w": 18,
    "l": 9,
    "last_date": "2026-12-23"
   },
@@ -1790,10 +1796,10 @@
    "last_date": "2026-12-08"
   },
   "NAVI Junior": {
-   "rating": 1697.6,
+   "rating": 1650.7,
    "w": 246,
-   "l": 190,
-   "last_date": "2026-12-21"
+   "l": 193,
+   "last_date": "2026-12-23"
   },
   "NEW VISION": {
    "rating": 1591.3,
@@ -2078,10 +2084,10 @@
    "last_date": "2026-08-08"
   },
   "Passion Academy": {
-   "rating": 1436.0,
+   "rating": 1419.3,
    "w": 43,
-   "l": 73,
-   "last_date": "2026-12-22"
+   "l": 75,
+   "last_date": "2026-12-23"
   },
   "Patins da Ferrari": {
    "rating": 1616.7,
@@ -2666,10 +2672,10 @@
    "last_date": "2026-11-16"
   },
   "Team Shadowkek": {
-   "rating": 1496.4,
-   "w": 13,
-   "l": 14,
-   "last_date": "2026-12-22"
+   "rating": 1524.8,
+   "w": 15,
+   "l": 15,
+   "last_date": "2026-12-23"
   },
   "Team Solo": {
    "rating": 1556.1,
@@ -2689,6 +2695,12 @@
    "l": 15,
    "last_date": "2026-08-29"
   },
+  "Team VladRagovsky": {
+   "rating": 1556.4,
+   "w": 8,
+   "l": 4,
+   "last_date": "2026-12-23"
+  },
   "Team WorldEdit": {
    "rating": 1520.2,
    "w": 10,
@@ -2702,10 +2714,10 @@
    "last_date": "2026-12-21"
   },
   "Team chopper": {
-   "rating": 1439.7,
-   "w": 3,
-   "l": 6,
-   "last_date": "2026-12-22"
+   "rating": 1470.2,
+   "w": 5,
+   "l": 7,
+   "last_date": "2026-12-23"
   },
   "Team cutierover": {
    "rating": 1473.8,
@@ -2738,10 +2750,10 @@
    "last_date": "2026-12-07"
   },
   "The Chosen Few": {
-   "rating": 1416.9,
-   "w": 17,
-   "l": 27,
-   "last_date": "2026-12-21"
+   "rating": 1404.2,
+   "w": 18,
+   "l": 29,
+   "last_date": "2026-12-23"
   },
   "The Golden Horde": {
    "rating": 1595.7,
@@ -2851,6 +2863,12 @@
    "l": 8,
    "last_date": "2026-12-15"
   },
+  "VOIT": {
+   "rating": 1479.5,
+   "w": 5,
+   "l": 5,
+   "last_date": "2026-12-23"
+  },
   "VP.Future": {
    "rating": 1485.3,
    "w": 57,
@@ -2948,9 +2966,9 @@
    "last_date": "2026-12-16"
   },
   "WW Team": {
-   "rating": 1586.4,
-   "w": 170,
-   "l": 151,
+   "rating": 1593.5,
+   "w": 174,
+   "l": 154,
    "last_date": "2026-12-23"
   },
   "Walczaki": {
@@ -3074,9 +3092,9 @@
    "last_date": "2026-12-15"
   },
   "Young27": {
-   "rating": 1575.5,
-   "w": 18,
-   "l": 15,
+   "rating": 1582.4,
+   "w": 20,
+   "l": 16,
    "last_date": "2026-12-23"
   },
   "Younglings": {

@@ -1,8 +1,8 @@
 {
  "game": "sc2",
- "updated": "2026-12-23",
- "last_match_date": "2026-12-22",
- "source_matches": 5654,
+ "updated": "2026-12-24",
+ "last_match_date": "2026-12-23",
+ "source_matches": 5668,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 34,
@@ -20,10 +20,10 @@
    "last_date": "2026-12-20"
   },
   "Classic": {
-   "rating": 1735.2,
-   "w": 318,
-   "l": 250,
-   "last_date": "2026-12-19"
+   "rating": 1695.6,
+   "w": 319,
+   "l": 253,
+   "last_date": "2026-12-23"
   },
   "Clem": {
    "rating": 1835.4,
@@ -50,10 +50,10 @@
    "last_date": "2026-11-21"
   },
   "GgMaChine": {
-   "rating": 1464.5,
-   "w": 9,
+   "rating": 1516.2,
+   "w": 12,
    "l": 23,
-   "last_date": "2026-11-12"
+   "last_date": "2026-12-23"
   },
   "GuMiHo": {
    "rating": 1446.5,
@@ -74,10 +74,10 @@
    "last_date": "2026-10-20"
   },
   "Lambo": {
-   "rating": 1558.0,
+   "rating": 1540.7,
    "w": 113,
-   "l": 117,
-   "last_date": "2026-12-20"
+   "l": 120,
+   "last_date": "2026-12-23"
   },
   "Maru": {
    "rating": 1747.3,
@@ -86,10 +86,10 @@
    "last_date": "2026-12-13"
   },
   "MaxPax": {
-   "rating": 1723.9,
-   "w": 257,
-   "l": 170,
-   "last_date": "2026-12-19"
+   "rating": 1726.8,
+   "w": 260,
+   "l": 171,
+   "last_date": "2026-12-23"
   },
   "Neeb": {
    "rating": 1538.9,
@@ -110,10 +110,10 @@
    "last_date": "2026-08-04"
   },
   "Percival": {
-   "rating": 1607.0,
-   "w": 92,
-   "l": 126,
-   "last_date": "2026-12-20"
+   "rating": 1646.6,
+   "w": 95,
+   "l": 127,
+   "last_date": "2026-12-23"
   },
   "Reynor": {
    "rating": 1732.3,
@@ -134,10 +134,10 @@
    "last_date": "2026-12-19"
   },
   "SKillous": {
-   "rating": 1583.0,
+   "rating": 1531.3,
    "w": 98,
-   "l": 101,
-   "last_date": "2026-12-22"
+   "l": 104,
+   "last_date": "2026-12-23"
   },
   "Serral": {
    "rating": 1880.8,
@@ -182,10 +182,10 @@
    "last_date": "2026-12-20"
   },
   "herO": {
-   "rating": 1780.0,
-   "w": 441,
+   "rating": 1797.4,
+   "w": 444,
    "l": 273,
-   "last_date": "2026-12-19"
+   "last_date": "2026-12-23"
   },
   "sOs": {
    "rating": 1437.4,
@@ -194,10 +194,10 @@
    "last_date": "2026-07-31"
   },
   "trigger": {
-   "rating": 1536.6,
-   "w": 91,
-   "l": 116,
-   "last_date": "2026-12-19"
+   "rating": 1533.7,
+   "w": 92,
+   "l": 119,
+   "last_date": "2026-12-23"
   },
   "uThermal": {
    "rating": 1440.8,
