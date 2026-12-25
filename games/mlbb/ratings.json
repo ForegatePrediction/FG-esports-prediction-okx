@@ -1,8 +1,8 @@
 {
  "game": "mlbb",
- "updated": "2026-12-24",
- "last_match_date": "2026-12-24",
- "source_matches": 5660,
+ "updated": "2026-12-25",
+ "last_match_date": "2026-12-25",
+ "source_matches": 5666,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 92,
@@ -152,10 +152,10 @@
    "last_date": "2026-08-05"
   },
   "Evil": {
-   "rating": 1560.9,
+   "rating": 1540.7,
    "w": 21,
-   "l": 18,
-   "last_date": "2026-12-24"
+   "l": 20,
+   "last_date": "2026-12-25"
   },
   "FUT Esports": {
    "rating": 1725.0,
@@ -272,10 +272,10 @@
    "last_date": "2026-10-01"
   },
   "Mythic SEAL": {
-   "rating": 1494.1,
+   "rating": 1473.6,
    "w": 28,
-   "l": 29,
-   "last_date": "2026-12-24"
+   "l": 31,
+   "last_date": "2026-12-25"
   },
   "NAVI Junior": {
    "rating": 1561.1,
@@ -326,10 +326,10 @@
    "last_date": "2026-11-14"
   },
   "PRO Esports": {
-   "rating": 1578.6,
-   "w": 54,
+   "rating": 1613.7,
+   "w": 58,
    "l": 49,
-   "last_date": "2026-12-24"
+   "last_date": "2026-12-25"
   },
   "RRQ Hoshi": {
    "rating": 1463.5,
@@ -458,10 +458,10 @@
    "last_date": "2026-11-01"
   },
   "Team Secret": {
-   "rating": 1650.3,
-   "w": 8,
+   "rating": 1670.5,
+   "w": 10,
    "l": 0,
-   "last_date": "2026-12-24"
+   "last_date": "2026-12-25"
   },
   "Team Spirit": {
    "rating": 1922.5,
@@ -536,10 +536,10 @@
    "last_date": "2026-10-11"
   },
   "Valee Thai Esports": {
-   "rating": 1424.4,
+   "rating": 1409.9,
    "w": 21,
-   "l": 32,
-   "last_date": "2026-12-24"
+   "l": 34,
+   "last_date": "2026-12-25"
   },
   "Valhalla": {
    "rating": 1489.3,

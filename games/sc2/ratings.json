@@ -1,8 +1,8 @@
 {
  "game": "sc2",
- "updated": "2026-12-24",
- "last_match_date": "2026-12-23",
- "source_matches": 5668,
+ "updated": "2026-12-25",
+ "last_match_date": "2026-12-24",
+ "source_matches": 5690,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 34,
@@ -50,10 +50,10 @@
    "last_date": "2026-11-21"
   },
   "GgMaChine": {
-   "rating": 1516.2,
-   "w": 12,
-   "l": 23,
-   "last_date": "2026-12-23"
+   "rating": 1511.1,
+   "w": 14,
+   "l": 26,
+   "last_date": "2026-12-24"
   },
   "GuMiHo": {
    "rating": 1446.5,
@@ -74,10 +74,10 @@
    "last_date": "2026-10-20"
   },
   "Lambo": {
-   "rating": 1540.7,
-   "w": 113,
-   "l": 120,
-   "last_date": "2026-12-23"
+   "rating": 1587.4,
+   "w": 120,
+   "l": 126,
+   "last_date": "2026-12-24"
   },
   "Maru": {
    "rating": 1747.3,
@@ -86,10 +86,10 @@
    "last_date": "2026-12-13"
   },
   "MaxPax": {
-   "rating": 1726.8,
-   "w": 260,
-   "l": 171,
-   "last_date": "2026-12-23"
+   "rating": 1688.5,
+   "w": 262,
+   "l": 174,
+   "last_date": "2026-12-24"
   },
   "Neeb": {
    "rating": 1538.9,
@@ -110,10 +110,10 @@
    "last_date": "2026-08-04"
   },
   "Percival": {
-   "rating": 1646.6,
+   "rating": 1596.2,
    "w": 95,
-   "l": 127,
-   "last_date": "2026-12-23"
+   "l": 130,
+   "last_date": "2026-12-24"
   },
   "Reynor": {
    "rating": 1732.3,
@@ -134,10 +134,10 @@
    "last_date": "2026-12-19"
   },
   "SKillous": {
-   "rating": 1531.3,
-   "w": 98,
-   "l": 104,
-   "last_date": "2026-12-23"
+   "rating": 1575.6,
+   "w": 102,
+   "l": 109,
+   "last_date": "2026-12-24"
   },
   "Serral": {
    "rating": 1880.8,
@@ -182,10 +182,10 @@
    "last_date": "2026-12-20"
   },
   "herO": {
-   "rating": 1797.4,
-   "w": 444,
-   "l": 273,
-   "last_date": "2026-12-23"
+   "rating": 1800.0,
+   "w": 451,
+   "l": 275,
+   "last_date": "2026-12-24"
   },
   "sOs": {
    "rating": 1437.4,
