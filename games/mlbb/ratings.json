@@ -1,8 +1,8 @@
 {
  "game": "mlbb",
- "updated": "2026-12-25",
- "last_match_date": "2026-12-25",
- "source_matches": 5666,
+ "updated": "2026-12-26",
+ "last_match_date": "2026-12-26",
+ "source_matches": 5678,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 92,
@@ -68,10 +68,10 @@
    "last_date": "2026-10-25"
   },
   "Aurora Hunters": {
-   "rating": 1373.4,
-   "w": 1,
-   "l": 8,
-   "last_date": "2026-12-24"
+   "rating": 1395.9,
+   "w": 4,
+   "l": 11,
+   "last_date": "2026-12-26"
   },
   "Bacon Time": {
    "rating": 1572.9,
@@ -152,10 +152,10 @@
    "last_date": "2026-08-05"
   },
   "Evil": {
-   "rating": 1540.7,
-   "w": 21,
-   "l": 20,
-   "last_date": "2026-12-25"
+   "rating": 1518.3,
+   "w": 22,
+   "l": 22,
+   "last_date": "2026-12-26"
   },
   "FUT Esports": {
    "rating": 1725.0,
@@ -254,10 +254,10 @@
    "last_date": "2026-09-30"
   },
   "Martial Mayhem TM": {
-   "rating": 1354.4,
-   "w": 0,
-   "l": 8,
-   "last_date": "2026-12-23"
+   "rating": 1367.2,
+   "w": 2,
+   "l": 9,
+   "last_date": "2026-12-25"
   },
   "Mongolia": {
    "rating": 1499.4,
@@ -272,16 +272,16 @@
    "last_date": "2026-10-01"
   },
   "Mythic SEAL": {
-   "rating": 1473.6,
-   "w": 28,
-   "l": 31,
-   "last_date": "2026-12-25"
+   "rating": 1496.0,
+   "w": 30,
+   "l": 32,
+   "last_date": "2026-12-26"
   },
   "NAVI Junior": {
-   "rating": 1561.1,
-   "w": 7,
-   "l": 4,
-   "last_date": "2026-12-24"
+   "rating": 1525.7,
+   "w": 8,
+   "l": 6,
+   "last_date": "2026-12-26"
   },
   "Natus Vincere": {
    "rating": 1641.5,
@@ -326,10 +326,10 @@
    "last_date": "2026-11-14"
   },
   "PRO Esports": {
-   "rating": 1613.7,
-   "w": 58,
-   "l": 49,
-   "last_date": "2026-12-25"
+   "rating": 1609.1,
+   "w": 59,
+   "l": 51,
+   "last_date": "2026-12-26"
   },
   "RRQ Hoshi": {
    "rating": 1463.5,
@@ -458,10 +458,10 @@
    "last_date": "2026-11-01"
   },
   "Team Secret": {
-   "rating": 1670.5,
-   "w": 10,
-   "l": 0,
-   "last_date": "2026-12-25"
+   "rating": 1675.1,
+   "w": 12,
+   "l": 1,
+   "last_date": "2026-12-26"
   },
   "Team Spirit": {
    "rating": 1922.5,

@@ -1,11 +1,11 @@
 {
  "game": "cs2",
- "updated": "2026-12-25",
- "last_match_date": "2026-12-25",
- "source_matches": 62281,
+ "updated": "2026-12-26",
+ "last_match_date": "2026-12-26",
+ "source_matches": 62303,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 583,
+ "n_teams": 585,
  "teams": {
   " Gatorian": {
    "rating": 1517.5,
@@ -74,10 +74,10 @@
    "last_date": "2026-10-10"
   },
   "5star": {
-   "rating": 1647.7,
-   "w": 42,
+   "rating": 1669.0,
+   "w": 44,
    "l": 43,
-   "last_date": "2026-12-25"
+   "last_date": "2026-12-26"
   },
   "6666": {
    "rating": 1674.6,
@@ -440,10 +440,10 @@
    "last_date": "2026-09-11"
   },
   "Bad Beavers": {
-   "rating": 1460.9,
+   "rating": 1434.3,
    "w": 9,
-   "l": 14,
-   "last_date": "2026-12-24"
+   "l": 16,
+   "last_date": "2026-12-25"
   },
   "BakS eSports": {
    "rating": 1561.0,
@@ -679,6 +679,12 @@
    "l": 58,
    "last_date": "2026-12-23"
   },
+  "DQZS": {
+   "rating": 1372.1,
+   "w": 0,
+   "l": 8,
+   "last_date": "2026-12-26"
+  },
   "DUSTY": {
    "rating": 1512.5,
    "w": 8,
@@ -866,10 +872,10 @@
    "last_date": "2026-12-18"
   },
   "Esport Academy Copenhagen": {
-   "rating": 1593.0,
+   "rating": 1562.8,
    "w": 95,
-   "l": 104,
-   "last_date": "2026-12-23"
+   "l": 106,
+   "last_date": "2026-12-26"
   },
   "Esport BERG": {
    "rating": 1432.4,
@@ -1340,10 +1346,10 @@
    "last_date": "2026-10-19"
   },
   "Invicta": {
-   "rating": 1465.2,
-   "w": 23,
+   "rating": 1491.7,
+   "w": 25,
    "l": 31,
-   "last_date": "2026-12-23"
+   "last_date": "2026-12-25"
   },
   "Iowa Stormboar": {
    "rating": 1591.0,
@@ -1370,10 +1376,10 @@
    "last_date": "2026-08-09"
   },
   "JUMBO TEAM": {
-   "rating": 1568.8,
-   "w": 97,
+   "rating": 1576.2,
+   "w": 98,
    "l": 119,
-   "last_date": "2026-12-13"
+   "last_date": "2026-12-26"
   },
   "JiJieHao": {
    "rating": 1738.7,
@@ -1424,10 +1430,10 @@
    "last_date": "2026-11-30"
   },
   "KOMANDA": {
-   "rating": 1550.6,
-   "w": 13,
+   "rating": 1580.7,
+   "w": 15,
    "l": 8,
-   "last_date": "2026-12-24"
+   "last_date": "2026-12-26"
   },
   "KS-": {
    "rating": 1474.3,
@@ -1448,10 +1454,10 @@
    "last_date": "2026-12-07"
   },
   "Kaleido Gaming": {
-   "rating": 1568.3,
-   "w": 76,
+   "rating": 1582.9,
+   "w": 78,
    "l": 76,
-   "last_date": "2026-12-25"
+   "last_date": "2026-12-26"
   },
   "Kappa Bar": {
    "rating": 1475.2,
@@ -1508,10 +1514,10 @@
    "last_date": "2026-11-27"
   },
   "LUNTIKI": {
-   "rating": 1700.9,
-   "w": 20,
+   "rating": 1721.4,
+   "w": 22,
    "l": 9,
-   "last_date": "2026-12-24"
+   "last_date": "2026-12-25"
   },
   "Last Dance": {
    "rating": 1519.5,
@@ -1598,16 +1604,16 @@
    "last_date": "2026-12-18"
   },
   "Lunacy Team": {
-   "rating": 1457.8,
-   "w": 23,
+   "rating": 1473.5,
+   "w": 24,
    "l": 31,
-   "last_date": "2026-12-14"
+   "last_date": "2026-12-26"
   },
   "Lynn Vision": {
-   "rating": 1682.9,
-   "w": 198,
+   "rating": 1699.6,
+   "w": 200,
    "l": 134,
-   "last_date": "2026-12-25"
+   "last_date": "2026-12-26"
   },
   "M80": {
    "rating": 1795.7,
@@ -1760,10 +1766,10 @@
    "last_date": "2026-12-18"
   },
   "Morningstar": {
-   "rating": 1544.0,
+   "rating": 1527.3,
    "w": 38,
-   "l": 37,
-   "last_date": "2026-12-25"
+   "l": 39,
+   "last_date": "2026-12-26"
   },
   "Morphilina Club": {
    "rating": 1481.7,
@@ -1880,10 +1886,10 @@
    "last_date": "2026-12-14"
   },
   "NoTime": {
-   "rating": 1439.3,
+   "rating": 1427.8,
    "w": 14,
-   "l": 19,
-   "last_date": "2026-11-26"
+   "l": 20,
+   "last_date": "2026-12-26"
   },
   "Noir Verse": {
    "rating": 1588.1,
@@ -2012,10 +2018,10 @@
    "last_date": "2026-11-16"
   },
   "PARTIZAN": {
-   "rating": 1390.5,
+   "rating": 1383.1,
    "w": 16,
-   "l": 28,
-   "last_date": "2026-12-02"
+   "l": 29,
+   "last_date": "2026-12-26"
   },
   "PCH3LK1N Club": {
    "rating": 1392.5,
@@ -2521,12 +2527,6 @@
    "l": 17,
    "last_date": "2026-09-24"
   },
-  "TEAM_COPH9K": {
-   "rating": 1418.6,
-   "w": 10,
-   "l": 16,
-   "last_date": "2026-07-28"
-  },
   "THE GRIT": {
    "rating": 1427.4,
    "w": 4,
@@ -2624,10 +2624,10 @@
    "last_date": "2026-11-16"
   },
   "Team Nemesis": {
-   "rating": 1735.3,
+   "rating": 1695.8,
    "w": 254,
-   "l": 184,
-   "last_date": "2026-12-16"
+   "l": 186,
+   "last_date": "2026-12-25"
   },
   "Team Nemesis Academy": {
    "rating": 1557.6,
@@ -2870,10 +2870,10 @@
    "last_date": "2026-10-18"
   },
   "VP.Prodigy": {
-   "rating": 1599.8,
-   "w": 181,
+   "rating": 1609.9,
+   "w": 182,
    "l": 162,
-   "last_date": "2026-12-19"
+   "last_date": "2026-12-26"
   },
   "Vexar": {
    "rating": 1483.8,
@@ -2954,10 +2954,10 @@
    "last_date": "2026-12-16"
   },
   "WW Team": {
-   "rating": 1615.2,
+   "rating": 1594.7,
    "w": 176,
-   "l": 154,
-   "last_date": "2026-12-24"
+   "l": 156,
+   "last_date": "2026-12-25"
   },
   "Walczaki": {
    "rating": 1485.0,
@@ -2977,11 +2977,17 @@
    "l": 72,
    "last_date": "2026-08-25"
   },
+  "WeClear": {
+   "rating": 1441.7,
+   "w": 7,
+   "l": 10,
+   "last_date": "2026-12-26"
+  },
   "Wept Xyloid Melancholy": {
-   "rating": 1573.7,
+   "rating": 1552.5,
    "w": 13,
-   "l": 11,
-   "last_date": "2026-12-09"
+   "l": 13,
+   "last_date": "2026-12-26"
   },
   "Wildcard": {
    "rating": 1765.8,
@@ -3080,10 +3086,10 @@
    "last_date": "2026-12-15"
   },
   "Young27": {
-   "rating": 1562.9,
-   "w": 20,
+   "rating": 1602.4,
+   "w": 22,
    "l": 18,
-   "last_date": "2026-12-24"
+   "last_date": "2026-12-25"
   },
   "Younglings": {
    "rating": 1454.7,
@@ -3378,6 +3384,12 @@
    "w": 14,
    "l": 10,
    "last_date": "2026-08-09"
+  },
+  "mskLANERS": {
+   "rating": 1423.6,
+   "w": 2,
+   "l": 6,
+   "last_date": "2026-12-26"
   },
   "naocopulas": {
    "rating": 1489.7,

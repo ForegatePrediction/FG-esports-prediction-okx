@@ -1,8 +1,8 @@
 {
  "game": "r6",
- "updated": "2026-12-25",
- "last_match_date": "2026-12-21",
- "source_matches": 3919,
+ "updated": "2026-12-26",
+ "last_match_date": "2026-12-25",
+ "source_matches": 3924,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 66,
@@ -176,10 +176,10 @@
    "last_date": "2026-10-02"
   },
   "Four Angry Men": {
-   "rating": 1405.4,
-   "w": 31,
-   "l": 45,
-   "last_date": "2026-10-03"
+   "rating": 1397.4,
+   "w": 32,
+   "l": 47,
+   "last_date": "2026-12-25"
   },
   "Fury": {
    "rating": 1432.2,
@@ -230,10 +230,10 @@
    "last_date": "2026-09-26"
   },
   "LGD Gaming": {
-   "rating": 1468.7,
-   "w": 13,
-   "l": 15,
-   "last_date": "2026-10-11"
+   "rating": 1476.7,
+   "w": 15,
+   "l": 16,
+   "last_date": "2026-12-25"
   },
   "LOS": {
    "rating": 1585.6,
@@ -248,10 +248,10 @@
    "last_date": "2026-10-23"
   },
   "Leviatán Esports": {
-   "rating": 1365.1,
-   "w": 18,
+   "rating": 1394.3,
+   "w": 20,
    "l": 33,
-   "last_date": "2026-10-04"
+   "last_date": "2026-12-25"
   },
   "Lucky Five": {
    "rating": 1468.7,
@@ -272,10 +272,10 @@
    "last_date": "2026-12-21"
   },
   "One Coin": {
-   "rating": 1394.7,
+   "rating": 1365.5,
    "w": 25,
-   "l": 41,
-   "last_date": "2026-10-11"
+   "l": 43,
+   "last_date": "2026-12-25"
   },
   "Outlast": {
    "rating": 1350.0,
