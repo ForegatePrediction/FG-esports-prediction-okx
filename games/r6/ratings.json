@@ -1,8 +1,8 @@
 {
  "game": "r6",
- "updated": "2026-12-26",
- "last_match_date": "2026-12-25",
- "source_matches": 3924,
+ "updated": "2026-12-27",
+ "last_match_date": "2026-12-27",
+ "source_matches": 3928,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 66,
@@ -176,10 +176,10 @@
    "last_date": "2026-10-02"
   },
   "Four Angry Men": {
-   "rating": 1397.4,
+   "rating": 1369.9,
    "w": 32,
-   "l": 47,
-   "last_date": "2026-12-25"
+   "l": 49,
+   "last_date": "2026-12-26"
   },
   "Fury": {
    "rating": 1432.2,
@@ -248,10 +248,10 @@
    "last_date": "2026-10-23"
   },
   "Leviatán Esports": {
-   "rating": 1394.3,
+   "rating": 1375.5,
    "w": 20,
-   "l": 33,
-   "last_date": "2026-12-25"
+   "l": 35,
+   "last_date": "2026-12-27"
   },
   "Lucky Five": {
    "rating": 1468.7,
@@ -368,10 +368,10 @@
    "last_date": "2026-09-30"
   },
   "Titan Esports Club": {
-   "rating": 1388.7,
-   "w": 22,
+   "rating": 1416.3,
+   "w": 24,
    "l": 34,
-   "last_date": "2026-10-04"
+   "last_date": "2026-12-26"
   },
   "Trippy Main Telecom": {
    "rating": 1377.9,

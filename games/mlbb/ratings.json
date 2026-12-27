@@ -1,11 +1,11 @@
 {
  "game": "mlbb",
- "updated": "2026-12-26",
- "last_match_date": "2026-12-26",
- "source_matches": 5678,
+ "updated": "2026-12-27",
+ "last_match_date": "2026-12-27",
+ "source_matches": 5686,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 92,
+ "n_teams": 91,
  "teams": {
   " Evil Eye Esports": {
    "rating": 1426.6,
@@ -68,10 +68,10 @@
    "last_date": "2026-10-25"
   },
   "Aurora Hunters": {
-   "rating": 1395.9,
+   "rating": 1383.6,
    "w": 4,
-   "l": 11,
-   "last_date": "2026-12-26"
+   "l": 13,
+   "last_date": "2026-12-27"
   },
   "Bacon Time": {
    "rating": 1572.9,
@@ -254,10 +254,10 @@
    "last_date": "2026-09-30"
   },
   "Martial Mayhem TM": {
-   "rating": 1367.2,
+   "rating": 1349.8,
    "w": 2,
-   "l": 9,
-   "last_date": "2026-12-25"
+   "l": 11,
+   "last_date": "2026-12-27"
   },
   "Mongolia": {
    "rating": 1499.4,
@@ -272,16 +272,16 @@
    "last_date": "2026-10-01"
   },
   "Mythic SEAL": {
-   "rating": 1496.0,
-   "w": 30,
+   "rating": 1513.4,
+   "w": 32,
    "l": 32,
-   "last_date": "2026-12-26"
+   "last_date": "2026-12-27"
   },
   "NAVI Junior": {
-   "rating": 1525.7,
-   "w": 8,
+   "rating": 1559.9,
+   "w": 10,
    "l": 6,
-   "last_date": "2026-12-26"
+   "last_date": "2026-12-27"
   },
   "Natus Vincere": {
    "rating": 1641.5,
@@ -326,10 +326,10 @@
    "last_date": "2026-11-14"
   },
   "PRO Esports": {
-   "rating": 1609.1,
-   "w": 59,
-   "l": 51,
-   "last_date": "2026-12-26"
+   "rating": 1587.3,
+   "w": 61,
+   "l": 53,
+   "last_date": "2026-12-27"
   },
   "RRQ Hoshi": {
    "rating": 1463.5,
@@ -458,8 +458,8 @@
    "last_date": "2026-11-01"
   },
   "Team Secret": {
-   "rating": 1675.1,
-   "w": 12,
+   "rating": 1684.8,
+   "w": 14,
    "l": 1,
    "last_date": "2026-12-26"
   },
@@ -480,12 +480,6 @@
    "w": 110,
    "l": 89,
    "last_date": "2026-10-31"
-  },
-  "Team Vitality": {
-   "rating": 1589.4,
-   "w": 5,
-   "l": 3,
-   "last_date": "2026-07-29"
   },
   "Team Wizer": {
    "rating": 1591.9,
@@ -536,10 +530,10 @@
    "last_date": "2026-10-11"
   },
   "Valee Thai Esports": {
-   "rating": 1409.9,
+   "rating": 1400.1,
    "w": 21,
-   "l": 34,
-   "last_date": "2026-12-25"
+   "l": 36,
+   "last_date": "2026-12-26"
   },
   "Valhalla": {
    "rating": 1489.3,

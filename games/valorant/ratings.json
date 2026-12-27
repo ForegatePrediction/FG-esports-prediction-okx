@@ -1,8 +1,8 @@
 {
  "game": "valorant",
- "updated": "2026-12-26",
- "last_match_date": "2026-12-23",
- "source_matches": 11590,
+ "updated": "2026-12-27",
+ "last_match_date": "2026-12-26",
+ "source_matches": 11593,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 236,
@@ -920,10 +920,10 @@
    "last_date": "2026-10-09"
   },
   "Pcific Esports": {
-   "rating": 1514.4,
+   "rating": 1474.3,
    "w": 32,
-   "l": 58,
-   "last_date": "2026-12-21"
+   "l": 61,
+   "last_date": "2026-12-26"
   },
   "Pixel Lumina": {
    "rating": 1482.0,
@@ -1256,10 +1256,10 @@
    "last_date": "2026-12-10"
   },
   "Trigon Titans": {
-   "rating": 1502.0,
-   "w": 8,
+   "rating": 1542.1,
+   "w": 11,
    "l": 11,
-   "last_date": "2026-12-23"
+   "last_date": "2026-12-26"
   },
   "Twisted Minds Orchid": {
    "rating": 1590.5,
