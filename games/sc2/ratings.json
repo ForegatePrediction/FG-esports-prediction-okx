@@ -1,8 +1,8 @@
 {
  "game": "sc2",
- "updated": "2026-12-27",
- "last_match_date": "2026-12-26",
- "source_matches": 5712,
+ "updated": "2026-12-28",
+ "last_match_date": "2026-12-27",
+ "source_matches": 5733,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 36,
@@ -56,10 +56,10 @@
    "last_date": "2026-11-21"
   },
   "GgMaChine": {
-   "rating": 1511.1,
-   "w": 14,
+   "rating": 1563.9,
+   "w": 18,
    "l": 26,
-   "last_date": "2026-12-24"
+   "last_date": "2026-12-27"
   },
   "GuMiHo": {
    "rating": 1446.5,
@@ -218,10 +218,10 @@
    "last_date": "2026-11-12"
   },
   "youngYakov": {
-   "rating": 1501.9,
-   "w": 44,
-   "l": 81,
-   "last_date": "2026-12-22"
+   "rating": 1529.2,
+   "w": 48,
+   "l": 83,
+   "last_date": "2026-12-27"
   }
  }
 }

@@ -1,11 +1,11 @@
 {
  "game": "kog",
- "updated": "2026-12-27",
- "last_match_date": "2026-12-27",
- "source_matches": 9223,
+ "updated": "2026-12-28",
+ "last_match_date": "2026-12-28",
+ "source_matches": 9245,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 76,
+ "n_teams": 77,
  "teams": {
   " King Pro League": {
    "rating": 1660.9,
@@ -32,22 +32,22 @@
    "last_date": "2026-08-08"
   },
   "ANK Gaming": {
-   "rating": 1715.8,
+   "rating": 1666.6,
    "w": 120,
-   "l": 99,
-   "last_date": "2026-12-26"
+   "l": 103,
+   "last_date": "2026-12-27"
   },
   "Aurora Gaming": {
-   "rating": 1627.1,
-   "w": 17,
-   "l": 7,
-   "last_date": "2026-12-26"
+   "rating": 1620.9,
+   "w": 20,
+   "l": 9,
+   "last_date": "2026-12-28"
   },
   "BOOM Esports": {
-   "rating": 1513.2,
-   "w": 47,
+   "rating": 1546.4,
+   "w": 50,
    "l": 63,
-   "last_date": "2026-12-27"
+   "last_date": "2026-12-28"
   },
   "BOOM Esports VN": {
    "rating": 1567.6,
@@ -73,6 +73,12 @@
    "l": 106,
    "last_date": "2026-12-12"
   },
+  "Bigetron by Vitality": {
+   "rating": 1450.2,
+   "w": 23,
+   "l": 30,
+   "last_date": "2026-12-28"
+  },
   "Blacklist International": {
    "rating": 1560.6,
    "w": 50,
@@ -92,10 +98,10 @@
    "last_date": "2026-09-28"
   },
   "DOMINATOR by NEMESIS": {
-   "rating": 1504.0,
-   "w": 19,
+   "rating": 1533.6,
+   "w": 22,
    "l": 18,
-   "last_date": "2026-11-22"
+   "last_date": "2026-12-27"
   },
   "Deep Cross Gaming": {
    "rating": 1502.4,
@@ -134,10 +140,10 @@
    "last_date": "2026-10-24"
   },
   "Geekay Esports": {
-   "rating": 1662.5,
-   "w": 23,
+   "rating": 1682.1,
+   "w": 26,
    "l": 11,
-   "last_date": "2026-12-26"
+   "last_date": "2026-12-28"
   },
   "Godji Check": {
    "rating": 1364.1,
@@ -206,10 +212,10 @@
    "last_date": "2026-08-29"
   },
   "Kagendra": {
-   "rating": 1462.5,
+   "rating": 1429.3,
    "w": 21,
-   "l": 32,
-   "last_date": "2026-12-26"
+   "l": 35,
+   "last_date": "2026-12-28"
   },
   "King of Gamers Club": {
    "rating": 1478.4,
@@ -260,10 +266,10 @@
    "last_date": "2026-09-16"
   },
   "Nongshim RedForce": {
-   "rating": 1490.1,
-   "w": 38,
-   "l": 43,
-   "last_date": "2026-07-31"
+   "rating": 1454.3,
+   "w": 39,
+   "l": 46,
+   "last_date": "2026-12-27"
   },
   "OG": {
    "rating": 1511.9,
@@ -302,10 +308,10 @@
    "last_date": "2026-09-13"
   },
   "ROC Esports": {
-   "rating": 1553.4,
-   "w": 11,
-   "l": 11,
-   "last_date": "2026-12-27"
+   "rating": 1559.6,
+   "w": 13,
+   "l": 14,
+   "last_date": "2026-12-28"
   },
   "Rex Regum Qeon": {
    "rating": 1421.7,
@@ -386,8 +392,8 @@
    "last_date": "2026-08-05"
   },
   "Tenacity": {
-   "rating": 1719.4,
-   "w": 94,
+   "rating": 1768.6,
+   "w": 98,
    "l": 78,
    "last_date": "2026-12-27"
   },

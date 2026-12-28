@@ -1,8 +1,8 @@
 {
  "game": "mlbb",
- "updated": "2026-12-27",
- "last_match_date": "2026-12-27",
- "source_matches": 5686,
+ "updated": "2026-12-28",
+ "last_match_date": "2026-12-28",
+ "source_matches": 5702,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 91,
@@ -152,10 +152,10 @@
    "last_date": "2026-08-05"
   },
   "Evil": {
-   "rating": 1518.3,
-   "w": 22,
-   "l": 22,
-   "last_date": "2026-12-26"
+   "rating": 1596.1,
+   "w": 28,
+   "l": 24,
+   "last_date": "2026-12-28"
   },
   "FUT Esports": {
    "rating": 1725.0,
@@ -254,9 +254,9 @@
    "last_date": "2026-09-30"
   },
   "Martial Mayhem TM": {
-   "rating": 1349.8,
-   "w": 2,
-   "l": 11,
+   "rating": 1366.1,
+   "w": 4,
+   "l": 12,
    "last_date": "2026-12-27"
   },
   "Mongolia": {
@@ -278,10 +278,10 @@
    "last_date": "2026-12-27"
   },
   "NAVI Junior": {
-   "rating": 1559.9,
-   "w": 10,
-   "l": 6,
-   "last_date": "2026-12-27"
+   "rating": 1553.3,
+   "w": 12,
+   "l": 9,
+   "last_date": "2026-12-28"
   },
   "Natus Vincere": {
    "rating": 1641.5,
@@ -326,10 +326,10 @@
    "last_date": "2026-11-14"
   },
   "PRO Esports": {
-   "rating": 1587.3,
-   "w": 61,
-   "l": 53,
-   "last_date": "2026-12-27"
+   "rating": 1562.5,
+   "w": 65,
+   "l": 58,
+   "last_date": "2026-12-28"
   },
   "RRQ Hoshi": {
    "rating": 1463.5,
@@ -458,10 +458,10 @@
    "last_date": "2026-11-01"
   },
   "Team Secret": {
-   "rating": 1684.8,
-   "w": 14,
-   "l": 1,
-   "last_date": "2026-12-26"
+   "rating": 1638.4,
+   "w": 15,
+   "l": 4,
+   "last_date": "2026-12-28"
   },
   "Team Spirit": {
    "rating": 1922.5,
@@ -530,10 +530,10 @@
    "last_date": "2026-10-11"
   },
   "Valee Thai Esports": {
-   "rating": 1400.1,
-   "w": 21,
-   "l": 36,
-   "last_date": "2026-12-26"
+   "rating": 1383.8,
+   "w": 22,
+   "l": 38,
+   "last_date": "2026-12-27"
   },
   "Valhalla": {
    "rating": 1489.3,

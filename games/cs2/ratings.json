@@ -1,11 +1,11 @@
 {
  "game": "cs2",
- "updated": "2026-12-27",
- "last_match_date": "2026-12-27",
- "source_matches": 62334,
+ "updated": "2026-12-28",
+ "last_match_date": "2026-12-28",
+ "source_matches": 62354,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 585,
+ "n_teams": 583,
  "teams": {
   " Gatorian": {
    "rating": 1517.5,
@@ -74,10 +74,10 @@
    "last_date": "2026-10-10"
   },
   "5star": {
-   "rating": 1669.0,
-   "w": 44,
+   "rating": 1687.6,
+   "w": 46,
    "l": 43,
-   "last_date": "2026-12-26"
+   "last_date": "2026-12-28"
   },
   "6666": {
    "rating": 1674.6,
@@ -878,10 +878,10 @@
    "last_date": "2026-12-18"
   },
   "Esport Academy Copenhagen": {
-   "rating": 1562.8,
-   "w": 95,
-   "l": 106,
-   "last_date": "2026-12-26"
+   "rating": 1554.1,
+   "w": 96,
+   "l": 108,
+   "last_date": "2026-12-28"
   },
   "Esport BERG": {
    "rating": 1432.4,
@@ -1430,10 +1430,10 @@
    "last_date": "2026-11-30"
   },
   "KOMANDA": {
-   "rating": 1580.7,
-   "w": 15,
-   "l": 8,
-   "last_date": "2026-12-26"
+   "rating": 1589.5,
+   "w": 17,
+   "l": 9,
+   "last_date": "2026-12-28"
   },
   "KS-": {
    "rating": 1474.3,
@@ -1514,10 +1514,10 @@
    "last_date": "2026-11-27"
   },
   "LUNTIKI": {
-   "rating": 1685.5,
-   "w": 22,
-   "l": 11,
-   "last_date": "2026-12-26"
+   "rating": 1721.3,
+   "w": 26,
+   "l": 12,
+   "last_date": "2026-12-27"
   },
   "Last Dance": {
    "rating": 1519.5,
@@ -1610,10 +1610,10 @@
    "last_date": "2026-12-26"
   },
   "Lynn Vision": {
-   "rating": 1699.6,
-   "w": 200,
+   "rating": 1717.2,
+   "w": 202,
    "l": 134,
-   "last_date": "2026-12-26"
+   "last_date": "2026-12-28"
   },
   "M80": {
    "rating": 1795.7,
@@ -1766,10 +1766,10 @@
    "last_date": "2026-12-18"
   },
   "Morningstar": {
-   "rating": 1558.4,
+   "rating": 1539.7,
    "w": 40,
-   "l": 39,
-   "last_date": "2026-12-27"
+   "l": 41,
+   "last_date": "2026-12-28"
   },
   "Morphilina Club": {
    "rating": 1481.7,
@@ -2503,12 +2503,6 @@
    "l": 51,
    "last_date": "2026-12-17"
   },
-  "TDK": {
-   "rating": 1843.4,
-   "w": 128,
-   "l": 57,
-   "last_date": "2026-07-30"
-  },
   "TEAM ASCEND": {
    "rating": 1393.6,
    "w": 2,
@@ -2576,10 +2570,10 @@
    "last_date": "2026-12-01"
   },
   "Team Aunkere": {
-   "rating": 1508.9,
-   "w": 15,
-   "l": 15,
-   "last_date": "2026-12-24"
+   "rating": 1492.6,
+   "w": 17,
+   "l": 18,
+   "last_date": "2026-12-27"
   },
   "Team Bratishkin": {
    "rating": 1605.8,
@@ -2624,10 +2618,10 @@
    "last_date": "2026-11-16"
   },
   "Team Nemesis": {
-   "rating": 1715.2,
+   "rating": 1686.0,
    "w": 256,
-   "l": 186,
-   "last_date": "2026-12-26"
+   "l": 188,
+   "last_date": "2026-12-27"
   },
   "Team Nemesis Academy": {
    "rating": 1557.6,
@@ -2660,10 +2654,10 @@
    "last_date": "2026-11-16"
   },
   "Team Shadowkek": {
-   "rating": 1510.8,
-   "w": 16,
-   "l": 17,
-   "last_date": "2026-12-24"
+   "rating": 1534.1,
+   "w": 21,
+   "l": 20,
+   "last_date": "2026-12-27"
   },
   "Team Solo": {
    "rating": 1517.7,
@@ -2702,10 +2696,10 @@
    "last_date": "2026-12-21"
   },
   "Team chopper": {
-   "rating": 1477.6,
-   "w": 7,
-   "l": 8,
-   "last_date": "2026-12-24"
+   "rating": 1470.5,
+   "w": 8,
+   "l": 10,
+   "last_date": "2026-12-27"
   },
   "Team cutierover": {
    "rating": 1473.8,
@@ -2984,10 +2978,10 @@
    "last_date": "2026-12-26"
   },
   "Wept Xyloid Melancholy": {
-   "rating": 1572.9,
+   "rating": 1555.3,
    "w": 15,
-   "l": 13,
-   "last_date": "2026-12-27"
+   "l": 15,
+   "last_date": "2026-12-28"
   },
   "Wildcard": {
    "rating": 1765.8,
@@ -3086,10 +3080,10 @@
    "last_date": "2026-12-15"
   },
   "Young27": {
-   "rating": 1638.2,
-   "w": 24,
-   "l": 18,
-   "last_date": "2026-12-26"
+   "rating": 1631.6,
+   "w": 25,
+   "l": 20,
+   "last_date": "2026-12-27"
   },
   "Younglings": {
    "rating": 1454.7,
@@ -3312,12 +3306,6 @@
    "w": 44,
    "l": 45,
    "last_date": "2026-11-24"
-  },
-  "gribo4ki": {
-   "rating": 1526.3,
-   "w": 4,
-   "l": 4,
-   "last_date": "2026-07-30"
   },
   "largadosypelados": {
    "rating": 1715.3,
