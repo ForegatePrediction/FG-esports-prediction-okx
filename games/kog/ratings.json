@@ -1,11 +1,11 @@
 {
  "game": "kog",
- "updated": "2026-12-28",
- "last_match_date": "2026-12-28",
- "source_matches": 9245,
+ "updated": "2026-12-29",
+ "last_match_date": "2026-12-29",
+ "source_matches": 9260,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 77,
+ "n_teams": 78,
  "teams": {
   " King Pro League": {
    "rating": 1660.9,
@@ -98,10 +98,10 @@
    "last_date": "2026-09-28"
   },
   "DOMINATOR by NEMESIS": {
-   "rating": 1533.6,
-   "w": 22,
-   "l": 18,
-   "last_date": "2026-12-27"
+   "rating": 1497.3,
+   "w": 24,
+   "l": 21,
+   "last_date": "2026-12-28"
   },
   "Deep Cross Gaming": {
    "rating": 1502.4,
@@ -182,10 +182,10 @@
    "last_date": "2026-11-29"
   },
   "Influence Rage": {
-   "rating": 1489.1,
-   "w": 7,
-   "l": 9,
-   "last_date": "2026-12-27"
+   "rating": 1477.0,
+   "w": 9,
+   "l": 12,
+   "last_date": "2026-12-29"
   },
   "JA Gaming": {
    "rating": 1387.3,
@@ -200,10 +200,10 @@
    "last_date": "2026-11-14"
   },
   "JGame Esports": {
-   "rating": 1323.8,
-   "w": 0,
-   "l": 12,
-   "last_date": "2026-12-26"
+   "rating": 1351.4,
+   "w": 3,
+   "l": 14,
+   "last_date": "2026-12-29"
   },
   "JLY": {
    "rating": 1305.3,
@@ -241,6 +241,12 @@
    "l": 223,
    "last_date": "2026-11-07"
   },
+  "LOS": {
+   "rating": 1419.2,
+   "w": 3,
+   "l": 6,
+   "last_date": "2026-12-29"
+  },
   "LT Gaming": {
    "rating": 1486.8,
    "w": 228,
@@ -270,12 +276,6 @@
    "w": 39,
    "l": 46,
    "last_date": "2026-12-27"
-  },
-  "OG": {
-   "rating": 1511.9,
-   "w": 13,
-   "l": 16,
-   "last_date": "2026-07-31"
   },
   "ONE Team": {
    "rating": 1493.2,
@@ -314,10 +314,10 @@
    "last_date": "2026-12-28"
   },
   "Rex Regum Qeon": {
-   "rating": 1421.7,
-   "w": 5,
-   "l": 8,
-   "last_date": "2026-12-26"
+   "rating": 1457.9,
+   "w": 8,
+   "l": 10,
+   "last_date": "2026-12-28"
   },
   "Rex Regum Qeon VN": {
    "rating": 1286.5,
@@ -354,6 +354,12 @@
    "w": 4,
    "l": 5,
    "last_date": "2026-09-16"
+  },
+  "TNT Tropang Alab": {
+   "rating": 1466.4,
+   "w": 4,
+   "l": 5,
+   "last_date": "2026-12-29"
   },
   "TOP Esports Armor": {
    "rating": 1653.0,

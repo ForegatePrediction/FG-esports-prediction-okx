@@ -1,8 +1,8 @@
 {
  "game": "dota2",
- "updated": "2026-12-28",
- "last_match_date": "2026-12-28",
- "source_matches": 18219,
+ "updated": "2026-12-29",
+ "last_match_date": "2026-12-29",
+ "source_matches": 18234,
  "scale": 400,
  "shrink": 0.7,
  "n_teams": 165,
@@ -380,10 +380,10 @@
    "last_date": "2026-08-01"
   },
   "LEGION": {
-   "rating": 1753.9,
+   "rating": 1732.1,
    "w": 46,
-   "l": 46,
-   "last_date": "2026-12-27"
+   "l": 49,
+   "last_date": "2026-12-28"
   },
   "LFO": {
    "rating": 1491.7,
@@ -398,10 +398,10 @@
    "last_date": "2026-12-11"
   },
   "Legends Gaming": {
-   "rating": 1619.1,
-   "w": 33,
+   "rating": 1661.5,
+   "w": 37,
    "l": 27,
-   "last_date": "2026-12-28"
+   "last_date": "2026-12-29"
   },
   "LenS Team": {
    "rating": 1518.6,
@@ -428,10 +428,10 @@
    "last_date": "2026-12-21"
   },
   "MODUS": {
-   "rating": 1669.3,
-   "w": 73,
-   "l": 63,
-   "last_date": "2026-12-27"
+   "rating": 1657.0,
+   "w": 75,
+   "l": 65,
+   "last_date": "2026-12-28"
   },
   "MOUZ": {
    "rating": 1521.0,
@@ -446,10 +446,10 @@
    "last_date": "2026-11-10"
   },
   "Monaspa": {
-   "rating": 1576.9,
+   "rating": 1556.9,
    "w": 13,
-   "l": 11,
-   "last_date": "2026-12-27"
+   "l": 13,
+   "last_date": "2026-12-28"
   },
   "Mongolia": {
    "rating": 1630.2,
@@ -470,10 +470,10 @@
    "last_date": "2026-09-24"
   },
   "Natus Vincere": {
-   "rating": 1921.0,
-   "w": 265,
+   "rating": 1942.8,
+   "w": 268,
    "l": 186,
-   "last_date": "2026-12-26"
+   "last_date": "2026-12-28"
   },
   "Nemiga Gaming": {
    "rating": 1607.8,
@@ -674,10 +674,10 @@
    "last_date": "2026-09-25"
   },
   "Spirit Academy": {
-   "rating": 1549.1,
+   "rating": 1524.9,
    "w": 164,
-   "l": 214,
-   "last_date": "2026-12-27"
+   "l": 216,
+   "last_date": "2026-12-28"
   },
   "Stariy Bog Club": {
    "rating": 1490.0,
@@ -776,10 +776,10 @@
    "last_date": "2026-12-12"
   },
   "Team Synapse": {
-   "rating": 1584.1,
-   "w": 127,
+   "rating": 1608.3,
+   "w": 129,
    "l": 92,
-   "last_date": "2026-12-27"
+   "last_date": "2026-12-28"
   },
   "Team Syntax": {
    "rating": 1423.2,
@@ -830,10 +830,10 @@
    "last_date": "2026-09-25"
   },
   "Troll Division": {
-   "rating": 1411.6,
+   "rating": 1383.2,
    "w": 13,
-   "l": 23,
-   "last_date": "2026-12-27"
+   "l": 27,
+   "last_date": "2026-12-29"
   },
   "Two Move": {
    "rating": 1663.3,
@@ -842,10 +842,10 @@
    "last_date": "2026-09-24"
   },
   "V": {
-   "rating": 1527.6,
-   "w": 25,
+   "rating": 1546.0,
+   "w": 27,
    "l": 25,
-   "last_date": "2026-12-27"
+   "last_date": "2026-12-28"
   },
   "Vici Gaming": {
    "rating": 1692.3,
@@ -902,10 +902,10 @@
    "last_date": "2026-11-27"
   },
   "Yellow Submarine": {
-   "rating": 1794.5,
-   "w": 342,
+   "rating": 1814.9,
+   "w": 344,
    "l": 260,
-   "last_date": "2026-12-27"
+   "last_date": "2026-12-28"
   },
   "Zenith": {
    "rating": 1446.8,
@@ -914,10 +914,10 @@
    "last_date": "2026-11-10"
   },
   "Zero Tenacity": {
-   "rating": 1707.6,
+   "rating": 1687.2,
    "w": 509,
-   "l": 436,
-   "last_date": "2026-12-27"
+   "l": 438,
+   "last_date": "2026-12-28"
   },
   "angry birds": {
    "rating": 1688.5,

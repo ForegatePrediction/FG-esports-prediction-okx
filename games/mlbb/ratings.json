@@ -1,8 +1,8 @@
 {
  "game": "mlbb",
- "updated": "2026-12-28",
- "last_match_date": "2026-12-28",
- "source_matches": 5702,
+ "updated": "2026-12-29",
+ "last_match_date": "2026-12-29",
+ "source_matches": 5714,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 91,
@@ -254,10 +254,10 @@
    "last_date": "2026-09-30"
   },
   "Martial Mayhem TM": {
-   "rating": 1366.1,
+   "rating": 1346.0,
    "w": 4,
-   "l": 12,
-   "last_date": "2026-12-27"
+   "l": 15,
+   "last_date": "2026-12-29"
   },
   "Mongolia": {
    "rating": 1499.4,
@@ -272,16 +272,16 @@
    "last_date": "2026-10-01"
   },
   "Mythic SEAL": {
-   "rating": 1513.4,
-   "w": 32,
-   "l": 32,
-   "last_date": "2026-12-27"
+   "rating": 1502.9,
+   "w": 33,
+   "l": 35,
+   "last_date": "2026-12-29"
   },
   "NAVI Junior": {
-   "rating": 1553.3,
-   "w": 12,
-   "l": 9,
-   "last_date": "2026-12-28"
+   "rating": 1579.9,
+   "w": 17,
+   "l": 12,
+   "last_date": "2026-12-29"
   },
   "Natus Vincere": {
    "rating": 1641.5,
@@ -458,10 +458,10 @@
    "last_date": "2026-11-01"
   },
   "Team Secret": {
-   "rating": 1638.4,
-   "w": 15,
-   "l": 4,
-   "last_date": "2026-12-28"
+   "rating": 1642.5,
+   "w": 21,
+   "l": 7,
+   "last_date": "2026-12-29"
   },
   "Team Spirit": {
    "rating": 1922.5,
