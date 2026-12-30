@@ -1,8 +1,8 @@
 {
  "game": "cs2",
- "updated": "2026-12-29",
- "last_match_date": "2026-12-29",
- "source_matches": 62360,
+ "updated": "2026-12-30",
+ "last_match_date": "2026-12-30",
+ "source_matches": 62377,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 581,
@@ -74,10 +74,10 @@
    "last_date": "2026-10-10"
   },
   "5star": {
-   "rating": 1716.8,
+   "rating": 1689.2,
    "w": 48,
-   "l": 43,
-   "last_date": "2026-12-29"
+   "l": 45,
+   "last_date": "2026-12-30"
   },
   "6666": {
    "rating": 1674.6,
@@ -247,12 +247,6 @@
    "l": 250,
    "last_date": "2026-12-19"
   },
-  "Altay Esports": {
-   "rating": 1382.6,
-   "w": 5,
-   "l": 18,
-   "last_date": "2026-08-01"
-  },
   "Alter Ego": {
    "rating": 1685.7,
    "w": 60,
@@ -342,6 +336,12 @@
    "w": 89,
    "l": 82,
    "last_date": "2026-12-11"
+  },
+  "BALU TEAM": {
+   "rating": 1454.0,
+   "w": 4,
+   "l": 7,
+   "last_date": "2026-12-30"
   },
   "BANGARANGA": {
    "rating": 1586.5,
@@ -446,10 +446,10 @@
    "last_date": "2026-09-11"
   },
   "Bad Beavers": {
-   "rating": 1434.3,
-   "w": 9,
+   "rating": 1456.6,
+   "w": 11,
    "l": 16,
-   "last_date": "2026-12-25"
+   "last_date": "2026-12-26"
   },
   "BakS eSports": {
    "rating": 1561.0,
@@ -878,10 +878,10 @@
    "last_date": "2026-12-18"
   },
   "Esport Academy Copenhagen": {
-   "rating": 1554.1,
-   "w": 96,
+   "rating": 1566.9,
+   "w": 98,
    "l": 108,
-   "last_date": "2026-12-28"
+   "last_date": "2026-12-29"
   },
   "Esport BERG": {
    "rating": 1432.4,
@@ -1052,10 +1052,10 @@
    "last_date": "2026-09-06"
   },
   "Fortress": {
-   "rating": 1461.6,
+   "rating": 1444.1,
    "w": 64,
-   "l": 119,
-   "last_date": "2026-12-26"
+   "l": 121,
+   "last_date": "2026-12-29"
   },
   "Four Magic": {
    "rating": 1485.4,
@@ -1430,8 +1430,8 @@
    "last_date": "2026-11-30"
   },
   "KOMANDA": {
-   "rating": 1609.4,
-   "w": 19,
+   "rating": 1625.7,
+   "w": 21,
    "l": 9,
    "last_date": "2026-12-29"
   },
@@ -1610,10 +1610,10 @@
    "last_date": "2026-12-26"
   },
   "Lynn Vision": {
-   "rating": 1688.1,
-   "w": 202,
+   "rating": 1734.6,
+   "w": 206,
    "l": 136,
-   "last_date": "2026-12-29"
+   "last_date": "2026-12-30"
   },
   "M80": {
    "rating": 1795.7,
@@ -1808,10 +1808,10 @@
    "last_date": "2026-10-29"
   },
   "NEXT": {
-   "rating": 1349.2,
+   "rating": 1336.4,
    "w": 0,
-   "l": 9,
-   "last_date": "2026-12-16"
+   "l": 11,
+   "last_date": "2026-12-29"
   },
   "NEXVOID": {
    "rating": 1638.1,
@@ -2078,10 +2078,10 @@
    "last_date": "2026-08-08"
   },
   "Passion Academy": {
-   "rating": 1394.8,
-   "w": 43,
-   "l": 77,
-   "last_date": "2026-12-25"
+   "rating": 1395.9,
+   "w": 44,
+   "l": 79,
+   "last_date": "2026-12-27"
   },
   "Patins da Ferrari": {
    "rating": 1616.7,
@@ -2768,10 +2768,10 @@
    "last_date": "2026-09-23"
   },
   "TheChampionGG": {
-   "rating": 1373.9,
+   "rating": 1351.6,
    "w": 13,
-   "l": 28,
-   "last_date": "2026-12-19"
+   "l": 30,
+   "last_date": "2026-12-26"
   },
   "TheMongolz": {
    "rating": 1922.5,
@@ -2978,10 +2978,10 @@
    "last_date": "2026-12-26"
   },
   "Wept Xyloid Melancholy": {
-   "rating": 1581.0,
+   "rating": 1562.1,
    "w": 17,
-   "l": 15,
-   "last_date": "2026-12-29"
+   "l": 17,
+   "last_date": "2026-12-30"
   },
   "Wildcard": {
    "rating": 1765.8,

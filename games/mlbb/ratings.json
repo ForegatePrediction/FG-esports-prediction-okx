@@ -1,11 +1,11 @@
 {
  "game": "mlbb",
- "updated": "2026-12-29",
- "last_match_date": "2026-12-29",
- "source_matches": 5714,
+ "updated": "2026-12-30",
+ "last_match_date": "2026-12-30",
+ "source_matches": 5717,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 91,
+ "n_teams": 90,
  "teams": {
   " Evil Eye Esports": {
    "rating": 1426.6,
@@ -326,10 +326,10 @@
    "last_date": "2026-11-14"
   },
   "PRO Esports": {
-   "rating": 1562.5,
-   "w": 65,
+   "rating": 1610.0,
+   "w": 68,
    "l": 58,
-   "last_date": "2026-12-28"
+   "last_date": "2026-12-30"
   },
   "RRQ Hoshi": {
    "rating": 1463.5,
@@ -458,10 +458,10 @@
    "last_date": "2026-11-01"
   },
   "Team Secret": {
-   "rating": 1642.5,
+   "rating": 1594.9,
    "w": 21,
-   "l": 7,
-   "last_date": "2026-12-29"
+   "l": 10,
+   "last_date": "2026-12-30"
   },
   "Team Spirit": {
    "rating": 1922.5,
@@ -540,12 +540,6 @@
    "w": 35,
    "l": 44,
    "last_date": "2026-11-12"
-  },
-  "Yangon Galacticos": {
-   "rating": 1724.3,
-   "w": 44,
-   "l": 23,
-   "last_date": "2026-08-01"
   },
   "eArena": {
    "rating": 1357.5,

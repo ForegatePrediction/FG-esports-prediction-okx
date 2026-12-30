@@ -1,8 +1,8 @@
 {
  "game": "dota2",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "last_match_date": "2026-12-29",
- "source_matches": 18234,
+ "source_matches": 18242,
  "scale": 400,
  "shrink": 0.7,
  "n_teams": 165,
@@ -398,9 +398,9 @@
    "last_date": "2026-12-11"
   },
   "Legends Gaming": {
-   "rating": 1661.5,
-   "w": 37,
-   "l": 27,
+   "rating": 1655.0,
+   "w": 38,
+   "l": 29,
    "last_date": "2026-12-29"
   },
   "LenS Team": {
@@ -830,7 +830,7 @@
    "last_date": "2026-09-25"
   },
   "Troll Division": {
-   "rating": 1383.2,
+   "rating": 1382.9,
    "w": 13,
    "l": 27,
    "last_date": "2026-12-29"
@@ -902,10 +902,10 @@
    "last_date": "2026-11-27"
   },
   "Yellow Submarine": {
-   "rating": 1814.9,
-   "w": 344,
-   "l": 260,
-   "last_date": "2026-12-28"
+   "rating": 1801.4,
+   "w": 347,
+   "l": 262,
+   "last_date": "2026-12-29"
   },
   "Zenith": {
    "rating": 1446.8,
@@ -914,10 +914,10 @@
    "last_date": "2026-11-10"
   },
   "Zero Tenacity": {
-   "rating": 1687.2,
-   "w": 509,
-   "l": 438,
-   "last_date": "2026-12-28"
+   "rating": 1707.5,
+   "w": 513,
+   "l": 442,
+   "last_date": "2026-12-29"
   },
   "angry birds": {
    "rating": 1688.5,
