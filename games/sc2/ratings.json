@@ -1,17 +1,23 @@
 {
  "game": "sc2",
- "updated": "2026-12-30",
- "last_match_date": "2026-12-27",
- "source_matches": 5733,
+ "updated": "2026-12-31",
+ "last_match_date": "2026-12-30",
+ "source_matches": 5774,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 36,
+ "n_teams": 37,
  "teams": {
+  " SickNess": {
+   "rating": 1479.8,
+   "w": 4,
+   "l": 5,
+   "last_date": "2026-12-30"
+  },
   "ART": {
-   "rating": 1601.5,
-   "w": 7,
-   "l": 1,
-   "last_date": "2026-12-26"
+   "rating": 1563.5,
+   "w": 8,
+   "l": 4,
+   "last_date": "2026-12-30"
   },
   "Bunny": {
    "rating": 1491.9,
@@ -26,16 +32,16 @@
    "last_date": "2026-12-20"
   },
   "Classic": {
-   "rating": 1695.6,
-   "w": 319,
-   "l": 253,
-   "last_date": "2026-12-23"
+   "rating": 1722.5,
+   "w": 322,
+   "l": 255,
+   "last_date": "2026-12-30"
   },
   "Clem": {
-   "rating": 1835.4,
-   "w": 480,
-   "l": 241,
-   "last_date": "2026-12-20"
+   "rating": 1834.1,
+   "w": 482,
+   "l": 242,
+   "last_date": "2026-12-30"
   },
   "Cure": {
    "rating": 1625.1,
@@ -49,6 +55,12 @@
    "l": 59,
    "last_date": "2026-12-12"
   },
+  "DefMars": {
+   "rating": 1546.0,
+   "w": 8,
+   "l": 5,
+   "last_date": "2026-12-30"
+  },
   "GamerRichy": {
    "rating": 1484.9,
    "w": 3,
@@ -56,10 +68,10 @@
    "last_date": "2026-11-21"
   },
   "GgMaChine": {
-   "rating": 1563.9,
-   "w": 18,
-   "l": 26,
-   "last_date": "2026-12-27"
+   "rating": 1658.2,
+   "w": 28,
+   "l": 28,
+   "last_date": "2026-12-30"
   },
   "GuMiHo": {
    "rating": 1446.5,
@@ -92,10 +104,10 @@
    "last_date": "2026-12-13"
   },
   "MaxPax": {
-   "rating": 1688.5,
-   "w": 262,
-   "l": 174,
-   "last_date": "2026-12-24"
+   "rating": 1702.6,
+   "w": 266,
+   "l": 176,
+   "last_date": "2026-12-30"
   },
   "MilkiCow": {
    "rating": 1389.4,
@@ -110,10 +122,10 @@
    "last_date": "2026-10-22"
   },
   "Nicoract": {
-   "rating": 1422.8,
-   "w": 31,
-   "l": 67,
-   "last_date": "2026-12-26"
+   "rating": 1430.0,
+   "w": 33,
+   "l": 70,
+   "last_date": "2026-12-30"
   },
   "NightMare": {
    "rating": 1451.1,
@@ -140,10 +152,10 @@
    "last_date": "2026-12-20"
   },
   "SHIN": {
-   "rating": 1678.8,
-   "w": 298,
-   "l": 289,
-   "last_date": "2026-12-19"
+   "rating": 1646.3,
+   "w": 299,
+   "l": 293,
+   "last_date": "2026-12-30"
   },
   "SKillous": {
    "rating": 1575.6,
@@ -158,10 +170,10 @@
    "last_date": "2026-12-20"
   },
   "Shameless": {
-   "rating": 1520.2,
-   "w": 48,
-   "l": 62,
-   "last_date": "2026-12-26"
+   "rating": 1537.3,
+   "w": 54,
+   "l": 67,
+   "last_date": "2026-12-30"
   },
   "Shino": {
    "rating": 1498.9,
@@ -176,16 +188,10 @@
    "last_date": "2026-12-22"
   },
   "Solar": {
-   "rating": 1623.5,
-   "w": 272,
-   "l": 260,
-   "last_date": "2026-12-20"
-  },
-  "Spirit": {
-   "rating": 1517.8,
-   "w": 71,
-   "l": 82,
-   "last_date": "2026-07-31"
+   "rating": 1656.0,
+   "w": 275,
+   "l": 262,
+   "last_date": "2026-12-30"
   },
   "Zoun": {
    "rating": 1490.9,
@@ -194,16 +200,16 @@
    "last_date": "2026-12-20"
   },
   "herO": {
-   "rating": 1800.0,
+   "rating": 1760.3,
    "w": 451,
-   "l": 275,
-   "last_date": "2026-12-24"
+   "l": 277,
+   "last_date": "2026-12-30"
   },
-  "sOs": {
-   "rating": 1437.4,
-   "w": 41,
-   "l": 58,
-   "last_date": "2026-07-31"
+  "iosup": {
+   "rating": 1510.1,
+   "w": 5,
+   "l": 5,
+   "last_date": "2026-12-30"
   },
   "trigger": {
    "rating": 1533.7,
@@ -218,10 +224,10 @@
    "last_date": "2026-11-12"
   },
   "youngYakov": {
-   "rating": 1529.2,
-   "w": 48,
-   "l": 83,
-   "last_date": "2026-12-27"
+   "rating": 1542.3,
+   "w": 52,
+   "l": 87,
+   "last_date": "2026-12-30"
   }
  }
 }

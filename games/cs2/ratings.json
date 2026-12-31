@@ -1,8 +1,8 @@
 {
  "game": "cs2",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "last_match_date": "2026-12-30",
- "source_matches": 62377,
+ "source_matches": 62383,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 581,
@@ -1964,10 +1964,10 @@
    "last_date": "2026-12-08"
   },
   "OldMix": {
-   "rating": 1499.1,
-   "w": 18,
-   "l": 17,
-   "last_date": "2026-12-16"
+   "rating": 1468.6,
+   "w": 19,
+   "l": 19,
+   "last_date": "2026-12-30"
   },
   "Omega": {
    "rating": 1636.2,
@@ -2768,10 +2768,10 @@
    "last_date": "2026-09-23"
   },
   "TheChampionGG": {
-   "rating": 1351.6,
-   "w": 13,
-   "l": 30,
-   "last_date": "2026-12-26"
+   "rating": 1382.2,
+   "w": 15,
+   "l": 31,
+   "last_date": "2026-12-30"
   },
   "TheMongolz": {
    "rating": 1922.5,
@@ -2936,10 +2936,10 @@
    "last_date": "2026-12-19"
   },
   "WIMOK": {
-   "rating": 1429.3,
-   "w": 3,
-   "l": 8,
-   "last_date": "2026-12-19"
+   "rating": 1452.0,
+   "w": 5,
+   "l": 9,
+   "last_date": "2026-12-30"
   },
   "WRAITH PCIFIC": {
    "rating": 1711.2,

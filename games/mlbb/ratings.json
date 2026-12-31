@@ -1,8 +1,8 @@
 {
  "game": "mlbb",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "last_match_date": "2026-12-30",
- "source_matches": 5717,
+ "source_matches": 5724,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 90,
@@ -152,10 +152,10 @@
    "last_date": "2026-08-05"
   },
   "Evil": {
-   "rating": 1596.1,
-   "w": 28,
-   "l": 24,
-   "last_date": "2026-12-28"
+   "rating": 1577.3,
+   "w": 31,
+   "l": 28,
+   "last_date": "2026-12-30"
   },
   "FUT Esports": {
    "rating": 1725.0,
@@ -326,9 +326,9 @@
    "last_date": "2026-11-14"
   },
   "PRO Esports": {
-   "rating": 1610.0,
-   "w": 68,
-   "l": 58,
+   "rating": 1628.8,
+   "w": 72,
+   "l": 61,
    "last_date": "2026-12-30"
   },
   "RRQ Hoshi": {
