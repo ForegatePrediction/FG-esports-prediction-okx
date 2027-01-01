@@ -1,8 +1,8 @@
 {
  "game": "sc2",
- "updated": "2026-12-31",
- "last_match_date": "2026-12-30",
- "source_matches": 5774,
+ "updated": "2027-01-01",
+ "last_match_date": "2026-12-31",
+ "source_matches": 5793,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 37,
@@ -26,10 +26,10 @@
    "last_date": "2026-12-09"
   },
   "ByuN": {
-   "rating": 1666.7,
-   "w": 242,
-   "l": 288,
-   "last_date": "2026-12-20"
+   "rating": 1683.6,
+   "w": 250,
+   "l": 290,
+   "last_date": "2026-12-31"
   },
   "Classic": {
    "rating": 1722.5,
@@ -122,10 +122,10 @@
    "last_date": "2026-10-22"
   },
   "Nicoract": {
-   "rating": 1430.0,
-   "w": 33,
-   "l": 70,
-   "last_date": "2026-12-30"
+   "rating": 1415.6,
+   "w": 34,
+   "l": 74,
+   "last_date": "2026-12-31"
   },
   "NightMare": {
    "rating": 1451.1,
@@ -134,10 +134,10 @@
    "last_date": "2026-08-04"
   },
   "Percival": {
-   "rating": 1596.2,
-   "w": 95,
-   "l": 130,
-   "last_date": "2026-12-24"
+   "rating": 1597.9,
+   "w": 97,
+   "l": 132,
+   "last_date": "2026-12-31"
   },
   "Reynor": {
    "rating": 1732.3,
@@ -146,10 +146,10 @@
    "last_date": "2026-11-07"
   },
   "Rogue": {
-   "rating": 1568.9,
-   "w": 247,
-   "l": 263,
-   "last_date": "2026-12-20"
+   "rating": 1545.4,
+   "w": 248,
+   "l": 267,
+   "last_date": "2026-12-31"
   },
   "SHIN": {
    "rating": 1646.3,
@@ -170,10 +170,10 @@
    "last_date": "2026-12-20"
   },
   "Shameless": {
-   "rating": 1537.3,
-   "w": 54,
-   "l": 67,
-   "last_date": "2026-12-30"
+   "rating": 1569.0,
+   "w": 60,
+   "l": 70,
+   "last_date": "2026-12-31"
   },
   "Shino": {
    "rating": 1498.9,
@@ -194,10 +194,10 @@
    "last_date": "2026-12-30"
   },
   "Zoun": {
-   "rating": 1490.9,
-   "w": 260,
-   "l": 270,
-   "last_date": "2026-12-20"
+   "rating": 1478.6,
+   "w": 261,
+   "l": 274,
+   "last_date": "2026-12-31"
   },
   "herO": {
    "rating": 1760.3,

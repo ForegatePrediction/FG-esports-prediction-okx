@@ -1,11 +1,11 @@
 {
  "game": "kog",
- "updated": "2026-12-31",
- "last_match_date": "2026-12-31",
- "source_matches": 9308,
+ "updated": "2027-01-01",
+ "last_match_date": "2027-01-01",
+ "source_matches": 9329,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 82,
+ "n_teams": 83,
  "teams": {
   " King Pro League": {
    "rating": 1660.9,
@@ -44,10 +44,10 @@
    "last_date": "2026-12-31"
   },
   "BOOM Esports": {
-   "rating": 1546.4,
-   "w": 50,
+   "rating": 1579.3,
+   "w": 54,
    "l": 63,
-   "last_date": "2026-12-28"
+   "last_date": "2027-01-01"
   },
   "BOOM Esports VN": {
    "rating": 1567.6,
@@ -74,10 +74,10 @@
    "last_date": "2026-12-12"
   },
   "Bigetron by Vitality": {
-   "rating": 1479.9,
-   "w": 26,
+   "rating": 1525.7,
+   "w": 30,
    "l": 31,
-   "last_date": "2026-12-30"
+   "last_date": "2026-12-31"
   },
   "Blacklist International": {
    "rating": 1560.6,
@@ -110,10 +110,10 @@
    "last_date": "2026-12-12"
   },
   "Douyu Gaming": {
-   "rating": 1462.2,
+   "rating": 1442.9,
    "w": 84,
-   "l": 151,
-   "last_date": "2026-12-30"
+   "l": 154,
+   "last_date": "2027-01-01"
   },
   "EDward Gaming": {
    "rating": 1699.3,
@@ -152,10 +152,10 @@
    "last_date": "2026-10-10"
   },
   "Hero JiuJing": {
-   "rating": 1569.4,
-   "w": 158,
-   "l": 173,
-   "last_date": "2026-11-22"
+   "rating": 1561.8,
+   "w": 161,
+   "l": 175,
+   "last_date": "2027-01-01"
   },
   "Hong Kong": {
    "rating": 1566.9,
@@ -194,10 +194,10 @@
    "last_date": "2026-08-29"
   },
   "JD Gaming": {
-   "rating": 1789.8,
-   "w": 232,
-   "l": 198,
-   "last_date": "2026-11-14"
+   "rating": 1748.1,
+   "w": 235,
+   "l": 200,
+   "last_date": "2026-12-31"
   },
   "JGame Esports": {
    "rating": 1355.5,
@@ -230,10 +230,10 @@
    "last_date": "2026-09-07"
   },
   "Kuaishou Gaming": {
-   "rating": 1658.8,
-   "w": 260,
+   "rating": 1678.1,
+   "w": 263,
    "l": 202,
-   "last_date": "2026-11-01"
+   "last_date": "2027-01-01"
   },
   "LGD NBW": {
    "rating": 1676.6,
@@ -242,10 +242,10 @@
    "last_date": "2026-11-07"
   },
   "LOS": {
-   "rating": 1419.2,
+   "rating": 1386.3,
    "w": 3,
-   "l": 6,
-   "last_date": "2026-12-29"
+   "l": 10,
+   "last_date": "2027-01-01"
   },
   "LT Gaming": {
    "rating": 1486.8,
@@ -404,10 +404,10 @@
    "last_date": "2026-10-18"
   },
   "Team Stallions": {
-   "rating": 1451.7,
+   "rating": 1406.0,
    "w": 5,
-   "l": 6,
-   "last_date": "2026-12-30"
+   "l": 10,
+   "last_date": "2026-12-31"
   },
   "Team Vitality": {
    "rating": 1542.3,
@@ -416,10 +416,10 @@
    "last_date": "2026-08-05"
   },
   "Team WE": {
-   "rating": 1486.9,
-   "w": 78,
-   "l": 126,
-   "last_date": "2026-12-30"
+   "rating": 1494.5,
+   "w": 80,
+   "l": 129,
+   "last_date": "2027-01-01"
   },
   "Tenacity": {
    "rating": 1768.6,
@@ -498,6 +498,12 @@
    "w": 128,
    "l": 120,
    "last_date": "2026-12-13"
+  },
+  "eStar Pro": {
+   "rating": 1451.9,
+   "w": 94,
+   "l": 132,
+   "last_date": "2026-12-31"
   }
  }
 }
