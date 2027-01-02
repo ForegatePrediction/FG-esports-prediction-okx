@@ -1,11 +1,11 @@
 {
  "game": "cs2",
- "updated": "2027-01-01",
- "last_match_date": "2026-12-30",
- "source_matches": 62383,
+ "updated": "2027-01-02",
+ "last_match_date": "2027-01-02",
+ "source_matches": 62388,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 581,
+ "n_teams": 580,
  "teams": {
   " Gatorian": {
    "rating": 1517.5,
@@ -74,10 +74,10 @@
    "last_date": "2026-10-10"
   },
   "5star": {
-   "rating": 1689.2,
-   "w": 48,
-   "l": 45,
-   "last_date": "2026-12-30"
+   "rating": 1680.8,
+   "w": 50,
+   "l": 46,
+   "last_date": "2027-01-02"
   },
   "6666": {
    "rating": 1674.6,
@@ -308,10 +308,10 @@
    "last_date": "2026-11-14"
   },
   "Avengers": {
-   "rating": 1624.8,
-   "w": 11,
+   "rating": 1654.0,
+   "w": 13,
    "l": 6,
-   "last_date": "2026-12-15"
+   "last_date": "2027-01-02"
   },
   "Axorfy Gaming": {
    "rating": 1587.9,
@@ -614,10 +614,10 @@
    "last_date": "2026-12-17"
   },
   "Chinggis Warriors": {
-   "rating": 1654.8,
+   "rating": 1625.6,
    "w": 203,
-   "l": 174,
-   "last_date": "2026-12-18"
+   "l": 176,
+   "last_date": "2027-01-02"
   },
   "Club 333": {
    "rating": 1363.3,
@@ -2744,10 +2744,10 @@
    "last_date": "2026-10-12"
   },
   "The Huns Esports": {
-   "rating": 1496.6,
-   "w": 186,
-   "l": 161,
-   "last_date": "2026-12-05"
+   "rating": 1505.0,
+   "w": 187,
+   "l": 163,
+   "last_date": "2027-01-02"
   },
   "The KnockoutX": {
    "rating": 1538.7,
@@ -3264,12 +3264,6 @@
    "w": 5,
    "l": 3,
    "last_date": "2026-11-15"
-  },
-  "ex-Young Ninjas": {
-   "rating": 1551.7,
-   "w": 6,
-   "l": 7,
-   "last_date": "2026-08-04"
   },
   "ex-Zero Tenacity": {
    "rating": 1782.2,

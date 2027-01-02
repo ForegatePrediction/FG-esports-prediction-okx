@@ -1,8 +1,8 @@
 {
  "game": "kog",
- "updated": "2027-01-01",
- "last_match_date": "2027-01-01",
- "source_matches": 9329,
+ "updated": "2027-01-02",
+ "last_match_date": "2027-01-02",
+ "source_matches": 9348,
  "scale": 400,
  "shrink": 1.0,
  "n_teams": 83,
@@ -79,12 +79,6 @@
    "l": 31,
    "last_date": "2026-12-31"
   },
-  "Blacklist International": {
-   "rating": 1560.6,
-   "w": 50,
-   "l": 41,
-   "last_date": "2026-08-04"
-  },
   "Buriram United Esports": {
    "rating": 1657.5,
    "w": 182,
@@ -98,10 +92,10 @@
    "last_date": "2026-09-28"
   },
   "DOMINATOR by NEMESIS": {
-   "rating": 1535.2,
-   "w": 27,
-   "l": 21,
-   "last_date": "2026-12-30"
+   "rating": 1484.6,
+   "w": 28,
+   "l": 25,
+   "last_date": "2027-01-01"
   },
   "Deep Cross Gaming": {
    "rating": 1502.4,
@@ -116,10 +110,10 @@
    "last_date": "2027-01-01"
   },
   "EDward Gaming": {
-   "rating": 1699.3,
-   "w": 192,
+   "rating": 1722.8,
+   "w": 195,
    "l": 209,
-   "last_date": "2026-12-31"
+   "last_date": "2027-01-02"
   },
   "FPT Polytechnic": {
    "rating": 1703.8,
@@ -248,10 +242,10 @@
    "last_date": "2027-01-01"
   },
   "LT Gaming": {
-   "rating": 1486.8,
-   "w": 228,
-   "l": 202,
-   "last_date": "2026-09-08"
+   "rating": 1508.2,
+   "w": 231,
+   "l": 203,
+   "last_date": "2027-01-02"
   },
   "MY HOK League": {
    "rating": 1505.4,
@@ -272,10 +266,10 @@
    "last_date": "2026-09-16"
   },
   "Natus Vincere": {
-   "rating": 1470.2,
-   "w": 4,
-   "l": 6,
-   "last_date": "2026-12-30"
+   "rating": 1520.9,
+   "w": 8,
+   "l": 7,
+   "last_date": "2027-01-01"
   },
   "Nongshim RedForce": {
    "rating": 1417.2,
@@ -332,10 +326,16 @@
    "last_date": "2026-10-17"
   },
   "Rogue Warriors": {
-   "rating": 1551.1,
+   "rating": 1527.6,
    "w": 163,
-   "l": 192,
-   "last_date": "2026-11-22"
+   "l": 195,
+   "last_date": "2027-01-02"
+  },
+  "Royal Never Give Up": {
+   "rating": 1516.3,
+   "w": 104,
+   "l": 123,
+   "last_date": "2027-01-01"
   },
   "S8UL Esports": {
    "rating": 1336.6,
@@ -380,10 +380,10 @@
    "last_date": "2026-12-30"
   },
   "Talent Gaming": {
-   "rating": 1789.2,
-   "w": 265,
-   "l": 214,
-   "last_date": "2026-11-08"
+   "rating": 1778.4,
+   "w": 268,
+   "l": 215,
+   "last_date": "2027-01-01"
   },
   "Team Flash": {
    "rating": 1474.8,
@@ -428,10 +428,10 @@
    "last_date": "2026-12-27"
   },
   "Titan King's Legion": {
-   "rating": 1477.8,
-   "w": 190,
+   "rating": 1517.8,
+   "w": 193,
    "l": 166,
-   "last_date": "2026-09-05"
+   "last_date": "2027-01-02"
   },
   "To Champion Group": {
    "rating": 1469.8,
